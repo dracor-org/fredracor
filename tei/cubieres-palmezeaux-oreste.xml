@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000422" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000422" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -26,16 +26,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/CUBIERES-PALMEZEAUX_ORESTE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/CUBIERES-PALMEZEAUX_ORESTE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/CUBIERES-PALMEZEAUX_ORESTE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1786">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1788-10-30">
+                        <desc>Représentée à Valenciennes, le 30 octobre 1788.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -59,17 +62,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1786">
-                <desc/>
-            </event>
-            <event type="premiere" when="1788-10-30">
-                <desc>Représentée à Valenciennes, le 30 octobre 1788.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 <front>
 	<docTitle>
 		<titlePart type="main">ORESTE ET LES FURIES</titlePart>
@@ -136,7 +129,6 @@
 </front>
 <body>
 <div type="act" n="1">
-                <head/>
 <stage type="decor/music">Le théâtre représente le Temple d'Apollon. On y voit arriver Oreste, un poignard ensanglanté à la main, les Furies entrent après lui. Après chaque alinéa, on doit entendre une musique analogue aux sentiments qui agitent Oreste.</stage>
 <div type="scene" n="1">
                     <head>SCÈNE PREMIÈRE. Oreste, Les Furies.</head>

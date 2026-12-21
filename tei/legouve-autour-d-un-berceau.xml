@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001892" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001892" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/LEGOUVE_AUTOURDUNBERCEAU.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/LEGOUVE_AUTOURDUNBERCEAU.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/LEGOUVE_AUTOURDUNBERCEAU.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/bpt6k5662215v</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k5662215v">https://gallica.bnf.fr/ark:/12148/bpt6k5662215v</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1878">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1875-05-12">
+                        <desc>Jouée pour la première fois à Paris, dans la salle du Conservatoire, le 12 mai 1875.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -61,17 +67,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1878">
-                <desc/>
-            </event>
-            <event type="premiere" when="1875-05-12">
-                <desc>Jouée pour la première fois à Paris, dans la salle du Conservatoire, le 12 mai 1875.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">AUTOUR D'UN BERCEAU</titlePart>
@@ -103,7 +99,6 @@
                 <head>AUTOUR D'UN BERCEAU</head>
 <stage type="decor">Un petit salon. Une petite table de travail ; un portrait sur la table. Une veste du matin sur une chaise. Porte au fond, fenêtre donnant sur un jardin, porte donnant dans une chambre.</stage>
 <div type="scene" n="1">
-                    <head/>
 <sp who="#marie">
                         <speaker>MARIE.</speaker>
                         <stage type="decor/stand/toward">Au lever du rideau, elle est debout sur le seuil de la porte de gauche et parle à la cantonade. La cantonade est un petit enfant couché dans un berceau, dans la chambre voisine.</stage>

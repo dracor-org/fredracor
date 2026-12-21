@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001882" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001882" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -25,16 +25,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/GRENET-DANCOURT_CHASSE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/GRENET-DANCOURT_CHASSE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/GRENET-DANCOURT_CHASSE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/bpt6k64690330#</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k64690330#">https://gallica.bnf.fr/ark:/12148/bpt6k64690330#</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1883">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -58,14 +61,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1883">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LA CHASSE</titlePart>
@@ -88,9 +84,7 @@
 <div type="acte" n="1">
                 <head>LA CHASSE</head>
 <div type="scene" n="1">
-                    <head/>
 <sp who="#le-recitant">
-                        <speaker/>
                         <note type="L">Edmond Gondinet (1828-1888) dramaturge et librettiste français.</note>
                         <stage type="dedicace">À monsieur Edmond Gondinet.</stage>
                         <l n="1">Tontaine ! La meute égayée</l>

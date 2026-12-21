@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001133" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001133" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -23,16 +23,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/POINSINET_PHILOSOPHESDEBOIS.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/POINSINET_PHILOSOPHESDEBOIS.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/POINSINET_PHILOSOPHESDEBOIS.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">http://gallica.bnf.fr/ark:/12148/bpt6k837844</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="http://gallica.bnf.fr/ark:/12148/bpt6k837844">http://gallica.bnf.fr/ark:/12148/bpt6k837844</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1760">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1760-05-02">
+                        <desc>Représenté pour la première foi sur son théâtre le 20 juillet 1760..</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -75,17 +81,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1760">
-                <desc/>
-            </event>
-            <event type="premiere" when="1760-05-02">
-                <desc>Représenté pour la première foi sur son théâtre le 20 juillet 1760..</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 <front>
 		<docTitle>
 			<titlePart type="main">LES PHILOSOPHES DE BOIS</titlePart>
@@ -131,7 +127,6 @@
 </front>
 <body>
 <div type="act" n="1">
-                <head/>
 <div type="scene" n="1">
                     <head>SCÈNE PREMIÈRE. Monsieur Fagot, Monsieur Sapin.</head>
 <sp who="#monsieur-fagot">

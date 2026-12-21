@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000968" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000968" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,16 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/MILLEVOYE_DIALOGUELUCIENBOILEAU.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/MILLEVOYE_DIALOGUELUCIENBOILEAU.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/MILLEVOYE_DIALOGUELUCIENBOILEAU.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1827">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -60,14 +60,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1827">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 <front>
 		<docTitle>
 			<titlePart type="main">LUCIEN BOILEAU</titlePart>
@@ -91,7 +84,6 @@
 <div type="act" n="1">
                 <head>LUCIEN, BOILEAU.</head>
 <div type="scene" n="1">
-                    <head/>
 <sp who="#lucien">
                         <speaker>LUCIEN.</speaker>
                         <stage type="explicit">Là régnait Despréaux, leur maître en l'art d'écrire (VOLT., Temple du Goût.)</stage>

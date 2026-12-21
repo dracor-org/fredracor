@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000929" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000929" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/MARIVAUX_ECOLEDESMERES.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/MARIVAUX_ECOLEDESMERES.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/MARIVAUX_ECOLEDESMERES.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <bibl type="wikidata">
+                    <idno>Q3205216</idno>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1732">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1732-07-25">
+                        <desc>Représentée pour la première fois par les comédiens Italiens le 25 juillet 1732.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -79,20 +85,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listRelation>
-            <relation name="wikidata" active="https://dracor.org/entity/fre000929" passive="http://www.wikidata.org/entity/Q3205216"/>
-        </listRelation>
-        <listEvent>
-            <event type="print" when="1732">
-                <desc/>
-            </event>
-            <event type="premiere" when="1732-07-25">
-                <desc>Représentée pour la première fois par les comédiens Italiens le 25 juillet 1732.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">L'ÉCOLE DES MÈRES</titlePart>
@@ -126,7 +119,6 @@
 	</front>
 <body>
 <div type="act" n="1">
-                <head/>
 <div type="scene" n="1">
                     <head>SCÈNE PREMIÈRE. Eraste, sous le nom de La Ramée et avec une livrée, Lisette.</head>
 <sp who="#lisette">

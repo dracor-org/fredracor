@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001942" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001942" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -68,16 +68,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/TRIANON_ORFA.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/TRIANON_ORFA.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/TRIANON_ORFA.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/bpt6k9784982x</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k9784982x">https://gallica.bnf.fr/ark:/12148/bpt6k9784982x</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1858">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1852-12-29">
+                        <desc>REPRÉSENTÉ, POUR LA PREMIÈRE FOIS, A PARIS, À L'ACADÉMIE IMPÉRIALE DE MUSIQUE, LE.29 DÉCEMBRE 1852.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -120,17 +126,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1858">
-                <desc/>
-            </event>
-            <event type="premiere" when="1852-12-29">
-                <desc>REPRÉSENTÉ, POUR LA PREMIÈRE FOIS, A PARIS, À L'ACADÉMIE IMPÉRIALE DE MUSIQUE, LE.29 DÉCEMBRE 1852.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 <front>
 		<docTitle>
 			<titlePart type="main">ORFA</titlePart>
@@ -262,7 +258,6 @@
                 <head>ACTE PREMIER</head>
 <stage type="decor/pantomime">Le théâtre représente la plage de Rejkjavik, en Islande. À la droite du spectateur s'élèvent l'autel et la statue de Loki, le dieu du feu, dont le culte fut renversé par les dogmes supérieurs du dieu Odin. La statue tient un marteau dans sa main droite. En avant de l'autel se voit la demeure des prêtres de Loki. Elle s'appuie contre de hautes falaises qui s'enfuient vers le fond, laissant à découvert un Océan de glace hérissé de pics énormes. Le mont Hécla, le volcan de l'Islande, se dresse dans un sombre lointain, à l'extrémité de la courbe immense décrite par les falaises. Au lever de la toile, un beau feu de branches mortes flambe sur la plage et se répercute sur la glace et sur les roches. L'aube commence à peine. Autour du fèu se chauffent et devisent gaiement des Islandais et des Islandaises, tandis que plusieurs d'entre eux, debout sur les falaises, semblent faire sentinelle. Deux autres, sur le devant du théâtre, s'entretiennent de leur jeune maître, Lodbrog le chasseur, qui va épouser, ce matin même, la plus jolie fille de Reikiavik. On les appelle pour vider, de nouveau, quelques coupes d'hydromel. Ils se rapprochent du feu. Cependant le jour succède graduellement à l'aube.</stage>
 <div type="scene" n="2">
-                    <head/>
 <stage>Tout à coup, les sentinelles, debout sur les falaises, vive se peint sur tous les visages. Ce sont les fiancés qui arrivent, suivis de leur famille. Un élégant traîneau, attelé de deux poneys, s'élance jusque sur le devant du théâtre. Une jeune fille, enveloppée de fourrures, et un jeune homme y sont assis. Ce sont Orfa et Lodbrog, les deux fiancés. D'autres traîneaux se succèdent. On met pied à terre. La famille de Lodbrog et celle d'Orfa s'adressent des félicitations mutuelles.</stage>
 <sp who="#famille-de-lodbrock">
                         <speaker>[FAMILLE DE LODBROCK]</speaker>
@@ -389,7 +384,6 @@ qui soudain jette des flammes comme pour montrer le chemin à Lodbrog.</stage>
 <div type="acte" n="2">
                 <head>ACTE DEUXIÈME</head>
 <div type="pantomime" n="1">
-                    <head/>
 <stage type="decor/narration">La scène se passe dans le cratère même du mont Hécla. On pénètre dans le cratère par un escalier d'or que gardent les forgerons du volcan. Le long des pentes intérieures ruissellent des cascades d'escarboucles qui se jettent dans un lac d'argent. Le devant du théâtre représente un parterre émaillé de fleurs et entrecoupé d'arbres. Les fleurs sont d'opales, de rubis, d'émeraudes et d'améthystes ; le tronc et les branches des arbres sont d'argent ; les fruits d'or ou de rubis. Des hamacs de soie sont suspendus aux branches et des jeunes filles y reposent. Sur le lac d'argent flotte une nacelle d'or, emportant des jeunes filles endormies.Un éblouissant lit de repos incrusté de diamants se voit sur la droite du spectateur.</stage>
 <stage type="entrance/carry/faint/awake">Le Dieu Loki paraît, tenant dans ses bras Orfa, toujours évanouie. Il la dépose sur le lit de repos et l'admire, puis voyant qu'elle revient à elle, il fait un signe avec la main.</stage>
 <stage type="awake/entrance">Toutes les gracieuses habitantes du cratère se réveillent et accourent auprès du Dieu. Parmi elles se remarque le groupe des passions et des vices : l'Orgueil, l'Envie, l'Avarice, la Gourmandise, la Colère, l'Indolence et la Volupté. Ils sont représentés par sept belles jeunes filles ayant des attributs différents. Loki leur ordonne d'employer tout leur art pour préparer Orfa à ses séductions. Il faut qu'Orfa lui appartienne. L'Orgueil, la Gourmandise et la Volupté lui promettent la victoire.</stage> 

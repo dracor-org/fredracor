@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001235" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001235" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/ROSIMOND_AVOCATSAVETIER.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/ROSIMOND_AVOCATSAVETIER.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/ROSIMOND_AVOCATSAVETIER.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">http://gallica.bnf.fr/ark:/12148/bpt6k5628610x</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="http://gallica.bnf.fr/ark:/12148/bpt6k5628610x">http://gallica.bnf.fr/ark:/12148/bpt6k5628610x</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1683">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1670">
+                        <desc>Représentée pour la première fois en 1670 au Théâtre du Marais.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -79,17 +85,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1683">
-                <desc/>
-            </event>
-            <event type="premiere" when="1670">
-                <desc>Représentée pour la première fois en 1670 au Théâtre du Marais.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 <front>
 		<docTitle>
 			<titlePart type="main">L'AVOCAT SAVETIER</titlePart>
@@ -125,7 +121,6 @@
 </front>
 <body>
 <div type="act" n="1">
-                <head/>
 <div type="scene" n="1">
                     <head>SCÈNE I. Rosandre, Pancrace.</head>
 <sp who="#rosandre">
@@ -450,7 +445,7 @@
                     </sp>
 <sp who="#rosandre">
                         <speaker>ROSANDRE.</speaker>
-                        <l n="146" part="I">Ça, dit donc, <foreign xml:lang="latin">Ego sum</foreign>.</l>
+                        <l n="146" part="I">Ça, dit donc, <foreign xml:lang="la">Ego sum</foreign>.</l>
                     </sp>
 <sp who="#bagolin">
                         <speaker>BAGOLIN.</speaker>
@@ -459,7 +454,7 @@
 <sp who="#rosandre">
                         <speaker>ROSANDRE.</speaker>
                         <l n="146" part="M">
-                            <foreign xml:lang="latin">Avocatus</foreign>.</l>
+                            <foreign xml:lang="la">Avocatus</foreign>.</l>
                     </sp>
 <sp who="#bagolin">
                         <speaker>BAGOLIN.</speaker>
@@ -492,7 +487,7 @@
                         <speaker>BAGOLIN.</speaker>
                         <l n="152" part="F">Et bien, je prends la place,</l>
                         <l n="153">Et me résous enfin, pour les dix mille écus,</l>
-                        <l n="154">Me dire trente fois, je suis, <foreign xml:lang="latin">Avocatus</foreign>.</l>
+                        <l n="154">Me dire trente fois, je suis, <foreign xml:lang="la">Avocatus</foreign>.</l>
                         <l n="155">Mais après ses trois mots, si quelqu'un m'interroge.</l>
                         <note type="L">Faire Jacques d'éloge : s'enfuir, s'évader. [L]</note>
                         <l n="156">Vous répondrez, ou bien, je fais Jacques d'éloge.</l>
@@ -689,7 +684,7 @@
 <sp who="#rosandre">
                         <speaker>ROSANDRE.</speaker>
                         <l n="222" part="I">
-                            <foreign xml:lang="latin">Ego sum</foreign>.</l>
+                            <foreign xml:lang="la">Ego sum</foreign>.</l>
                     </sp>
 <sp who="#bagolin">
                         <speaker>BAGOLIN.</speaker>
@@ -698,7 +693,7 @@
 <sp who="#rosandre">
                         <speaker>ROSANDRE.</speaker>
                         <l n="222" part="F">
-                            <foreign xml:lang="latin">Advocatus</foreign>.</l>
+                            <foreign xml:lang="la">Advocatus</foreign>.</l>
                     </sp>
 <sp who="#bagolin">
                         <speaker>BAGOLIN.</speaker>
@@ -726,7 +721,7 @@
 <sp who="#bagolin">
                         <speaker>BAGOLIN.</speaker>
                         <l n="230" part="F">
-                            <foreign xml:lang="latin">Adbvocatus sunt</foreign>.</l>
+                            <foreign xml:lang="la">Adbvocatus sunt</foreign>.</l>
                         <l n="231">Non pas Advocatus des quinze à la douzaine,</l>
                         <l n="232">Puisque des plus savant, je suis le capitaine ; </l>
                         <l n="233">Mais des Advocatus, vénérable patron, </l>
@@ -784,7 +779,7 @@
                         <speaker>BAGOLIN.</speaker>
                         <l n="248">Depuis que ce jeune homme arrivant dans la ville,</l>
                         <l n="249">Pour avoir votre fille et vos dix mille écus.</l>
-                        <l n="250">M'apprit à décliner, je suis <foreign xml:lang="latin">Advocatus</foreign>.</l>
+                        <l n="250">M'apprit à décliner, je suis <foreign xml:lang="la">Advocatus</foreign>.</l>
                     </sp>
 <sp who="#rosandre">
                         <speaker>ROSANDRE.</speaker>
@@ -901,7 +896,7 @@
                         <speaker>BAGOLIN.</speaker>
                         <l n="301">Mais aussi, je prétends que les dix mille écus,</l>
                         <note type="L">Gousset : signifie aussi, une petite bourse qu'on attache à présent aux hauts de chausses et qu'on mettait autrefois sous l'aisselle, comme font encore aujourd'hui les paysans [XVIIème siècle NdR]. [F]</note>
-                        <l n="302">Viendront dans le gousset du sieur <foreign xml:lang="latin">Advocatus</foreign>.</l>
+                        <l n="302">Viendront dans le gousset du sieur <foreign xml:lang="la">Advocatus</foreign>.</l>
                     </sp>
 <sp who="#pancrace">
                         <speaker>PANCRACE.</speaker>
@@ -1187,7 +1182,7 @@
 <sp who="#le-docteur">
                         <speaker>LE DOCTEUR.</speaker>
                         <l n="400">
-                            <foreign xml:lang="latin">Mortalibus doctrina honnore est omnibus</foreign>.</l>
+                            <foreign xml:lang="la">Mortalibus doctrina honnore est omnibus</foreign>.</l>
                         <l n="401">Oui, le profond, savoir est un rare avantage,</l>
                         <l n="402">Il nous honore, et rien n'est comparable au sage,</l>
                         <l n="403">Sitôt que j'aurai vu ce gendre prétendu,</l>
@@ -1217,7 +1212,7 @@
                         <l n="413">Mais comme les savants semblent avoir en bute</l>
                         <l n="414">D'égayer leurs esprits toujours dans la dispute,</l>
                         <l n="415">Souffrez qu'à ce brillant qui me met à qui a,</l>
-                        <l n="416">Je puis se demander <foreign xml:lang="latin">quid est Justicia</foreign> ?</l>
+                        <l n="416">Je puis se demander <foreign xml:lang="la">quid est Justicia</foreign> ?</l>
                     </sp>
 <sp who="#bagolin">
                         <speaker>BAGOLIN.</speaker>
@@ -1229,8 +1224,8 @@
                     </sp>
 <sp who="#bagolin">
                         <speaker>BAGOLIN.</speaker>
-                        <l n="418">Je suis <foreign xml:lang="latin">Advocatus visage decrevice</foreign>,</l>
-                        <l n="419" part="I">Cela dit <foreign xml:lang="latin">et cetera</foreign>.</l>
+                        <l n="418">Je suis <foreign xml:lang="la">Advocatus visage decrevice</foreign>,</l>
+                        <l n="419" part="I">Cela dit <foreign xml:lang="la">et cetera</foreign>.</l>
                     </sp>
 <sp who="#le-docteur">
                         <speaker>LE DOCTEUR.</speaker>
@@ -1239,14 +1234,14 @@
 <sp who="#bagolin">
                         <speaker>BAGOLIN.</speaker>
                         <l n="419" part="F">On y va.</l>
-                        <l n="420">Mais toi-même réponds, <foreign xml:lang="latin">Quid est ce Justitia</foreign>.</l>
+                        <l n="420">Mais toi-même réponds, <foreign xml:lang="la">Quid est ce Justitia</foreign>.</l>
                     </sp>
 <sp who="#le-docteur">
                         <speaker>LE DOCTEUR.</speaker>
                         <l n="421">
-                            <foreign xml:lang="latin">Justicia est, Constans et perpetua Volontas</foreign>,</l>
+                            <foreign xml:lang="la">Justicia est, Constans et perpetua Volontas</foreign>,</l>
                         <l n="422">
-                            <foreign xml:lang="latin">Jus suum Cuiqué tribuendi</foreign>.</l>
+                            <foreign xml:lang="la">Jus suum Cuiqué tribuendi</foreign>.</l>
                         <l n="423">C'est une volonté pour les biens importante,</l>
                         <l n="424">Qu'on voit perpétuel et qu'on nomme Constante,</l>
                         <l n="425">À rendre à tout chacun ce qui leur appartient.</l>

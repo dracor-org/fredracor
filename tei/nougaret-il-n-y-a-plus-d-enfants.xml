@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001777" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001777" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/NOUGARET_ILNYAPLUSDENFANTS.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/NOUGARET_ILNYAPLUSDENFANTS.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/NOUGARET_ILNYAPLUSDENFANTS.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">http://gallica.bnf.fr/ark:/12148/bpt6k8711031</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="http://gallica.bnf.fr/ark:/12148/bpt6k8711031">http://gallica.bnf.fr/ark:/12148/bpt6k8711031</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1772">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1772-04-08">
+                        <desc>Représentée à Choisy-le-Roi devant SA MAJESTÉ, pour les Enfants de l'Ambigu Comique, le Mercredi 8 avril 1772.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -82,17 +88,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1772">
-                <desc/>
-            </event>
-            <event type="premiere" when="1772-04-08">
-                <desc>Représentée à Choisy-le-Roi devant SA MAJESTÉ, pour les Enfants de l'Ambigu Comique, le Mercredi 8 avril 1772.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 <front>
 	<docTitle>
 		<titlePart type="main">IL N'Y A PLUS D'ENFANTS</titlePart>

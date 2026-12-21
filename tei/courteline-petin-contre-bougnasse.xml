@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001669" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001669" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -23,16 +23,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/COURTELINE_PETINCONTREBOUGNASSE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/COURTELINE_PETINCONTREBOUGNASSE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/COURTELINE_PETINCONTREBOUGNASSE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/bpt6k11580090</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k11580090">https://gallica.bnf.fr/ark:/12148/bpt6k11580090</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1894">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -66,14 +69,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1894">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">PÉTIN CONTRE BOUGNASSE</titlePart>
@@ -101,7 +97,6 @@
 <div type="acte" n="1">
                 <head>PETIN CONTRE BOUGNASSE</head>
 <div type="scene" n="1">
-                    <head/>
 <sp who="#le-president">
                         <speaker>LE PRÉSIDENT, à un témoin qui achève se déposition.</speaker>
                         <p n="1">

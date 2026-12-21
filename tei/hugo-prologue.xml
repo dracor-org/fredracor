@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001550" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001550" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -22,16 +22,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/HUGO_PROLOGUE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/HUGO_PROLOGUE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/HUGO_PROLOGUE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">http://gallica.bnf.fr/ark:/12148/btv1b8617137c</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="http://gallica.bnf.fr/ark:/12148/btv1b8617137c">http://gallica.bnf.fr/ark:/12148/btv1b8617137c</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1830">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -61,14 +64,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1830">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">PROLOGUE</titlePart>
@@ -93,7 +89,6 @@
 <div type="acte" n="1">
                 <head>PROLOGUE</head>
 <div type="scene" n="1">
-                    <head/>
 <sp who="#jupiter">
                         <speaker>JUPITER.</speaker>
                         <l n="1">Vous, Tragédie, et toi, Comédie, approchez.</l>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000698" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000698" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -27,16 +27,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/GENLIS_RETOURDETOBIE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/GENLIS_RETOURDETOBIE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/GENLIS_RETOURDETOBIE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <bibl type="wikidata">
+                    <idno>Q123529815</idno>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1829">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -85,17 +88,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listRelation>
-            <relation name="wikidata" active="https://dracor.org/entity/fre000698" passive="http://www.wikidata.org/entity/Q123529815"/>
-        </listRelation>
-        <listEvent>
-            <event type="print" when="1829">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LE RETOUR DU JEUNE TOBIE</titlePart>

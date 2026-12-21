@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001704" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001704" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -26,16 +26,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/GRENET-DANCOURT_PARIS.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/GRENET-DANCOURT_PARIS.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/GRENET-DANCOURT_PARIS.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/bpt6k6469034d</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k6469034d">https://gallica.bnf.fr/ark:/12148/bpt6k6469034d</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1883">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -59,14 +62,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1883">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">PARIS</titlePart>
@@ -90,10 +86,8 @@
 <div type="acte" n="1">
                 <head>PARIS</head>
 <div type="scene" n="1">
-                    <head/>
 <stage type="dedicace">À mon ami Moynet.</stage>
 <sp who="#le-recitant">
-                        <speaker/>
                         <p n="1">
 	<s n="1">Né à Rozières_les_Virginales, 147 habitants, j'éprouvais depuis ma naissance un ardent désir de voir la capitale. </s>
 	<s n="2">- Je l'ai vue... </s>

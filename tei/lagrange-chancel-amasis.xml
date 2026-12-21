@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000833" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000833" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/LAGRANGECHANCEL_AMASIS.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/LAGRANGECHANCEL_AMASIS.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/LAGRANGECHANCEL_AMASIS.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1701">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1701-12-13">
+                        <desc>Représentée pour la première lois, le 13 décembre 1701.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -85,17 +88,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1701">
-                <desc/>
-            </event>
-            <event type="premiere" when="1701-12-13">
-                <desc>Représentée pour la première lois, le 13 décembre 1701.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">AMASIS</titlePart>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000993" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000993" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -26,16 +26,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/MOLIERE_AMANTSMAGNIFIQUES.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/MOLIERE_AMANTSMAGNIFIQUES.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/MOLIERE_AMANTSMAGNIFIQUES.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/bpt6k15251959/f15.item</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k15251959/f15.item">https://gallica.bnf.fr/ark:/12148/bpt6k15251959/f15.item</ref>
+                </bibl>
+                <bibl type="wikidata">
+                    <idno>Q3230474</idno>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1670">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -171,17 +177,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listRelation>
-            <relation name="wikidata" active="https://dracor.org/entity/fre000993" passive="http://www.wikidata.org/entity/Q3230474"/>
-        </listRelation>
-        <listEvent>
-            <event type="print" when="1670">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LES AMANTS MAGNIFIQUES</titlePart>
@@ -2880,7 +2876,6 @@
                 <head>SIXIÈME INTERMÈDE.</head>
 <stage type="decor/entrance/music"> Qui est la solennité des Jeux Pythiens. Le théâtre est une grande salle en manière d'amphithéâtre, ouverte d'une grande arcade, dans le fond, au-dessus de laquelle est une tribune fermée d'un rideau ; et dans l'éloignement paraît un autel pour le sacrifice. Six hommes, presque nus, portant chacun une hache sur l'épaule, comme ministres du sacrifice, entrent par le portique, au son des violons, et sont suivis de deux Sacrificateurs musiciens, et d'une Prêtresse musicienne, et leur suite.</stage>
 <div type="scene" n="1">
-                    <head/>
 <sp who="#la-pretresse">
                         <speaker>LA PRÊTRESSE.</speaker>
                         <l n="248">Chantez, peuples, chantez, en mille et mille lieux,</l>

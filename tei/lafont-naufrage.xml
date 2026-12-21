@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000826" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000826" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/LAFONT_NAUFRAGE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/LAFONT_NAUFRAGE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/LAFONT_NAUFRAGE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1710">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1710-06-14">
+                        <desc>Représentée, pour la première fois, le 14 juin 1710 au Théâtre de la rue des Fossés Saint-Germain.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -85,17 +88,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1710">
-                <desc/>
-            </event>
-            <event type="premiere" when="1710-06-14">
-                <desc>Représentée, pour la première fois, le 14 juin 1710 au Théâtre de la rue des Fossés Saint-Germain.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LE NAUFRAGE</titlePart>
@@ -147,7 +140,6 @@
 </front>
 <body>
 <div type="act" n="1">
-                <head/>
 <stage type="decor">Le théâtre représente une île sauvage. On y voit quelques habitations dans des rochers et escarpés ; dans l'enfoncement on découvre la mer dont le rivage est couvert de débris de vaisseaux.</stage>
 <div type="scene" n="1">
                     <head>SCÈNE I. Éliante, Marise.</head>

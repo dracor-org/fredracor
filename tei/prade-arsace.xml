@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001146" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001146" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -23,16 +23,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/PRADE_ARSACE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/PRADE_ARSACE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/PRADE_ARSACE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">http://gallica.bnf.fr/ark:/12148/bpt6k5740797h</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="http://gallica.bnf.fr/ark:/12148/bpt6k5740797h">http://gallica.bnf.fr/ark:/12148/bpt6k5740797h</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1666">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1662-11-03">
+                        <desc>Représenté pour la première fois le 3 novembre 1662 au Théâtre du Palais-Royal</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -72,17 +78,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1666">
-                <desc/>
-            </event>
-            <event type="premiere" when="1662-11-03">
-                <desc>Représenté pour la première fois le 3 novembre 1662 au Théâtre du Palais-Royal</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">ARSACE, ROI DES PARTHES</titlePart>

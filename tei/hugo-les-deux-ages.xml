@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001887" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001887" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -23,16 +23,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/HUGO_DEUXAGES.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/HUGO_DEUXAGES.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/HUGO_DEUXAGES.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/bpt6k37488m/f313.item</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k37488m/f313.item">https://gallica.bnf.fr/ark:/12148/bpt6k37488m/f313.item</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1885">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -59,14 +62,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1885">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LES DEUX ÂGES</titlePart>
@@ -90,7 +86,6 @@
 <div type="acte" n="1">
                 <head>LES DEUX ÂGES</head>
 <div type="scene" n="1">
-                    <head/>
 <sp who="#le-vieillard">
                         <speaker>LE VIEILLARD.</speaker>
                         <l n="1" part="I">Ô mon fils, où cours-tu ?</l>

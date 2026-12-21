@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000073" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000073" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -21,16 +21,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/BARANTEDUFRESNY_FEES.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/BARANTEDUFRESNY_FEES.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/BARANTEDUFRESNY_FEES.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1694">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1697-03-02">
+                        <desc>Représentée pour la première fois par les Comédiens Italiens du Roi dans leur Hôtel de Bourgogne le deuxième jour de Mars 1697.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -91,17 +94,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1694">
-                <desc/>
-            </event>
-            <event type="premiere" when="1697-03-02">
-                <desc>Représentée pour la première fois par les Comédiens Italiens du Roi dans leur Hôtel de Bourgogne le deuxième jour de Mars 1697.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LES FÉES OU LES CONTES DE MA MÈRE L'OYE. </titlePart>
@@ -149,7 +142,6 @@
 </front>
 <body>
 <div type="acte" n="1">
-                <head/>
 <div type="scene" n="1">
                     <head>SCÈNE I. Pierrot, Octave.</head>
 <stage type="entrance/decor/fly">Pierrot conduit Octave dans un Chariot volant. Après qu'ils ont mis pied à terre, il dit :</stage>

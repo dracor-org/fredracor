@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001925" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001925" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -26,16 +26,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/SCHELER_AIGUILLEUR.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/SCHELER_AIGUILLEUR.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/SCHELER_AIGUILLEUR.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/bpt6k11704066</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k11704066">https://gallica.bnf.fr/ark:/12148/bpt6k11704066</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1895">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -59,14 +62,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1895">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">L'AIGUILLEUR</titlePart>
@@ -99,9 +95,7 @@
 <div type="acte" n="1">
                 <head>L'AIGUILLEUR</head>
 <div type="scene" n="1">
-                    <head/>
 <sp who="#le-narrateur">
-                        <speaker/>
                         <l n="1">C'était à Wissembourg le plus joyeux luron</l>
                         <l n="2">Qu'on connût, et chacun l'aimait, le forgeron</l>
                         <l n="3">Walter, du plus petit jusqu'à Monsieur le Maire.</l>

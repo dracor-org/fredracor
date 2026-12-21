@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001306" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001306" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -26,16 +26,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/SAINT-FOIX_ORACLE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/SAINT-FOIX_ORACLE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/SAINT-FOIX_ORACLE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <bibl type="wikidata">
+                    <idno>Q108607232</idno>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1775">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1740-03-22">
+                        <desc>Représentée par les Comédiens Français, le 22 Mars 1740.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -69,20 +75,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listRelation>
-            <relation name="wikidata" active="https://dracor.org/entity/fre001306" passive="http://www.wikidata.org/entity/Q108607232"/>
-        </listRelation>
-        <listEvent>
-            <event type="print" when="1775">
-                <desc/>
-            </event>
-            <event type="premiere" when="1740-03-22">
-                <desc>Représentée par les Comédiens Français, le 22 Mars 1740.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">L'ORACLE</titlePart>
@@ -109,7 +102,6 @@
 </front>
 <body>
 <div type="act" n="1">
-                <head/>
 <div type="scene" n="1">
                     <head>SCÈNE PREMIERE.</head>
 <sp who="#la-fee">

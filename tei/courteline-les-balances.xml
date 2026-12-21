@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001656" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001656" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,25 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/COURTELINE_BALANCES.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/COURTELINE_BALANCES.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/COURTELINE_BALANCES.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/bpt6k56733047</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k56733047">https://gallica.bnf.fr/ark:/12148/bpt6k56733047</ref>
+                </bibl>
+                <bibl type="wikidata">
+                    <idno>Q3230931</idno>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1929">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1901-11-26">
+                        <desc>Représentée pour la première fois au Théâtre Antoine, le 26 novembre 1901.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -64,20 +73,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listRelation>
-            <relation name="wikidata" active="https://dracor.org/entity/fre001656" passive="http://www.wikidata.org/entity/Q3230931"/>
-        </listRelation>
-        <listEvent>
-            <event type="print" when="1929">
-                <desc/>
-            </event>
-            <event type="premiere" when="1901-11-26">
-                <desc>Représentée pour la première fois au Théâtre Antoine, le 26 novembre 1901.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LES BALANCES</titlePart>
@@ -108,7 +104,6 @@
                 <head>LES BALANCES</head>
 <stage type="location/furniture/decor">La scène se passe chez Lonjumel. - Ameublement sobre et sombre de petit avocat de province.</stage>
 <div type="scene" n="1">
-                    <head/>
 <stage type="sit/location/furniture/read">Au lever du rideau, Lonjumel est en scène, assis à sa table de travail et consultant ses dossiers.</stage>
 <sp who="#un-domestique">
                         <speaker>UN DOMESTIQUE, sur le seuil de la porte.</speaker>

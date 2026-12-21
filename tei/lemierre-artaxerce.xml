@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000872" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000872" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -23,16 +23,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/LEMIERRE_ARTAXERCE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/LEMIERRE_ARTAXERCE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/LEMIERRE_ARTAXERCE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">http://gallica.bnf.fr/ark:/12148/bpt6k57723787</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="http://gallica.bnf.fr/ark:/12148/bpt6k57723787">http://gallica.bnf.fr/ark:/12148/bpt6k57723787</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1768">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1766-08-20">
+                        <desc>Représentée par les Comédiens Français le 20 Août 1766, et remise au Théâtre le 17 Décembre 1767.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -75,17 +81,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1768">
-                <desc/>
-            </event>
-            <event type="premiere" when="1766-08-20">
-                <desc>Représentée par les Comédiens Français le 20 Août 1766, et remise au Théâtre le 17 Décembre 1767.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 <front>
 		<docTitle>
 			<titlePart type="main">ARTAXERCE</titlePart>

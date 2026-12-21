@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001791" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001791" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -27,16 +27,25 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/SEDAINE_PHILOSOPHESANSLESAVOIR.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/SEDAINE_PHILOSOPHESANSLESAVOIR.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/SEDAINE_PHILOSOPHESANSLESAVOIR.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/btv1b8614604s</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/btv1b8614604s">https://gallica.bnf.fr/ark:/12148/btv1b8614604s</ref>
+                </bibl>
+                <bibl type="wikidata">
+                    <idno>Q3225581</idno>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1766">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1765-11-02">
+                        <desc>Représentée par les COmédiens Français ordinaires du Roi le 2 novembre 1765.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -94,20 +103,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listRelation>
-            <relation name="wikidata" active="https://dracor.org/entity/fre001791" passive="http://www.wikidata.org/entity/Q3225581"/>
-        </listRelation>
-        <listEvent>
-            <event type="print" when="1766">
-                <desc/>
-            </event>
-            <event type="premiere" when="1765-11-02">
-                <desc>Représentée par les COmédiens Français ordinaires du Roi le 2 novembre 1765.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 <front>
 	<docTitle>
 		<titlePart type="main">LE PHILOSOPHE SANS LE SAVOIR</titlePart>

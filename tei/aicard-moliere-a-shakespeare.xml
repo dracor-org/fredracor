@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001566" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001566" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -27,16 +27,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/AICARD_MOLIEREASCHAKESPEARE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/AICARD_MOLIEREASCHAKESPEARE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/AICARD_MOLIEREASCHAKESPEARE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/bpt6k96116621</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k96116621">https://gallica.bnf.fr/ark:/12148/bpt6k96116621</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1879">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1879-06-02">
+                        <desc>Représentations de la Comédie Française le 2 juin 1879, À GAIETY-THEATRE</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -60,17 +66,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1879">
-                <desc/>
-            </event>
-            <event type="premiere" when="1879-06-02">
-                <desc>Représentations de la Comédie Française le 2 juin 1879, À GAIETY-THEATRE</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">MOLIÈRE À SHAKESPEARE</titlePart>
@@ -98,11 +94,9 @@
 <div type="acte" n="1">
                 <head>MOLIÈRE A SHAKESPEARE</head>
 <div type="scene" n="1">
-                    <head/>
 <stage type="explicit">L'acteur, en présence des deux bustes de Shakespeare et de Molière, et entouré de tous les comédiens du Théâtre-Français, salue d'abord Shakespeare.</stage>
 <stage type="explicit">The actor, - in the presence of the two busts of Shakespeare and Molière, and surrounded by all the artists of the « Théâtre-Français », - bowsfirst to Shakespeare.</stage>
 <sp who="#narrateur">
-                        <speaker/>
                         <ab type="quatrain"><!--<poem>-->
 <lg n="1">
 	<l n="1" part="I">SHAKESPEARE !</l>

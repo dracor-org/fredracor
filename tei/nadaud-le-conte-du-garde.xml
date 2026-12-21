@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001774" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001774" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -23,16 +23,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/NADAUD_CONTEDUGARDE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/NADAUD_CONTEDUGARDE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/NADAUD_CONTEDUGARDE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">http://gallica.bnf.fr/ark:/12148/bpt6k2079440</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="http://gallica.bnf.fr/ark:/12148/bpt6k2079440">http://gallica.bnf.fr/ark:/12148/bpt6k2079440</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1881">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -56,14 +59,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1881">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LE CONTE DU GARDE</titlePart>
@@ -85,10 +81,8 @@
 <div type="acte" n="1">
                 <head>LE CONTE DU GARDE</head>
 <div type="scene" n="1">
-                    <head/>
 <stage type="dedicace">À C. Coquelin.</stage>
 <sp who="#un-garde">
-                        <speaker/>
                         <l n="1">En Bretagne, et peut-être ailleurs, on se délasse</l>
                         <l n="2">À faire la veillée après un jour de chasse.</l>
                         <l n="3">Tous les gens sont rangés à distance du feu ;</l>

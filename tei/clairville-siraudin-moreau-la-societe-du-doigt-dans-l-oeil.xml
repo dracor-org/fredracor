@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001863" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001863" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -42,16 +42,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/CLAIRVILLE-SIRAUDIN-MOREAU_SOCIETEDUDOIGTDANSLOEIL.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/CLAIRVILLE-SIRAUDIN-MOREAU_SOCIETEDUDOIGTDANSLOEIL.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/CLAIRVILLE-SIRAUDIN-MOREAU_SOCIETEDUDOIGTDANSLOEIL.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/bpt6k9684621z</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k9684621z">https://gallica.bnf.fr/ark:/12148/bpt6k9684621z</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1860">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -84,14 +87,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1860">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LA SOCIÉTÉ DU DOIGT DANS L'OEIL</titlePart>
@@ -1316,7 +1312,7 @@ angles du fond. 4 droite, au premier plan, une petite table à ouvrages à gauch
 	<s n="1">Je sais tout.</s>
 </p>
                     </sp>
-<sp who="#louise-">
+<sp who="#louise">
                         <speaker>LOUISE, vivement. </speaker>
                         <p n="27">
 	<s n="1">Vous savez ? </s>

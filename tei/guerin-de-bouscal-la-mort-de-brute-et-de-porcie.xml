@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001883" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001883" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -27,16 +27,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/GUERINDEBOUSCAL_MORTDEBRUTE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/GUERINDEBOUSCAL_MORTDEBRUTE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/GUERINDEBOUSCAL_MORTDEBRUTE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/bpt6k716082</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k716082">https://gallica.bnf.fr/ark:/12148/bpt6k716082</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1637">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1645">
+                        <desc>Représenté pour le première fois en 1645.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -133,17 +139,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1637">
-                <desc/>
-            </event>
-            <event type="premiere" when="1645">
-                <desc>Représenté pour le première fois en 1645.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 <front>
 		<docTitle>
 			<titlePart type="main">LA MORT DE BRUTE ET DE PORCIE</titlePart>
@@ -212,9 +208,7 @@
 <div type="prologue" n="1">
                 <head>PROLOGUE DE LA RENOMMEE.</head>
 <div type="scene">
-                    <head/>
 <sp who="#locuteur-du-prologue">
-                        <speaker/>
                         <l n="1">Éprise d'un ardent désir</l>
                         <l n="2">De voir les véritables sources</l>
                         <l n="3">Des grands sujets de tant de courses</l>

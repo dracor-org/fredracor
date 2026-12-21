@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001678" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001678" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -35,16 +35,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/DANCHET_CAMILLE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/DANCHET_CAMILLE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/DANCHET_CAMILLE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/bpt6k1513391f</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k1513391f">https://gallica.bnf.fr/ark:/12148/bpt6k1513391f</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1717">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1717-11-09">
+                        <desc>Répesentée pour la première fois par L'Académie Royale de Musique le Mardi neuf Novembre 1717.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -171,17 +177,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1717">
-                <desc/>
-            </event>
-            <event type="premiere" when="1717-11-09">
-                <desc>Répesentée pour la première fois par L'Académie Royale de Musique le Mardi neuf Novembre 1717.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">CAMILLE, REINE DES VOLSQUES</titlePart>
@@ -355,7 +351,7 @@ Seine, Choeurs de Peuples, Suite de Flore, Suite de Zephire;</head>
                         <l n="19">Que sur vos pas tout y respire</l>
                         <l n="20">L'Amour, les Plaisirs et les Jeux.</l>
                     </sp>
-<sp who="#flore #zephire-">
+<sp who="#flore #zephire">
                         <speaker>FLORE et ZEPHIRE ensemble.</speaker>
                         <l n="21">Suivez Zephire et Flore,</l>
                         <l n="22">Volez, régnez, tendres Amours,</l>

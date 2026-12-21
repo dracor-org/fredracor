@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001437" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001437" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/VOLTAIRE_ORIGINAUX.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/VOLTAIRE_ORIGINAUX.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/VOLTAIRE_ORIGINAUX.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <bibl type="wikidata">
+                    <idno>Q56296265</idno>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1732">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1732">
+                        <desc>Représenté pour la première fois en 1732 dans un théâtre particulier.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -97,20 +103,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listRelation>
-            <relation name="wikidata" active="https://dracor.org/entity/fre001437" passive="http://www.wikidata.org/entity/Q56296265"/>
-        </listRelation>
-        <listEvent>
-            <event type="print" when="1732">
-                <desc/>
-            </event>
-            <event type="premiere" when="1732">
-                <desc>Représenté pour la première fois en 1732 dans un théâtre particulier.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 		<front>
 			<docTitle>
 				<titlePart type="main">LES ORIGINAUX OU MONSIEUR DU CAP-VERT</titlePart>
@@ -4589,7 +4582,6 @@
 <div type="ballet" n="6">
                 <head>ENTRÉE DE DIVERSES NATIONS</head>
 <div type="scene" n="1">
-                    <head/>
 <stage type="danse/sing">Après la danse, une Turque chante.</stage>
 <sp who="#une-turque">
                         <speaker>UNE TURQUE.</speaker>

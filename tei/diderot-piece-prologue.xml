@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000501" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000501" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -25,16 +25,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/DIDEROT_PIECEPROLOGUE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/DIDEROT_PIECEPROLOGUE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/DIDEROT_PIECEPROLOGUE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1771">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1760">
+                        <desc>Représentée pour la première fois en 1760 au Théâtre de Marseille.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -92,17 +95,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1771">
-                <desc/>
-            </event>
-            <event type="premiere" when="1760">
-                <desc>Représentée pour la première fois en 1760 au Théâtre de Marseille.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 <front>
 	<docTitle>
 		<titlePart type="main">LA PIÈCE ET LE PROLOGUE</titlePart>
@@ -160,7 +153,6 @@
 </front>
 <body>
 <div type="act" n="1">
-                <head/>
 <div type="scene" n="1">
                     <head>SCÈNE PREMIÈRE. Madame de Chepy, Mademoiselle Beaulieu, Picard, Flamand.</head>
 <sp who="#madame-de-chepy">

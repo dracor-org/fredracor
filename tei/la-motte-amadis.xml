@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000843" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000843" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -37,16 +37,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/LAMOTTE_AMADIS.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/LAMOTTE_AMADIS.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/LAMOTTE_AMADIS.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1752">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1699-03-26">
+                        <desc>Représentée par l'Académie Royale de Musique, pour la première fois, le 26 Mars 1699.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -116,17 +119,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1752">
-                <desc/>
-            </event>
-            <event type="premiere" when="1699-03-26">
-                <desc>Représentée par l'Académie Royale de Musique, pour la première fois, le 26 Mars 1699.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">AMADIS DE GRÈCE</titlePart>
@@ -240,7 +233,6 @@
                 <head>PROLOGUE</head>
 <stage type="decor">Le théâtre représente un Monument magnifique élevé à la gloire d'Amadis de Grèce. Aux côtés d'une allée de lauriers, on voit des statues qui marquent les vertus de ce Héros. Au milieu est un amphithéâtre sur lequel s'élève une pyramide entre quatre colonnes, dont les piédestaux sont ornés de bas-reliefs qui représentent les exploits d'Amadis. La pyramide a de pareils ornements. On y voit de plus le chiffre d'Amadis entre deux Renommées, et en haut l'ardente épée qui était la devise de ce Chevalier.</stage>
 <div type="scene" n="1">
-                    <head/>
 <sp who="#zirphee">
                         <speaker>ZIRPHÉE.</speaker>
                         <l n="1">Tout célèbre ici le courage</l>

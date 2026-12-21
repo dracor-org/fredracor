@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000949" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000949" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,25 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/MARIVAUX_REUNIONDESAMOURS.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/MARIVAUX_REUNIONDESAMOURS.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/MARIVAUX_REUNIONDESAMOURS.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">http://gallica.bnf.fr/ark:/12148/bpt6k1088030</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="http://gallica.bnf.fr/ark:/12148/bpt6k1088030">http://gallica.bnf.fr/ark:/12148/bpt6k1088030</ref>
+                </bibl>
+                <bibl type="wikidata">
+                    <idno>Q3212613</idno>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1732">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1731-11-05">
+                        <desc>Représentée pour la première fois Par les comédiens français Le 5 novembre 1731.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -79,20 +88,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listRelation>
-            <relation name="wikidata" active="https://dracor.org/entity/fre000949" passive="http://www.wikidata.org/entity/Q3212613"/>
-        </listRelation>
-        <listEvent>
-            <event type="print" when="1732">
-                <desc/>
-            </event>
-            <event type="premiere" when="1731-11-05">
-                <desc>Représentée pour la première fois Par les comédiens français Le 5 novembre 1731.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LA RÉUNION DES AMOURS</titlePart>
@@ -129,7 +125,6 @@
 	</front>
 <body>
 <div type="act" n="1">
-                <head/>
 <div type="scene" n="1">
                     <head>SCÈNE PREMIÈRE. L'amour, Cupidon.</head>
 <stage type="location">L'Amour, qui entre d'un côté, Cupidon, de l'autre.</stage>

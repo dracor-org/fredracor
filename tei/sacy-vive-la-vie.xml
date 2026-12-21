@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001301" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001301" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,16 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/SACY_VIVELAVIE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/SACY_VIVELAVIE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/SACY_VIVELAVIE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1778">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -78,14 +78,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1778">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 		<front>
 			<docTitle>
 				<titlePart type="main">VIVE LA VIE</titlePart>
@@ -123,8 +116,7 @@
 	<note>Édition tirée de Claude-Louis-Michel de Sacy, La sympathie, dans Opuscules dramatiques, ou Nouveaux amusements de campagne, tome second, Paris, Chez Demonville, Imprimeur-Libraire de l'Académie française, 1778, p. 34-64. </note>
 </front>
 <body>
-<div type="act" n="1">
-                <head/> 
+<div type="act" n="1"> 
 <div type="scene" n="1">
                     <head>SCÈNE PREMIÈRE. Marthe, Scapin.</head>
 <sp who="#scapin">

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001169" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001169" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/QUINAULT_COMEDIESANSCOMEDIE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/QUINAULT_COMEDIESANSCOMEDIE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/QUINAULT_COMEDIESANSCOMEDIE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/bpt6k3151507?rk=643780;0</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k3151507?rk=643780;0">https://gallica.bnf.fr/ark:/12148/bpt6k3151507?rk=643780;0</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1657">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1655">
+                        <desc>Représenté pour la première fois en 1655, au Théâtre du Marais.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -154,17 +160,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1657">
-                <desc/>
-            </event>
-            <event type="premiere" when="1655">
-                <desc>Représenté pour la première fois en 1655, au Théâtre du Marais.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LA COMÉDIE SANS COMÉDIE</titlePart>

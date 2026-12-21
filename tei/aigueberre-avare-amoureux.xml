@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000005" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000005" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -25,16 +25,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/AIGUEBERRE_AVAREAMOUREUX.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/AIGUEBERRE_AVAREAMOUREUX.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/AIGUEBERRE_AVAREAMOUREUX.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">http://gallica.bnf.fr/ark:/12148/bpt6k58182419</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="http://gallica.bnf.fr/ark:/12148/bpt6k58182419">http://gallica.bnf.fr/ark:/12148/bpt6k58182419</ref>
+                </bibl>
+                <bibl type="wikidata">
+                    <idno>Q63215735</idno>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1781">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -80,17 +86,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listRelation>
-            <relation name="wikidata" active="https://dracor.org/entity/fre000005" passive="http://www.wikidata.org/entity/Q63215735"/>
-        </listRelation>
-        <listEvent>
-            <event type="print" when="1781">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">L'AVARE AMOUREUX</titlePart>
@@ -132,7 +128,6 @@
 </front>
 <body>
 <div type="act" n="1">
-                <head/>
 <div type="scene" n="1">
                     <head>SCÈNE PREMIÈRE. Argante, Nérine.</head>
 <sp who="#argante">

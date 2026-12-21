@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001200" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001200" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/RACINE_THEBAIDE64.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/RACINE_THEBAIDE64.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/RACINE_THEBAIDE64.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <bibl type="wikidata">
+                    <idno>Q3213141</idno>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1664">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1664-06-20">
+                        <desc>Représenté la première fois le 20 juin 1664 au Théâtre du Palais-Royal.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -82,20 +88,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listRelation>
-            <relation name="wikidata" active="https://dracor.org/entity/fre001200" passive="http://www.wikidata.org/entity/Q3213141"/>
-        </listRelation>
-        <listEvent>
-            <event type="print" when="1664">
-                <desc/>
-            </event>
-            <event type="premiere" when="1664-06-20">
-                <desc>Représenté la première fois le 20 juin 1664 au Théâtre du Palais-Royal.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LA THÉBAÏDE</titlePart>

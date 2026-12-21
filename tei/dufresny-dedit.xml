@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000539" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000539" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/DUFRESNY_DEDIT.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/DUFRESNY_DEDIT.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/DUFRESNY_DEDIT.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1719">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1719-05-12">
+                        <desc>Représentée la première fois le 12 mai 1719 au Théâtre de la rue des Fossés Saint-Germain.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -76,17 +79,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1719">
-                <desc/>
-            </event>
-            <event type="premiere" when="1719-05-12">
-                <desc>Représentée la première fois le 12 mai 1719 au Théâtre de la rue des Fossés Saint-Germain.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LE DÉDIT</titlePart>
@@ -119,7 +112,6 @@
 </front>
 <body>
 <div type="act" n="1">
-                <head/>
 <div type="scene" n="1">
                     <head>SCÈNE I. Isabelle, Valère, chacun de son côté sans se voir.</head>
 <sp who="#valere">

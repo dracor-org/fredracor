@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000416" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000416" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -30,16 +30,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/CUBIERES-PALMEZEAUX_DILIGENCEDELYON.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/CUBIERES-PALMEZEAUX_DILIGENCEDELYON.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/CUBIERES-PALMEZEAUX_DILIGENCEDELYON.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1786">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1777-01-19">
+                        <desc>Représentée au Palais-Royal le 19 Janvier, par les Comédiens de S.A.S Monseigneur le Comte de Beaujolais, pour l'ouverture de leur Théâtre.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -118,17 +121,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1786">
-                <desc/>
-            </event>
-            <event type="premiere" when="1777-01-19">
-                <desc>Représentée au Palais-Royal le 19 Janvier, par les Comédiens de S.A.S Monseigneur le Comte de Beaujolais, pour l'ouverture de leur Théâtre.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 <front>
 	<docTitle>
 		<titlePart type="main">LA DILIGENCE DE LYON</titlePart>

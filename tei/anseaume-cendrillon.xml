@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000042" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000042" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -23,16 +23,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/ANSEAUME_CENDRILLON.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/ANSEAUME_CENDRILLON.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/ANSEAUME_CENDRILLON.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">http://gallica.bnf.fr/ark:/12148/bpt6k5734399x</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="http://gallica.bnf.fr/ark:/12148/bpt6k5734399x">http://gallica.bnf.fr/ark:/12148/bpt6k5734399x</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1759">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1759-02-20">
+                        <desc>Représentée pour la première fois à la Foire Saint-Germain, le 20 Février 1759.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -87,17 +93,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1759">
-                <desc/>
-            </event>
-            <event type="premiere" when="1759-02-20">
-                <desc>Représentée pour la première fois à la Foire Saint-Germain, le 20 Février 1759.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 		<front>
 			<docTitle>
 				<titlePart type="main">CENDRILLON</titlePart>
@@ -141,7 +137,6 @@
 </front>
 <body>
 <div type="act" n="1">
-                <head/>
 <div type="scene" n="1">
                     <head>SCÈNE PREMIÈRE.</head>
 <sp who="#cendrillon">
