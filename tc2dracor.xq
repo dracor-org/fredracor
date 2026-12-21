@@ -16,6 +16,16 @@ declare variable $author-map := doc('authors.xml');
 
 declare variable $who-tokenize-pattern := '\s*(/|,|_)\s*';
 
+(: Elements that the DraCor schema warns about when empty. We drop empty ones
+  from the text. :)
+declare variable $drop-if-empty := (
+  "head",
+  "note",
+  "speaker",
+  "stage",
+  "titlePart"
+);
+
 declare variable $comedy-genres := (
   "comédie ballet",
   "comédie héroïque",
@@ -220,8 +230,15 @@ declare function local:to-elem ($node, $elem) {
     }
 };
 
+declare function local:is-empty-droppable($node as node()) as xs:boolean {
+  $node instance of element()
+  and local-name($node) = $drop-if-empty
+  and normalize-space($node) eq ''
+  and not($node/*)
+};
+
 declare function local:transform($nodes) {
-  for $node in $nodes
+  for $node in $nodes[not(local:is-empty-droppable(.))]
   return
     typeswitch ( $node )
 
