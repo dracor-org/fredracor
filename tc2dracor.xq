@@ -185,7 +185,13 @@ declare function local:attribute-to-comment($node as attribute()+) {
 };
 
 declare function local:translate($string as xs:string) as xs:string {
-  translate(lower-case($string), "_*[]’' áàâéèêíìîóòôúùû", '-------aaaeeeiiiooouuu')
+  translate(lower-case($string), "_*[]’' ", '-------')
+  (: strip diacritics (ï → i, ç → c, etc.) by decomposing and removing marks :)
+  => normalize-unicode('NFD')
+  => replace('\p{M}', '')
+  => replace('œ', 'oe')
+  => replace('æ', 'ae')
+  => replace('ß', 'ss')
   => replace('\.', '')
   => replace('^\-', '')
   => replace('^(\d+(?:e|nde?|eme?|ere?)?)-(.+)$', '$2-$1')
