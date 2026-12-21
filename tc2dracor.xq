@@ -922,9 +922,6 @@ declare function local:construct-tei (
               <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
             </availability>
           </bibl>
-          <bibl type="html">
-            <ref target="http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/{$orig-name}">Théâtre Classique (HTML)</ref>
-          </bibl>
 
           {if ($permalien) then
             <bibl type="originalSource">
