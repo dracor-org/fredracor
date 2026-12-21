@@ -105,10 +105,15 @@ declare function local:make-authors ($doc, $filename) {
   for $author in $doc//*:titleStmt/*:author
     let $content := normalize-space($author)
     let $isni := replace(normalize-space($author/@ISNI),' ', '')
-    let $normalized :=
-      $author-map//author[
-        name eq $content or ($isni and $isni = tei:author/tei:idno[@type="isni"])
-      ]/tei:author
+    (: An exact name match takes precedence over an ISNI match since some
+    original files carry wrong ISNIs or share an ISNI for different names. :)
+    let $by-name := $author-map//author[name eq $content]
+    let $normalized := (
+      if ($by-name) then $by-name
+      else $author-map//author[
+        $isni and $isni = tei:author/tei:idno[@type="isni"]
+      ]
+    )/tei:author
     where $content ne ""
 
     return if ($normalized) then (
