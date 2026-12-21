@@ -672,9 +672,12 @@ declare function local:transform($nodes) {
 
   default return
     element {QName('http://www.tei-c.org/ns/1.0', $node/local-name())} {
-      $node/@* except ($node/@type, $node/@id, $node/@xml.lang),
+      $node/@* except ($node/@type, $node/@id, $node/@xml:lang, $node/@xml.lang),
       if($node/@type[. = '']) then () else $node/@type, (: empty @type is not allowed :)
-      $node/@xml.lang ! attribute xml:lang { string(.) },
+      (: fix typo @xml.lang and invalid language name 'latin' :)
+      ($node/@xml:lang, $node/@xml.lang)[1] ! attribute xml:lang {
+        if (. = 'latin') then 'la' else string(.)
+      },
       local:transform($node/node())
     }
 };
@@ -869,17 +872,6 @@ declare function local:construct-tei (
       attribute when {string($premiere-elem/@date)},
       element {QName('http://www.tei-c.org/ns/1.0', 'desc')} {
         normalize-space($premiere-elem)
-      }
-    }
-  else ()
-
-  let $list-relation := if ($wikidata-id) then
-    element {QName('http://www.tei-c.org/ns/1.0', 'listRelation')} {
-      element {QName('http://www.tei-c.org/ns/1.0', 'relation')} {
-        attribute name {'wikidata'},
-        attribute active {'https://dracor.org/entity/' || $id},
-        attribute passive {'http://www.wikidata.org/entity/' || $wikidata-id},
-        ""
       }
     }
   else ()
