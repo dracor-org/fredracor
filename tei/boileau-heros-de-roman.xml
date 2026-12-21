@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000147" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000147" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/BOILEAU_HEROSDEROMAN.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/BOILEAU_HEROSDEROMAN.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/BOILEAU_HEROSDEROMAN.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="written" notBefore="1664" notAfter="1665">
+                        <desc/>
+                    </event>
+                    <event type="print" when="1713">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -111,17 +114,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="written" notBefore="1664" notAfter="1665">
-                <desc/>
-            </event>
-            <event type="print" when="1713">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 		<front>
 			<docTitle>
 				<titlePart type="main">LES HÉROS DE ROMAN</titlePart>
@@ -184,7 +177,6 @@
 <div type="act" n="1">
                 <head>LES HEROS DE ROMAN</head>
 <div type="scene" n="1">
-                    <head/>
 <sp who="#minos">
                         <speaker>MINOS, sortant du lieu où il rend la justice, proche le palais de Pluton.</speaker>
                         <p n="1">

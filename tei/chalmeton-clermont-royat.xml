@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001645" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001645" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -23,16 +23,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/CHALMETON_CLERMONT-ROYAT.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/CHALMETON_CLERMONT-ROYAT.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/CHALMETON_CLERMONT-ROYAT.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/bpt6k56233051</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k56233051">https://gallica.bnf.fr/ark:/12148/bpt6k56233051</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1878">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -56,14 +59,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1878">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">CLERMONT-ROYAT</titlePart>
@@ -117,7 +113,6 @@
 <div type="scene" n="1">
                     <head>Réouverture du Casino.</head>
 <sp who="#le-recitant">
-                        <speaker/>
                         <stage type="dedicade">All' graciosissima donna Léonie SAMIE</stage>
                         <stage type="thanks">Très respectueux hommage.</stage>
                         <stage type="date">15 Juin 1878.</stage>

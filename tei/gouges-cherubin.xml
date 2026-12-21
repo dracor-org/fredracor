@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000718" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000718" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -25,16 +25,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/GOUGES_CHERUBIN.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/GOUGES_CHERUBIN.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/GOUGES_CHERUBIN.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/bpt6k6505255m</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k6505255m">https://gallica.bnf.fr/ark:/12148/bpt6k6505255m</ref>
+                </bibl>
+                <bibl type="wikidata">
+                    <idno>Q123529827</idno>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1788">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -98,17 +104,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listRelation>
-            <relation name="wikidata" active="https://dracor.org/entity/fre000718" passive="http://www.wikidata.org/entity/Q123529827"/>
-        </listRelation>
-        <listEvent>
-            <event type="print" when="1788">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LE MARIAGE INATTENDU DE CHÉRUBIN</titlePart>
@@ -4447,7 +4443,6 @@ paysannes.</head>
 <div type="vaudeville" n="4">
                 <head>VAUDEVILLE</head>
 <div type="scene" n="1">
-                    <head/>
 <stage type="title">Sur l'Air de celui de la Folle Journée.</stage>
 <sp who="#figaro">
                         <speaker>FIGARO.</speaker>

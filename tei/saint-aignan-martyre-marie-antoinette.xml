@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001312" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001312" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -21,16 +21,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/SAINTAIGNAN_MARTYREMARIEANTOINETTE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/SAINTAIGNAN_MARTYREMARIEANTOINETTE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/SAINTAIGNAN_MARTYREMARIEANTOINETTE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">http://contentdm.warwick.ac.uk/u?/Revolution,306</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="http://contentdm.warwick.ac.uk/u?/Revolution,306">http://contentdm.warwick.ac.uk/u?/Revolution,306</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1796">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -172,14 +175,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1796">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LE MARTYRE DE MARIE-ANTOINETTE D'AUTRICHE</titlePart>
@@ -3310,7 +3306,7 @@ Réf. bibl. : CG, I, 388. - Barbier / Cote 8- YTH- 21273 pour l'impression 1793 
                         <l n="1635">Le peuple, en sa fureur, venait vous égorger :</l>
                         <l n="1636">Le sage tribunal a su vous ménager.</l>
                     </sp>
-<sp who="#second-membre-du-comite-">
+<sp who="#second-membre-du-comite">
                         <speaker>L'AUTRE MEMBRE, lit.</speaker>
                         <l n="1637">Antoinette est coupable : elle porte en ses veines</l>
                         <l n="1638">Un sang qui produisit et des Rois et des Reines...</l>

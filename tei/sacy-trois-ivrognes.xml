@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001299" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001299" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -25,16 +25,16 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/SACY_TROISIVROGNES.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/SACY_TROISIVROGNES.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/SACY_TROISIVROGNES.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1778">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -70,14 +70,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1778">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 		<front>
 			<docTitle>
 				<titlePart type="main">LES TROIS IVROGNES</titlePart>

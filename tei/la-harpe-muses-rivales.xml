@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000839" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000839" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/LAHARPE_MUSESRIVALES.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/LAHARPE_MUSESRIVALES.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/LAHARPE_MUSESRIVALES.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">http://gallica.bnf.fr/ark:/12148/bpt6k58324490</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="http://gallica.bnf.fr/ark:/12148/bpt6k58324490">http://gallica.bnf.fr/ark:/12148/bpt6k58324490</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1779">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1779-02-01">
+                        <desc>Représentée pour la première fois par les Comédiens Français, le 1er février 1779.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -85,17 +91,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1779">
-                <desc/>
-            </event>
-            <event type="premiere" when="1779-02-01">
-                <desc>Représentée pour la première fois par les Comédiens Français, le 1er février 1779.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 <front>
 	<docTitle>
 		<titlePart type="main">LES MUSES RIVALES</titlePart>
@@ -160,7 +156,6 @@
 </front> 
 <body>
 <div type="act" n="1">
-                <head/>
 <div type="scene" n="1">
                     <head>SCÈNE PREMIÈRE. Erato, Uranie.</head>
 <stage type="decor">Le théâtre représente un Bocage orné de tous les attributs des Arts.</stage>

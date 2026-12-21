@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000719" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000719" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/GOUGES_EXCLAVAGEDESNOIRS.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/GOUGES_EXCLAVAGEDESNOIRS.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/GOUGES_EXCLAVAGEDESNOIRS.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <bibl type="wikidata">
+                    <idno>Q123529820</idno>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1792">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1789-12-28">
+                        <desc>Représenté à la Comédie Française en Décembre 1789.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -105,20 +111,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listRelation>
-            <relation name="wikidata" active="https://dracor.org/entity/fre000719" passive="http://www.wikidata.org/entity/Q123529820"/>
-        </listRelation>
-        <listEvent>
-            <event type="print" when="1792">
-                <desc/>
-            </event>
-            <event type="premiere" when="1789-12-28">
-                <desc>Représenté à la Comédie Française en Décembre 1789.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">L'ESCLAVAGE DES NOIRS, OU L'HEUREUX NAUFRAGE</titlePart>

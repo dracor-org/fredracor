@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001691" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001691" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -25,16 +25,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/GAUTIERT_PIERRECORNEILLE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/GAUTIERT_PIERRECORNEILLE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/GAUTIERT_PIERRECORNEILLE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/bpt6k5661556h</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k5661556h">https://gallica.bnf.fr/ark:/12148/bpt6k5661556h</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1637">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1851-06-06">
+                        <desc>Représenté pour la première fois à la Comédie Française le 6 juin 1851.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -58,17 +64,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1637">
-                <desc/>
-            </event>
-            <event type="premiere" when="1851-06-06">
-                <desc>Représenté pour la première fois à la Comédie Française le 6 juin 1851.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">PIERRE CORNEILLE</titlePart>
@@ -94,9 +90,7 @@
 <div type="acte" n="1">
                 <head>PIERRE CORNEILLE</head>
 <div type="scene" n="1">
-                    <head/>
 <sp who="#le-narrateur">
-                        <speaker/>
                         <l n="1">Par une rue étroite, au coeur du vieux Paris,</l>
                         <l n="2">Au milieu des passants, du tumulte et des cris,</l>
                         <l n="3">La tête dans le ciel et le pied dans la fange,</l>

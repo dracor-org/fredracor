@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000537" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000537" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/DUFRESNY_CHEVALIERJOUEUR.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/DUFRESNY_CHEVALIERJOUEUR.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/DUFRESNY_CHEVALIERJOUEUR.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">http://gallica.bnf.fr/ark:/12148/bpt6k56289047</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="http://gallica.bnf.fr/ark:/12148/bpt6k56289047">http://gallica.bnf.fr/ark:/12148/bpt6k56289047</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1697">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1697-02-27">
+                        <desc>Représentée pour la première fois le 27 Février 1697, au Théâtre de la rue des Fossés Saint-Germain.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -88,17 +94,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1697">
-                <desc/>
-            </event>
-            <event type="premiere" when="1697-02-27">
-                <desc>Représentée pour la première fois le 27 Février 1697, au Théâtre de la rue des Fossés Saint-Germain.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LE CHEVALIER JOUEUR</titlePart>
@@ -143,7 +139,6 @@
 <div type="act" n="1">
                 <head>PROLOGUE.</head>
 <div type="scene" n="1">
-                    <head/>
 <stage type="entrance/closer">Un jeune étourdi vient fendre la presse sur le Théâtre en cherchant Valère.</stage>
 <sp who="#l-etourdi">
                         <speaker>L'ÉTOURDI.</speaker>

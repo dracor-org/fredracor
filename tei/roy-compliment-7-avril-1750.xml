@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001266" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001266" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -22,16 +22,16 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/ROY_COMPLIMENT7AVRIL1750.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/ROY_COMPLIMENT7AVRIL1750.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/ROY_COMPLIMENT7AVRIL1750.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1750">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -61,14 +61,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1750">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">COMPLIMENT pour l'ouverture du Théâtre Italien, le 7 Avril 1750.</titlePart>

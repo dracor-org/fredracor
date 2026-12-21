@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000563" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000563" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,16 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/DUPATY-LUCE-SALVERTE_BIEVRE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/DUPATY-LUCE-SALVERTE_BIEVRE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/DUPATY-LUCE-SALVERTE_BIEVRE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1798">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -76,14 +76,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1798">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">MONSIEUR DE BIEVRE</titlePart>
@@ -145,7 +138,6 @@
 	</front>
 <body>
 <div type="act" n="1">
-                <head/>
 <div type="scene" n="1">
                     <head>SCÈNE PREMIÈRE. Julie, Laroche.</head>
 <sp who="#laroche">

@@ -16,6 +16,16 @@ declare variable $author-map := doc('authors.xml');
 
 declare variable $who-tokenize-pattern := '\s*(/|,|_)\s*';
 
+(: Elements that the DraCor schema warns about when empty. We drop empty ones
+  from the text. :)
+declare variable $drop-if-empty := (
+  "head",
+  "note",
+  "speaker",
+  "stage",
+  "titlePart"
+);
+
 declare variable $comedy-genres := (
   "comédie ballet",
   "comédie héroïque",
@@ -220,8 +230,15 @@ declare function local:to-elem ($node, $elem) {
     }
 };
 
+declare function local:is-empty-droppable($node as node()) as xs:boolean {
+  $node instance of element()
+  and local-name($node) = $drop-if-empty
+  and normalize-space($node) eq ''
+  and not($node/*)
+};
+
 declare function local:transform($nodes) {
-  for $node in $nodes
+  for $node in $nodes[not(local:is-empty-droppable(.))]
   return
     typeswitch ( $node )
 
@@ -264,7 +281,7 @@ declare function local:transform($nodes) {
         element {QName('http://www.tei-c.org/ns/1.0', 'sp')} {
           $node/@* except ($node/@stage, $node/@who, $node/@type),
           attribute who {
-            let $easy := tokenize(string-join($node/@who, ' '), $who-tokenize-pattern)
+            let $easy := tokenize(normalize-space(string-join($node/@who, ' ')), $who-tokenize-pattern)
                               ! ('#' || local:translate(.))
             return
               if(string($easy[1]) != '')
@@ -672,9 +689,12 @@ declare function local:transform($nodes) {
 
   default return
     element {QName('http://www.tei-c.org/ns/1.0', $node/local-name())} {
-      $node/@* except ($node/@type, $node/@id, $node/@xml.lang),
+      $node/@* except ($node/@type, $node/@id, $node/@xml:lang, $node/@xml.lang),
       if($node/@type[. = '']) then () else $node/@type, (: empty @type is not allowed :)
-      $node/@xml.lang ! attribute xml:lang { string(.) },
+      (: fix typo @xml.lang and invalid language name 'latin' :)
+      ($node/@xml:lang, $node/@xml.lang)[1] ! attribute xml:lang {
+        if (. = 'latin') then 'la' else string(.)
+      },
       local:transform($node/node())
     }
 };
@@ -873,19 +893,13 @@ declare function local:construct-tei (
     }
   else ()
 
-  let $list-relation := if ($wikidata-id) then
-    element {QName('http://www.tei-c.org/ns/1.0', 'listRelation')} {
-      element {QName('http://www.tei-c.org/ns/1.0', 'relation')} {
-        attribute name {'wikidata'},
-        attribute active {'https://dracor.org/entity/' || $id},
-        attribute passive {'http://www.wikidata.org/entity/' || $wikidata-id},
-        ""
-      }
-    }
-  else ()
+  let $permalien :=
+    if (starts-with($doc//*:permalien, ('http://', 'https://'))) then
+      normalize-space($doc//*:permalien[1])
+    else ()
 
   let $tei :=
-  <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="{$id}" xml:lang="fr">
+  <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="{$id}" type="dracor">
     <teiHeader>
       <fileDesc>
         <titleStmt>
@@ -903,16 +917,29 @@ declare function local:construct-tei (
         </publicationStmt>
         <sourceDesc>
           <bibl type="digitalSource">
-            <name>Théâtre Classique</name>
-            <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/{$orig-name}</idno>
-            <idno type="URL">http://theatre-classique.fr/pages/documents/{$orig-name}</idno>
+            <ref target="http://theatre-classique.fr/pages/documents/{$orig-name}">Théâtre Classique</ref>
             <availability>
               <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
             </availability>
-            <bibl type="originalSource">
-              <idno type="URL">{string($doc//*:permalien)}</idno>
-            </bibl>
           </bibl>
+
+          {if ($permalien) then
+            <bibl type="originalSource">
+              <ref target="{$permalien}">{$permalien}</ref>
+            </bibl>
+          else ()}
+
+          {if ($wikidata-id) then
+            <bibl type="wikidata"><idno>{$wikidata-id}</idno></bibl>
+          else ()}
+
+          {if ($written-date or $premiere-date or $print-date) then
+            <listEvent>
+              {$written-date}
+              {$print-date}
+              {$premiere-date}
+            </listEvent>
+          else ()}
         </sourceDesc>
       </fileDesc>
       <profileDesc>
@@ -932,20 +959,14 @@ declare function local:construct-tei (
         </listChange>
       </revisionDesc>
     </teiHeader>
-    {if ($list-relation or $written-date or $premiere-date or $print-date) then
-      <standOff>
-        {$list-relation}
-        {if ($written-date or $premiere-date or $print-date) then
-          <listEvent>
-            {$written-date}
-            {$print-date}
-            {$premiere-date}
-          </listEvent>
-        else ()}
-      </standOff>
-    else ()}
   {
-    local:transform($doc/*:text)
+    (: set the main language on text, unless the source already has one :)
+    for $text in local:transform($doc/*:text)
+    return element {node-name($text)} {
+      if ($text/@xml:lang) then () else attribute xml:lang {'fr'},
+      $text/@*,
+      $text/node()
+    }
   }
   </TEI>
 

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000633" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000633" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -25,16 +25,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/FEYDEAU_MONSIEURQUIESTCONDAMNE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/FEYDEAU_MONSIEURQUIESTCONDAMNE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/FEYDEAU_MONSIEURQUIESTCONDAMNE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">http://gallica.bnf.fr/ark:/12148/bpt6k73876k</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="http://gallica.bnf.fr/ark:/12148/bpt6k73876k">http://gallica.bnf.fr/ark:/12148/bpt6k73876k</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1899">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -58,14 +61,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1899">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">UN MONSIEUR QUI EST CONDAMNÉ À MORT</titlePart>
@@ -88,7 +84,6 @@
 <div type="act" n="1">
                 <head>UN MONSIEUR QUI EST CONDAMNÉ À MORT</head>
 <div type="scene" n="1">
-                    <head/>
 <sp who="#le-condamne">
                         <speaker>LE CONDAMNÉ.</speaker>
                         <stage type="cry">Il larmoie en silence, puis, après un temps. </stage>

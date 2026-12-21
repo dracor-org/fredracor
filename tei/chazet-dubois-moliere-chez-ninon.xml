@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000296" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000296" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -21,16 +21,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/CHAZETDUBOIS_MOLIERECHEZNINON.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/CHAZETDUBOIS_MOLIERECHEZNINON.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/CHAZETDUBOIS_MOLIERECHEZNINON.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1802">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1802">
+                        <desc>Représentée pour la première fois sur le théâtre de Louvois, par les comédiens de l'Odéon le l7 brumaire an XI.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -94,17 +97,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1802">
-                <desc/>
-            </event>
-            <event type="premiere" when="1802">
-                <desc>Représentée pour la première fois sur le théâtre de Louvois, par les comédiens de l'Odéon le l7 brumaire an XI.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">MOLIÈRE CHEZ NINON OU LA LECTURE DE TARTUFFE</titlePart>
@@ -150,7 +143,6 @@
 </front>
 <body>
 <div type="act" n="1">
-                <head/>
 <div type="scene" n="1">
                     <head>SCÈNE PREMIÈRE. Chapelle, Deux Seigneurs.</head>
 <sp who="#chapelle">

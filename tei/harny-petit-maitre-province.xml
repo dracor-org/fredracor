@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000757" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000757" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -25,16 +25,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/HARNY_PETITMAITREPROVINCE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/HARNY_PETITMAITREPROVINCE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/HARNY_PETITMAITREPROVINCE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1765">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1765-08-07">
+                        <desc>Représentée pour la première fois par les Comédiens Italiens Ordinaires du Roi, le 7 Octobre 1765.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -80,17 +83,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1765">
-                <desc/>
-            </event>
-            <event type="premiere" when="1765-08-07">
-                <desc>Représentée pour la première fois par les Comédiens Italiens Ordinaires du Roi, le 7 Octobre 1765.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LE PETIT-MAÎTRE EN PROVINCE</titlePart>
@@ -144,7 +137,6 @@
 </front>
 <body>
 <div type="act" n="1">
-                <head/>
 <div type="scene" n="1">
                     <head>SCÈNE PREMIÈRE. Le Marquis, Lépine, Laquais, Cochers.</head>
 <stage type="costume">Le Marquis est en frac fort simple. Lépine et les Laquais ont des habits gris galonnés en argent, et des chapeaux avec des plumets blancs.</stage>

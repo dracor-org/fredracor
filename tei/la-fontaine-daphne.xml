@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000819" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000819" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -23,16 +23,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/LAFONTAINE_DAPHNE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/LAFONTAINE_DAPHNE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/LAFONTAINE_DAPHNE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">http://gallica.bnf.fr/ark:/12148/bpt6k576021/f132.image</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="http://gallica.bnf.fr/ark:/12148/bpt6k576021/f132.image">http://gallica.bnf.fr/ark:/12148/bpt6k576021/f132.image</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1682">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -201,14 +204,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1682">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 <front>
 		<docTitle>
 			<titlePart type="main">DAPHNÉ</titlePart>
@@ -309,7 +305,6 @@
                 <head>PROLOGUE</head>
 <stage type="decor/sleep/down">Le théâtre s'ouvre, et laisse voir dans le fond et aux deux côtés une suite de nuages à dix pieds de terre, et dans ces nuages les palais des dieux. Les dieux y paraissent assis et dormant. Au-dessous de ces nuages, la terre est représentée telle qu'elle était incontinent après le déluge, avec les débris qu'il a laissés. Pendant que la plupart des dieux dorment, Jupiter descend de sa machine, accompagné de Momus. Vénus, l'Amour et Minerve descendent aussi de la leur.</stage>
 <div type="scene" n="1">
-                    <head/>
 <sp who="#jupiter">
                         <speaker>JUPITER.</speaker>
                         <l n="1">Vous, qui voulez qu'à la fureur de l'onde</l>
@@ -1868,7 +1863,7 @@
                         <speaker>LEUCIPPE.</speaker>
                         <l n="726" part="M">Achevez.</l>
                     </sp>
-<sp who="#daphne-">
+<sp who="#daphne">
                         <speaker>DAPHNÉ.</speaker>
                         <l n="726" part="F">Eh ! Que sert d'achever</l>
                         <l n="727">Un souhait qu'on sait bien qui ne peut arriver ?</l>
@@ -1877,7 +1872,7 @@
                         <speaker>LEUCIPPE.</speaker>
                         <l n="728">Il n'importe, mon âme y trouvera des charmes.</l>
                     </sp>
-<sp who="#daphne-">
+<sp who="#daphne">
                         <speaker>DAPHNÉ.</speaker>
                         <l n="729" part="I">Ne m'aimez plus.</l>
                     </sp>
@@ -1885,7 +1880,7 @@
                         <speaker>LEUCIPPE.</speaker>
                         <l n="729" part="F">Le puis-je ? Et le souhaitez-vous ?</l>
                     </sp>
-<sp who="#daphne-">
+<sp who="#daphne">
                         <speaker>DAPHNÉ.</speaker>
                         <l n="730">Vos tourments ont pour moi quelque chose de doux,</l>
                         <l n="731" part="I">Il est vrai ; mais cessez.</l>
@@ -1907,7 +1902,7 @@
                         <l n="743">Ou qu'il m'ôte aussi le jour</l>
                         <l n="744">Si l'on veut qu'il vous possède.</l>
                     </sp>
-<sp who="#daphne-">
+<sp who="#daphne">
                         <speaker>DAPHNÉ.</speaker>
                         <l n="745">Leucippe, si je vous perds,</l>
                         <l n="746">Il faut que dans nos déserts</l>

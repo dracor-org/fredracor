@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001580" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001580" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -18,16 +18,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/ANONYME_THEATREDESOCIETEDELARUEPERRON.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/ANONYME_THEATREDESOCIETEDELARUEPERRON.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/ANONYME_THEATREDESOCIETEDELARUEPERRON.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/bpt6k5860602g</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k5860602g">https://gallica.bnf.fr/ark:/12148/bpt6k5860602g</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1865">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1865-02-07">
+                        <desc>Récité par un des acteurs, le 7 février 1865.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -51,17 +57,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1865">
-                <desc/>
-            </event>
-            <event type="premiere" when="1865-02-07">
-                <desc>Récité par un des acteurs, le 7 février 1865.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">THÉÂTRE DE LA SOCIÉTÉ DE LA RUE DU PERRON</titlePart>
@@ -86,9 +82,7 @@
 <div type="acte" n="1">
                 <head>THÉÂTRE DE LA SOCIÉTÉ DE LA RUE DU PERRON</head>
 <div type="scene" n="1">
-                    <head/>
 <sp who="#le-recitant">
-                        <speaker/>
                         <l n="1">Mesdames et messieurs, durant leur longue absence,</l>
                         <l n="2">Modestement rentrée dans l'ombre et le silence,</l>
                         <l n="3">Nos acteurs attendaient l'instant de vous revoir,</l>

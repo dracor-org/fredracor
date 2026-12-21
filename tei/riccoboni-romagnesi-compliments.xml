@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001227" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001227" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -26,16 +26,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/RICCOBONIROMAGNESI_COMPLIMENTS.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/RICCOBONIROMAGNESI_COMPLIMENTS.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/RICCOBONIROMAGNESI_COMPLIMENTS.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1736">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1736-04-10">
+                        <desc>Représenté pour la première fois par les Comédiens Italiens ordinaires du Roi, le 10 Avril 1736.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -95,17 +98,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1736">
-                <desc/>
-            </event>
-            <event type="premiere" when="1736-04-10">
-                <desc>Représenté pour la première fois par les Comédiens Italiens ordinaires du Roi, le 10 Avril 1736.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 <front>
 	<docTitle>
 		<titlePart type="main">LES COMPLIMENTS</titlePart>
@@ -160,7 +153,6 @@
 </front>
 <body>
 <div type="act" n="1">
-                <head/>
 <div type="scene" n="1">
                     <head>SCÈNE I. [Monsieur Thomassin, Tous les acteurs].</head>
 <stage type="entrance/danse/wave">Les Acteurs entrent sur le théâtre par une marche, dans laquelle ils font la révérence au public.</stage>

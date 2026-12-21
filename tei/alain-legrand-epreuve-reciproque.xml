@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000009" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000009" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -22,16 +22,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/ALAINLEGRAND_EPREUVERECIPROQUE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/ALAINLEGRAND_EPREUVERECIPROQUE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/ALAINLEGRAND_EPREUVERECIPROQUE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">http://gallica.bnf.fr/ark:/12148/bpt6k5455677h</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="http://gallica.bnf.fr/ark:/12148/bpt6k5455677h">http://gallica.bnf.fr/ark:/12148/bpt6k5455677h</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1711">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1711-10-06">
+                        <desc>Représenté pour le première fois le 6 octobre 1711 au Théâtre de la rue des Fossés Saint-Germain.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -71,17 +77,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1711">
-                <desc/>
-            </event>
-            <event type="premiere" when="1711-10-06">
-                <desc>Représenté pour le première fois le 6 octobre 1711 au Théâtre de la rue des Fossés Saint-Germain.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 <front>
 		<docTitle>
 			<titlePart type="main">L'ÉPREUVE RÉCIPROQUE</titlePart>
@@ -118,7 +114,6 @@
 </front>
 <body>
 <div type="act" n="1">
-                <head/>
 <div type="scene" n="1">
                     <head>SCÈNE I. Valère, Frontin, habillé en financier.</head>
 <sp who="#frontin">

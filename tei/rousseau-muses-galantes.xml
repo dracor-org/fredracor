@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001262" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001262" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -22,16 +22,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/ROUSSEAU_MUSESGALANTES.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/ROUSSEAU_MUSESGALANTES.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/ROUSSEAU_MUSESGALANTES.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <bibl type="wikidata">
+                    <idno>Q3828390</idno>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1743">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1744">
+                        <desc>Représenté pour la première fois en 1744 chez M. de la Popelinière Passy.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -107,20 +113,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listRelation>
-            <relation name="wikidata" active="https://dracor.org/entity/fre001262" passive="http://www.wikidata.org/entity/Q3828390"/>
-        </listRelation>
-        <listEvent>
-            <event type="print" when="1743">
-                <desc/>
-            </event>
-            <event type="premiere" when="1744">
-                <desc>Représenté pour la première fois en 1744 chez M. de la Popelinière Passy.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LES MUSES GALANTES</titlePart>

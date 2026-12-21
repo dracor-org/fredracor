@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000526" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000526" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/DORNEVAL_JUGEMENTDEPARIS.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/DORNEVAL_JUGEMENTDEPARIS.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/DORNEVAL_JUGEMENTDEPARIS.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1718">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1718">
+                        <desc>Représenté à la Foire de Saint-Laurent en 1718.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -93,17 +96,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1718">
-                <desc/>
-            </event>
-            <event type="premiere" when="1718">
-                <desc>Représenté à la Foire de Saint-Laurent en 1718.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LE JUGEMENT DE PÂRIS</titlePart>
@@ -149,7 +142,6 @@
 </front>
 <body>
 <div type="ACTE" n="1">
-                <head/>
 <div type="scene" n="1">
                     <head>SCÈNE PREMIÈRE. Mercure, Monsieur Gargtot.</head>
 <sp who="#mercure">

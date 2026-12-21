@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001163" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001163" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -23,16 +23,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/QUINAULT_AMADIS.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/QUINAULT_AMADIS.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/QUINAULT_AMADIS.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1684">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1684-01-15">
+                        <desc>Représenté pour la première fois 15 janvier 1684 devant S. M., au Théâtre du Palais-Royal.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -109,17 +112,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1684">
-                <desc/>
-            </event>
-            <event type="premiere" when="1684-01-15">
-                <desc>Représenté pour la première fois 15 janvier 1684 devant S. M., au Théâtre du Palais-Royal.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">AMADIS</titlePart>

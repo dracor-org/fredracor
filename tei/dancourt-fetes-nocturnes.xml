@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000447" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000447" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -24,16 +24,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/DANCOURT_FETESNOCTURNES.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/DANCOURT_FETESNOCTURNES.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/DANCOURT_FETESNOCTURNES.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1714">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1714">
+                        <desc>Représentée pour la première fois, en l'année 1714.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -103,17 +106,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1714">
-                <desc/>
-            </event>
-            <event type="premiere" when="1714">
-                <desc>Représentée pour la première fois, en l'année 1714.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LES FÊTES NOCTUNES DU COURS</titlePart>
@@ -187,7 +180,6 @@
 	</front>
 <body>
 <div type="prologue" n="1">
-                <head/>
 <div type="scene" n="1">
                     <head>PROLOGUE DES FÊTES DU COURS. Choreda, Cynoeror.</head>
 <sp who="#choreda">
@@ -277,7 +269,6 @@
 </div>
 </div>
 <div type="act" n="2">
-                <head/>
 <div type="scene" n="1">
                     <head>SCÈNE I. Araminte, Cidalise, Marton, Lucile, Desminutes, Finette.</head>
 <sp who="#araminte">

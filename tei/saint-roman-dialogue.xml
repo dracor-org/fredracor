@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001311" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001311" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -18,16 +18,16 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/SAINT-ROMAN_DIALOGUE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/SAINT-ROMAN_DIALOGUE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/SAINT-ROMAN_DIALOGUE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1750">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -58,14 +58,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1750">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">DIALOGUE</titlePart>
@@ -89,7 +82,6 @@
 <div type="acte" n="1">
                 <head>DIALOGUE</head>
 <div type="scene" n="1">
-                    <head/>
 <sp who="#plutus">
                         <speaker>PLUTUS.</speaker>
                         <l n="1">Je n'y puis plus tenir ; sa fureur est extrême ;</l>

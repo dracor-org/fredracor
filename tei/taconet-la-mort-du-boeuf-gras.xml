@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001941" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001941" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -25,16 +25,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/TACONET_MORTDUBOEUFGRAS.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/TACONET_MORTDUBOEUFGRAS.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/TACONET_MORTDUBOEUFGRAS.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">http://catalogue.bnf.fr/ark:/12148/bpt6k5761069n</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="http://catalogue.bnf.fr/ark:/12148/bpt6k5761069n">http://catalogue.bnf.fr/ark:/12148/bpt6k5761069n</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1767">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1767-02-26">
+                        <desc>Représentée pour la première fois à la Foire Saint-Germain, le 26 février 1767.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -70,17 +76,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1767">
-                <desc/>
-            </event>
-            <event type="premiere" when="1767-02-26">
-                <desc>Représentée pour la première fois à la Foire Saint-Germain, le 26 février 1767.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 		<front>
 			<docTitle>
 				<titlePart type="main">LA MORT DU BOEUF GRAS</titlePart>

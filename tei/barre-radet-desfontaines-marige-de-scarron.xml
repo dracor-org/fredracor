@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000087" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre000087" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -40,16 +40,22 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/BARREREDETDESFONTAINES_MARIGEDESCARRON.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/BARREREDETDESFONTAINES_MARIGEDESCARRON.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/BARREREDETDESFONTAINES_MARIGEDESCARRON.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">http://gallica.bnf.fr/ark:/12148/bpt6k5772371b</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="http://gallica.bnf.fr/ark:/12148/bpt6k5772371b">http://gallica.bnf.fr/ark:/12148/bpt6k5772371b</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1797">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1797-05-08">
+                        <desc>Représentée pour la première fois au théâtre du VAUDEVILLE, le 19 floréal, an 5, (8 mai 1797, v. st.)</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -109,17 +115,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1797">
-                <desc/>
-            </event>
-            <event type="premiere" when="1797-05-08">
-                <desc>Représentée pour la première fois au théâtre du VAUDEVILLE, le 19 floréal, an 5, (8 mai 1797, v. st.)</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LE MARIAGE DE SCARRON</titlePart>
@@ -158,7 +154,6 @@
 </front>
 <body>
 <div type="act" n="1">
-                <head/>
 <stage type="decor">Le théâtre représente un Salon.</stage>
 <div type="scene" n="1">
                     <head>SCÈNE PREMIÈRE.</head>

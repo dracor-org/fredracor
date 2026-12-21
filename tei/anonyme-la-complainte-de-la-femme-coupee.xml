@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001574" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001574" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -16,16 +16,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/ANONYME_COMPLAINTEFEMMECOUPEE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/ANONYME_COMPLAINTEFEMMECOUPEE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/ANONYME_COMPLAINTEFEMMECOUPEE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/bpt6k6429926v</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k6429926v">https://gallica.bnf.fr/ark:/12148/bpt6k6429926v</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1878">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -49,14 +52,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1878">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">LA COMPLAINTE DE LA FEMME COUPÉE EN MORCEAUX</titlePart>
@@ -81,9 +77,7 @@
 <div type="acte" n="1">
                 <head>LA COMPLAINTE DE LA FEMME COUPÉE EN MORCEAUX</head>
 <div type="scene" n="1">
-                    <head/>
 <sp who="#le-narrateur">
-                        <speaker/>
                         <stage type="title">Air de Fualdès</stage>
                         <ab type="chanson"><!--<poem>-->
 <lg n="1">

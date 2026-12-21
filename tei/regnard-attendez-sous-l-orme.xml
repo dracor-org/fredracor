@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001204" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001204" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -23,16 +23,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/REGNARD_ATTENDEZSOUSLORME.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/REGNARD_ATTENDEZSOUSLORME.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/REGNARD_ATTENDEZSOUSLORME.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL"/>
-                    </bibl>
                 </bibl>
+                <listEvent>
+                    <event type="print" when="1694">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1694-05-19">
+                        <desc>Représentée pour la première fois le mercredi 19 mai 1694.</desc>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -87,17 +90,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1694">
-                <desc/>
-            </event>
-            <event type="premiere" when="1694-05-19">
-                <desc>Représentée pour la première fois le mercredi 19 mai 1694.</desc>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 <front>
 	<docTitle>
 	    <titlePart type="main">ATTENDEZ-MOI SOUS L'ORME</titlePart>
@@ -172,7 +165,6 @@ Mais ces faits prouvent combien Dufresny était attaché à ses productions, et 
 </front>
 <body>
 <div type="act" n="1">
-                <head/>
 <div type="scene" n="1">
                     <head>SCÈNE I. Dorante, Pasquin.</head>
 <sp who="#pasquin">

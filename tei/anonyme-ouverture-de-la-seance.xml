@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001579" xml:lang="fr">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001579" type="dracor">
     <teiHeader>
         <fileDesc>
             <titleStmt>
@@ -16,16 +16,19 @@
             </publicationStmt>
             <sourceDesc>
                 <bibl type="digitalSource">
-                    <name>Théâtre Classique</name>
-                    <idno type="URL">http://theatre-classique.fr/pages/programmes/edition.php?t=../documents/ANONYME_OUVERTUREDELASEANCE.xml</idno>
-                    <idno type="URL">http://theatre-classique.fr/pages/documents/ANONYME_OUVERTUREDELASEANCE.xml</idno>
+                    <ref target="http://theatre-classique.fr/pages/documents/ANONYME_OUVERTUREDELASEANCE.xml">Théâtre Classique</ref>
                     <availability>
                         <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
                     </availability>
-                    <bibl type="originalSource">
-                        <idno type="URL">https://gallica.bnf.fr/ark:/12148/bpt6k5565044k</idno>
-                    </bibl>
                 </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k5565044k">https://gallica.bnf.fr/ark:/12148/bpt6k5565044k</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1858">
+                        <desc/>
+                    </event>
+                </listEvent>
             </sourceDesc>
         </fileDesc>
         <profileDesc>
@@ -70,14 +73,7 @@
             </listChange>
         </revisionDesc>
     </teiHeader>
-    <standOff>
-        <listEvent>
-            <event type="print" when="1858">
-                <desc/>
-            </event>
-        </listEvent>
-    </standOff>
-    <text>
+    <text xml:lang="fr">
 	<front>
 		<docTitle>
 			<titlePart type="main">OUVERTURE DE LA SÉANCE</titlePart>
@@ -119,7 +115,6 @@
 <div type="acte" n="1">
                 <head>OUVERTURE DE LA SÉANCE.</head>
 <div type="scene" n="1">
-                    <head/>
 <sp who="#eugene">
                         <speaker>EUGÈNE.</speaker>
                         <p n="1">
@@ -479,7 +474,6 @@
 <div type="scene" n="2">
                     <head>PREMIER COMPLIMENT.</head>
 <sp who="#tous">
-                        <speaker/>
                         <p n="1">
 	<s n="1">MESSIEURS,</s>
 </p>
