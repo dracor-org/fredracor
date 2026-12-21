@@ -281,7 +281,7 @@ declare function local:transform($nodes) {
         element {QName('http://www.tei-c.org/ns/1.0', 'sp')} {
           $node/@* except ($node/@stage, $node/@who, $node/@type),
           attribute who {
-            let $easy := tokenize(string-join($node/@who, ' '), $who-tokenize-pattern)
+            let $easy := tokenize(normalize-space(string-join($node/@who, ' ')), $who-tokenize-pattern)
                               ! ('#' || local:translate(.))
             return
               if(string($easy[1]) != '')
