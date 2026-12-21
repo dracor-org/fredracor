@@ -882,7 +882,7 @@ declare function local:construct-tei (
     else ()
 
   let $tei :=
-  <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="{$id}" xml:lang="fr">
+  <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="{$id}" type="dracor">
     <teiHeader>
       <fileDesc>
         <titleStmt>
@@ -946,7 +946,13 @@ declare function local:construct-tei (
       </revisionDesc>
     </teiHeader>
   {
-    local:transform($doc/*:text)
+    (: set the main language on text, unless the source already has one :)
+    for $text in local:transform($doc/*:text)
+    return element {node-name($text)} {
+      if ($text/@xml:lang) then () else attribute xml:lang {'fr'},
+      $text/@*,
+      $text/node()
+    }
   }
   </TEI>
 
