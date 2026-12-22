@@ -14,6 +14,12 @@ on:
 permissions:
   contents: read
 
+# Cancel outdated runs when new commits are pushed to a PR. Runs for pushes to
+# main are not cancelled since they only validate the files changed in the push.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   validate_tei:
     runs-on: ubuntu-latest
