@@ -96,7 +96,13 @@ declare function local:wikidata-by-isni ($isni as xs:string) as map()? {
     || replace($isni, ' ', '') ||
     '". SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }}'
   let $url := "https://query.wikidata.org/sparql?query=" || xmldb:encode-uri($query)
-  let $response := hc:send-request(<hc:request method="get"/>, $url)
+  (: Wikidata rejects requests without a User-Agent, see https://w.wiki/4wJS :)
+  let $request :=
+    <hc:request method="get">
+      <hc:header name="User-Agent"
+        value="tc2dracor (https://github.com/dracor-org/fredracor)"/>
+    </hc:request>
+  let $response := hc:send-request($request, $url)
 
   let $id := $response[2]//sparql:binding[@name="author"]/sparql:uri/string()
     => substring-after("http://www.wikidata.org/entity/")
