@@ -98,6 +98,17 @@ process_slice () {
   for i in $(seq $instance ${#PORTS[@]} $num); do
     file=$(list_sources | head -$i | tail -1)
     file_name=$(basename $file)
+
+    # skip files without an entry in ids.xml
+    if [ -z "${SLUGS[$file_name]+x}" ]; then
+      if [[ -n "$PROGRESS" ]]; then
+        touch $WORK_DIR/progress/$file_name
+      else
+        echo "$instance $i $file_name: no entry in ids.xml, skipping"
+      fi
+      continue
+    fi
+
     if [ -n "${SLUGS[$file_name]}" ]; then
       dracor_name="${SLUGS[$file_name]}.xml"
     else
