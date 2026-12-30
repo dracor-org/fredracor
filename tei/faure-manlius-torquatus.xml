@@ -1,0 +1,2698 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre002048" type="dracor">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Manlius Torquatus</title>
+                <title type="sub">Tragédie</title>
+                <author>
+      <persName>Faure</persName>
+    </author><!--Le Sieur FAURE (16..-16..)-->
+                <editor>Paul FIEVRE</editor>
+            </titleStmt>
+            <publicationStmt>
+                <publisher xml:id="dracor">DraCor</publisher>
+                <idno type="URL">https://dracor.org</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="digitalSource">
+                    <ref target="http://theatre-classique.fr/pages/documents/FAURE_MANLIUSTORQUATUS.xml">Théâtre Classique</ref>
+                    <availability>
+                        <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+                    </availability>
+                </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k852852b">https://gallica.bnf.fr/ark:/12148/bpt6k852852b</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1662">
+                        <desc/>
+                    </event>
+                </listEvent>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <particDesc>
+                <listPerson>
+                    <person xml:id="sulpicie" sex="FEMALE">
+                        <persName>Sulpicie</persName>
+                    </person>
+                    <person xml:id="sabine" sex="FEMALE">
+                        <persName>Sabine</persName>
+                    </person>
+                    <person xml:id="manlius" sex="MALE">
+                        <persName>Manlius</persName>
+                    </person>
+                    <person xml:id="ariste" sex="MALE">
+                        <persName>Ariste</persName>
+                    </person>
+                    <person xml:id="le-consul" sex="MALE">
+                        <persName>Le Consul</persName>
+                    </person>
+                    <person xml:id="livie" sex="FEMALE">
+                        <persName>Livie</persName>
+                    </person>
+                    <person xml:id="agis" sex="MALE">
+                        <persName>Agis</persName>
+                    </person>
+                    <person xml:id="procule" sex="MALE">
+                        <persName>Procule</persName>
+                    </person>
+                    <person xml:id="le-prevot" sex="MALE">
+                        <persName>Le Prévôt</persName>
+                    </person>
+                    <person xml:id="aristie" sex="UNKNOWN"><!--WARNING: no castItem found for reference in @who-->
+                        <persName>Aristie</persName>
+                    </person>
+                </listPerson>
+            </particDesc>
+            <textClass>
+                <keywords scheme="http://theatre-classique.fr"> <!--extracted from "genre" and "type" elements-->
+                    <term>Tragédie</term>
+                    <term>vers</term>
+                </keywords>
+                <classCode scheme="http://www.wikidata.org/entity/">Q80930</classCode>
+            </textClass>
+        </profileDesc>
+        <revisionDesc>
+            <listChange>
+                <change when="2020-12-04">(mg) file conversion from source</change>
+            </listChange>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:lang="fr">
+	<front>
+		<docTitle>
+			<titlePart type="main">MANLIUS TORQUATUS</titlePart>
+			<titlePart type="sub">TRAGÉDIE</titlePart>
+		</docTitle> 
+		<docDate when="1662"> M. DC. LXII. AVEC PRIVILÈGE DU ROI.</docDate>
+		 
+		<!--<docImprint>-->
+            <docImprint>Imprimés, chez PIERRE DU PONT, rue d'Ecosse, proche Saint-Hilaire.</docImprint>
+            <div type="privilege">
+                <head>PRIVILÈGE DU ROI.</head>
+		<p>LOUIS PAR LA GRACE DE Dieu, Roi de France et de Navarre ; À nos âmez et féaux Conseillers les gens tenants nos Cours de Parlement nos cours de parlement, Maîtres des Requêtes ordinaires, Bail1ifs, Sénéchaux, Prévôts leurs Lieutenants, et à tous autres nos justiciers et officiers qu'il appartiendra. SALUT : notre cher et bien aimé le Sieur Faure, nous a fait remontrer qu'il a composer une Tragédie intitulée Manlius Torquatus laquelle il désirerait donner au Public, ce qu'il ne peut faire sans notre permission  : C'est pourquoi il nous a très humblement supplié lui accorder nos Lettres sur ce nécessaires, À CES CAUSES, désirant bien et favorablement traiter ledit sieur Exposant, nous lui avons permis et permettons par ces présentes, de faire imprimer, vendre et débiter ladite pièce de Théâtre intitulée Manlius Torquatus, en tel volume et caractère, et par tel Libraire et Imprimeur que bon lui semblera pendant le temps et espace de cinq années, à commencer du jour et date que ladite Tragédie sera achevée d' imprimer pour la première fois : Faisant très expresse inhibitions et défenses à toutes personnes de quelques qualité et conditions qu'elles soient d'imprimer ou faire imprimer, vendre et débiter, ou contrefaire ladite pièce sans la permission et consentement dudit sieur Exposant, ou de ceux qui auront droit de lui, à peine de deux mille livres d'amende, t~l de tous dépens dommages et intérêts, et de confiscat1on des exemplaires, à la charge toutefois qu'il en sera mis deux exemplaires en notre Bibliothèque publique, un dans notre cabinet du Château du Louvre, et un en celle de notre très cher et féal le sieur Seguier, Chevalier chance1lier de France, avant que de l'exposer en vente, suivant notre Règlement, comme aussi à faute de rapporter ès mains de notre amé et féal Conseiller en nos conseils, grand Audiencier de France de présent en quartier, un récépissé de notre Bibliothécaire, et du Sieur Cramoisy, commis par notredit Chancelier, à la délivrance actuelle desdite exemplaires, Nous avons dès à présent déclaré ladite permission d'imprimer nulle, et avons enjoint aux Syndics des Libraires de faire saisir tous les exemplaires qui auront été imprimés sans avoir satisfait aux clauses portées par ces présentes. SI VOUS MANDONS que de ces présentes vous ayez à faire jouir ledit sieur Exposant, ou ceux qui auront droit de lui, pleinement et paisiblement : contraignants tous ceux qu'il appartiendra par toutes voies dues et raisonnables ; Commandons à notre premier Huissier ou Sergent sur ce requis, faire pour l'exécution d'icelles actes et Exploits requis et nécessaires, pour ce demander autre permission, visa ni pareatis : Pour ce faire te donnons pouvoir ; CAR TEL EST NOSTRE PLAISIR. Donné a Paris le vingt-deuxième jour d'Avril l'an de grâce mil six cent soixante deux, et à no notre règne le dix-neuf. Signé, par le Roi en son Conseil,  BOUCHARD.</p>
+			<p>Registré sur le livre de la Communauté des Libraires et Imprimeurs, le 2 mai 1662, suivant l'arrêt du Parlement du 8 avril mille six cent cinquante trois. Signé. DUBRAY Syndic</p>
+		</div>
+            <div type="acheveImprime">
+			<p>Achevé d'imprimer pour la première fois le 2 mai 1662.</p>
+			<p>Les Exemplaires ont fournis</p>
+		</div><!--</docImprint>-->
+	<castList>
+                <head>ACTEURS.</head>
+		<castItem>
+                    <role corresp="#le-consul">LE CONSUL</role>.</castItem>
+		<castItem>
+                    <role corresp="#manlius">MANLIUS</role>, Fils du Consul, et amant de Sulpicie.</castItem>
+		<castItem>
+                    <role corresp="#livie">LIVIE</role>, Dame Romaine, Tante de Sulpicie, et Amoureuse de Procule.</castItem>
+		<castItem>
+                    <role corresp="#sulpicie">SULPICIE</role>, qui aime Manlius, et en est aimée.</castItem>
+		<castItem>
+                    <role corresp="#sabine">SABINE</role>, vraie confidente de Sulpicie, et fausse condidente de Livie, et de Procule.</castItem>
+		<castItem>
+                    <role corresp="#procule">PROCULE</role>, Amant de Sulpicie et aimé de Livie.</castItem>
+		<castItem>
+                    <role corresp="#ariste">ARISTE</role>, vrai confident de Manlius, et faux confident du Consul.</castItem>
+		<castItem>
+                    <role corresp="#agis">AGIS</role>, valet de Procule.</castItem>
+		<castItem>
+                    <role corresp="#le-prevot">LE PRÉVÔT</role>.</castItem>
+		<castItem>
+                    <role corresp="#un-page">UN PAGE</role>.</castItem>
+	</castList>
+	<!--TODO: usage of set in correct place but with unknown attributes <set location="Rome" country="Italie" periode="IVème avant JC" gps="41.902783, 12.496365">La scène est à Rome.</set>-->
+</front>
+<body>
+<div type="acte" n="1">
+                <head>ACTE I</head>
+<div type="scene" n="1">
+                    <head>SCÈNE PREMIÈRE. Sulpicie, Sabine.</head>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="1">Sabine je ne puis dissimuler la flamme</l>
+                        <l n="2">Que je sens chaque jour dans mon âme</l>
+                        <l n="3">Manlius dont le coeur a si fort éclaté</l>
+                        <l n="4">Fait que de cent façons le mien est agité,</l>
+                        <l n="5">Le trouble est dans mes sens, et la raison me quitte</l>
+                        <l n="6">Depuis que j'ai connu sa gloire, et son mérite</l>
+                        <l n="7">Mon âme est abattue, et n'a plus de vigueur</l>
+                        <l n="8">Pour résister aux coups de ce jeune vainqueur</l>
+                        <l n="9">De mon esprit troublé la raison confondue</l>
+                        <l n="10">Est l'effet de sa gloire en tous lieux répandue</l>
+                        <l n="11">Ma volonté soumise est l'honneur le plus grand</l>
+                        <l n="12">Que reçoive aujourd'hui ce jeune conquérant :</l>
+                        <l n="13">Quand je songe combien dans la dernière guerre</l>
+                        <l n="14">Ce généreux héros a mis d'hommes par terre.</l>
+                        <l n="15">Comme son bras vainqueur s'est porté vaillamment</l>
+                        <l n="16">Je sens je ne sais quoi de doux et de charmant</l>
+                        <l n="17">Je trouve du plaisir dans ma plus grande peine</l>
+                        <l n="18">Le voyant si bien né pour la grandeur Romaine.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="19">Madame c'est pour moi va peu trop de faveur</l>
+                        <l n="20">Quand vous me faites voir le fond de votre coeur,</l>
+                        <l n="21">Ses nobles sentiments marquent son origine</l>
+                        <l n="22">Si le brasier est grand la flamme en est divine</l>
+                        <l n="23">Manlius est connu pour l'honneur de la Cour</l>
+                        <l n="24">Des uns il a l'estime, et des autres l'amour</l>
+                        <l n="25">Mais chacun est d'accord de sa vertu qui brille</l>
+                        <l n="26">Dans la superbe Rome il n'est point de famille,</l>
+                        <l n="27">Qui ne prenne des soins pour en avoir l'appui</l>
+                        <l n="28">Ainsi c'est justement que vous brûlés pour lui.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="29">Mais Sabine Je crains qu'il ne soit sort le maître</l>
+                        <l n="30">De ce feu violent qu'il fait si bien paraître</l>
+                        <l n="31">Je crains que son discours soit un appas flatteur</l>
+                        <l n="32">Et que sa foi ne soit la foi d'un imposteur.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="33">Madame vous l'aimez, et vous êtes en crainte</l>
+                        <l n="34">Quand tant de passion ne soit rien qu'une sainte</l>
+                        <l n="35">Je vous puis assurer qu'il aime plus que vous :</l>
+                        <l n="36">Mais l'amour a toujours des sentiments jaloux,</l>
+                        <l n="37">Examinez un peu vos ardeurs mutuelles,</l>
+                        <l n="38">Vous verrez bien qu'il a des sentiments fidèles.</l>
+                        <l n="39">Et que si vous aimez il aime encore mieux.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="40">Si la chose est ainsi je rends grâces aux Dieux.</l>
+                        <l n="41">Sabine j'ai beaucoup de foi pour ta parole</l>
+                        <l n="42">À t'ouïr seulement mon esprit se console</l>
+                        <l n="43">Et je pense trouver dans ta fidélité,</l>
+                        <l n="44">D'une parfaite amour toute la sûreté.</l>
+                        <stage type="exit">Sulpicie, s'en va.</stage>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE, seule.</speaker>
+                        <l n="45">Le chagrin des amants donne bien de la peine</l>
+                        <stage type="entrance">Manlius entre avec Ariste</stage>
+                    </sp>
+</div>
+<div type="scene" n="2">
+                    <head>SCÈNE II. Sabine, Manlius, Ariste.</head>
+<sp who="#manlius">
+                        <speaker>MANLIUS, parlant à Ariste.</speaker>
+                        <l n="46">Ariste quoi toujours la fortune inhumaine</l>
+                        <l n="47">Me viendra proposer un obstacle nouveau</l>
+                        <l n="48">Qui me prive des yeux de cet objet si beau.</l>
+                        <l n="49">À des nouveaux emplois mon père me destine</l>
+                        <l n="50" part="I">Ah malheureux !</l>
+                    </sp>
+<sp who="#ariste">
+                        <speaker>ARISTE.</speaker>
+                        <l n="50" part="F">Seigneur voyez vous pas Sabine.</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="51">Je n'ose l'aborder. Je veux, je ne veux pas</l>
+                        <l n="52">Et je crains de savoir l'arrêt de mon trépas,</l>
+                        <l n="53">Et bien me diras-tu quelque grande nouvelle </l>
+                        <l n="54">L'aimable Sulpicie est elle aussi cruelle</l>
+                        <l n="55">Parmi tant de froideurs dis moi puis je espérer ?</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="56">Oui, Mais il faut Seigneur toujours persévérer</l>
+                        <l n="57">On ne peut vous donner d'avis plus salutaire</l>
+                        <l n="58">Je crois que vous pouvez trouver l'art de lui plaire</l>
+                        <l n="59">Si vous établissez votre félicité</l>
+                        <l n="60">À suivre ses destins et servir sa beauté</l>
+                        <l n="61">Son air froid, sa façon, dont votre âme est troublée</l>
+                        <l n="62">Ne pourront soutenir une ardeur redoublée,</l>
+                        <l n="63">Les coeurs comme le sien qui sont nés glorieux</l>
+                        <l n="64">Ne se rendent jamais qu'aux foins laborieux</l>
+                        <l n="65">Les peines, les travaux, les vertus militaires</l>
+                        <l n="66">Dans ces occasions sont toujours nécessaires</l>
+                        <l n="67">Et vous savez Seigneur qu'aux projets importants.</l>
+                        <l n="68">Vous autres grands héros avez besoin du temps.</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="69">Si comme tu le dis elle m'est favorable</l>
+                        <l n="70">À quoi te suis-je bon, de quoi suis je capable</l>
+                        <l n="71">Emploie mon crédit propose librement</l>
+                        <l n="72">Tout ce qui peut servir à ton avancement.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="73">Seigneur c'est trop pour moi, je n'ai dans cette affaire</l>
+                        <l n="74">De bien à souhaiter que celui de vous plaire</l>
+                        <l n="75">Le but de mes desseins et de mes grands projets</l>
+                        <l n="76">C'est de vos deux maisons unir les interdits</l>
+                        <l n="77">De Sulpicie et vous si je fais l'alliance</l>
+                        <l n="78">Ce succès glorieux fera ma récompense</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="79">Dis moi, vis tu jamais de si beaux sentiments</l>
+                        <l n="80">Je sens que mon amour a des redoublements</l>
+                        <l n="81">Je sens dans mon amour une chaleur nouvelle</l>
+                        <l n="82">Voyant de ces deux coeurs une amitié si belle</l>
+                        <l n="83">Le coeur de Sulpicie ainsi bien assorti</l>
+                        <l n="84">Sans se tromper jamais a pris le bon parti</l>
+                        <l n="85">L'éclat de sa vertu l'a charmé chez Ariste</l>
+                        <l n="86">Et sur ce fondement leur amitié subsiste.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="87">Cet excès obligeant de vos civilités</l>
+                        <l n="88">Ne se peut imputer qu'à vos grandes bontés</l>
+                        <l n="89">Je voUs quitte Seigneur craignant que Sulpicie</l>
+                        <l n="90">De mon retardement justement ne s'ennuie,</l>
+                        <stage type="exit">Sabine sort.</stage>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="91">En faveur de mes feux va lui faire la Cour</l>
+                        <l n="92">À présent cher ami ne parlons plus d'amour</l>
+                        <l n="93">Mais dis moi franchement qu'est ce qu'il s'imagine</l>
+                        <l n="94">Le Consul de l'emploi auquel il me destine,</l>
+                        <l n="95">Me faire proposer de quitter sa maison</l>
+                        <l n="96">D'assembler nos quartiers, et dans cette saison,</l>
+                        <l n="97">Où tout est contre nous, où le froid fait la guerre</l>
+                        <l n="98">À tous les animaux, aux cieux et à la terre,</l>
+                        <l n="99">Me faire proposer d'ôter mal-à-propos</l>
+                        <l n="100">Aux soldats harassez leur solde et leur repos,</l>
+                        <l n="101">Bien que ses légions soient fortes et soient bonnes</l>
+                        <l n="102">Pourront-elles jamais me gagner des couronnes,</l>
+                        <l n="103">Auront-elles créance a mes commandements</l>
+                        <l n="104">Si d'abord elles font de pareils mouvements :</l>
+                        <note type="L">Décréditer : Fig. Faire perdre l'autorité, la considération. [L]</note>
+                        <l n="105">Ah ! Le Consul m'en veut puisqu'il me décrédite,</l>
+                        <l n="106">Si je pars, je me perds, si je reste, il s'irrite.</l>
+                    </sp>
+<sp who="#ariste">
+                        <speaker>ARISTE.</speaker>
+                        <l n="107">Il serait malaisé de savoir son dessein,</l>
+                        <l n="108">Il voudrait vous tirer tous feux hors du sein :</l>
+                        <l n="109">Cet amour lui déplaît, son humeur se chagrine</l>
+                        <l n="110">De l'aimable plaisir où votre coeur encline,</l>
+                        <l n="111">Il veut adroitement détruire vos amours,</l>
+                        <l n="112">Il croit pour son dessein tirer un grand secours ;</l>
+                        <l n="113">Des autres passions qu'il veut mettre en usage,</l>
+                        <l n="114">Il pense en chatouillant un peu votre courage,</l>
+                        <l n="115">Que vous serez tout prêt à partir dans huit jours,</l>
+                        <l n="116">Sans attendre à mûrir le fruit de vos amours :</l>
+                        <l n="117">Voilà comme à peu prés le bonhomme raisonne</l>
+                        <l n="118">Dans ce libre discours si mon coeur s'abandonne</l>
+                        <l n="119">Et sans précaution s'ouvre si librement,</l>
+                        <l n="120">Vous en saurez, Seigneur, user discrètement</l>
+                        <l n="121">Cependant tout ceci n'est qu'une conjecture </l>
+                        <l n="122">Que tire mon esprit de cette nuit obscure :</l>
+                        <l n="123">Parlant de votre amour, il me dit seulement</l>
+                        <l n="124">Qu'il en viendrait à bout, et fort adroitement,</l>
+                        <l n="125">Que les vieux comme lui savaient une finesse,</l>
+                        <l n="126">Dont fort malaisément se paraît la jeunesse,</l>
+                        <l n="127">Au moins de mes avis tachez à profiter ;</l>
+                        <l n="128">Connaissant son dessein vous pourrez l'éviter.</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="129">Je te puis. assurer, quoi qu'il die et qu'il fasse</l>
+                        <l n="130">Que s'il faut obéir ce sera par grimace ;</l>
+                        <l n="131">Mais je le vois venir qui marche gravement,</l>
+                        <l n="132">Approche toi de lui, apprends tout finement.</l>
+                    </sp>
+</div>
+<div type="scene" n="3">
+                    <head>SCÈNE III. Le Consul, Ariste,</head>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="133">As-tu dit à mon fils quelle était ma pensée</l>
+                        <l n="134">Combien me déplaisait cette ardeur insensée</l>
+                        <l n="135">Qui fait ainsi languir son courage naissant</l>
+                        <l n="136">Dans mon jeune printemps j'étais plus agissant ;</l>
+                        <l n="137">Il devrait pour le bien de cette République</l>
+                        <l n="138">Changer de nos voisins la forme tyrannique,</l>
+                        <l n="139">Porter dans leurs états la douceur de nos lois,</l>
+                        <l n="140">Et ramener vaincus dedans Rome leurs Rois :</l>
+                        <l n="141">Son âme à nul objet ; ne doit être engagée</l>
+                        <l n="142">Qu'à voir nos ennemis en bataille rangée,</l>
+                        <l n="143">Qu'à donner à propos les ordres du combat</l>
+                        <l n="144">Et bien récompenser la vertu du soldat :</l>
+                        <l n="145">Qu'à marcher dans les rangs d'une si bonne grâce,</l>
+                        <l n="146">Que son feu des poltrons fonde toute la glace ;</l>
+                        <l n="147">Un Chef doit froidement voir périr ses amis</l>
+                        <l n="148">Sans se troubler jamais, du choc des ennemis,</l>
+                        <l n="149">Que si du premier rang la ligne était battue,</l>
+                        <l n="150">Au lieu de s'attrister il faut qu'il s'évertue,</l>
+                        <l n="151">Qu'il rassemble les corps nouvellement défaits</l>
+                        <l n="152">Et remmène au combat les autres qui sont frais :</l>
+                        <l n="153">De Cette façon-là gouvernant son courage,</l>
+                        <l n="154">Il peut tirer l'épée avec grand avantage,</l>
+                        <l n="155">Pour donner à l'armée un général parfait,</l>
+                        <l n="156">Il faut un coeur bien franc, et un esprit bien fait.</l>
+                    </sp>
+<sp who="#ariste">
+                        <speaker>ARISTE.</speaker>
+                        <l n="157">Il saura mot pour mot, tout ce que vous me dites,</l>
+                        <l n="158">Vos discours appuyés d'exemple et de mérites,</l>
+                        <l n="159">Obligeront, Seigneur, cet enfant si bien né</l>
+                        <l n="160">D'obéir aux avis que vous avez donné.</l>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="161">Ariste, mais surtout, qu'il apprenne à bien vivre</l>
+                        <l n="162">Qu'il ne s'engage pas présentement à suivre</l>
+                        <l n="163">Les charmes dangereux d'une funeste amour</l>
+                        <l n="164">Après cela, grands Dieux, je méprise le jour ;</l>
+                        <l n="165">Je connais les malheurs dans un âge si tendre,</l>
+                        <l n="166">D'un coeur imprudemment, qui s'y laisse surprendre :</l>
+                        <l n="167">L'aversion que j'ai pour ces folles amours,</l>
+                        <l n="168">L'obligera sans doute, à partir dans huit jours.</l>
+                    </sp>
+<sp who="#ariste">
+                        <speaker>ARISTE.</speaker>
+                        <l n="169" part="I">Il est tout prêt aussi.</l>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="169" part="F">J'ai beaucoup d'allégresse ;</l>
+                        <l n="170">Qu'il soit prêt d'obéir lorsque le Sénat presse ;</l>
+                        <l n="171">Puis qu'il est si porté, à vouloir notre bien ;</l>
+                        <l n="172">Je vois qu'il est bon fils, et fort bon citoyen :</l>
+                        <l n="173">Comme ce fils m'est cher, et que je suis sévère</l>
+                        <l n="174">Je crains de mon humeur, qu'il ne se désespère,</l>
+                        <l n="175">Toi qui sur son esprit, te sens tant d'ascendant,</l>
+                        <l n="176">Sois de lui et de moi, fidèle confident ,</l>
+                        <l n="177">Rend à mes volontés son âme disposée,</l>
+                        <l n="178">Et puis je lui dirai moi-même ma pensée.</l>
+                    </sp>
+<sp who="#ariste">
+                        <speaker>ARISTE.</speaker>
+                        <l n="179">Dedans peu de mes foins vous connaissez l'effet.</l>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="180">Adieu Ariste, adieu ; je pars fort satisfait.</l>
+                    </sp>
+<sp who="#ariste">
+                        <speaker>ARISTE.</speaker>
+                        <stage type="title">STANCES.</stage>
+                        <ab type="stances"><!--<poem>-->
+<lg n="1">
+	<l n="181">Si je gouverne ses affaires.</l>
+	<l n="182">Dont les intérêts font contraires,</l>
+	<l n="183">Je suis honnête-homme à demi ;</l>
+	<l n="184">Je ne puis bien servir le père</l>
+	<l n="185">Que le fils ne se désespère,</l>
+	<l n="186">Et qu'il ne soit mon ennemi.</l>
+</lg>
+<lg n="2">
+	<l n="187">À moi chacun des deux se fie</l>
+	<l n="188">Servant l'amant de Sulpicie,</l>
+	<l n="189">Je crois que je fais mon devoir ;</l>
+	<l n="190">D'un autre côté si je trompe</l>
+	<l n="191">Ce Consul grave et plein de pompe</l>
+	<l n="192">Je le mets dans le désespoir.</l>
+</lg>
+<lg n="3">
+	<l n="193">Dans ce trouble qui m'embarrasse,</l>
+	<l n="194">Honneur que faut-il que je fasse</l>
+	<l n="195">Je sens qu'il m'inspire tout bas ;</l>
+	<l n="196">Que cette façon Consulaire</l>
+	<l n="197">N'est rien du tout qu'une chimère</l>
+	<l n="198">Que le monde n'approuve pas.</l>
+</lg>
+<lg n="4">
+	<l n="199">L'amitié que j'ai pour Manlie,</l>
+	<l n="200">L'amour qu'il a pour Sulpicie</l>
+	<l n="201">Font que mon coeur penche vers lui,</l>
+	<l n="202">Trouvons donc sûrement la vois</l>
+	<l n="203">Qui fasse mourir l'un de joie</l>
+	<l n="204">Si l'autre doit mourir d'ennui.</l>
+</lg>
+</ab>
+                    </sp>
+</div>
+<div type="scene" n="4">
+                    <head>SCÈNE IV. Ariste, Livie, Sulpicie, Sabine.</head>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="205">Ariste vous avez de la part de Manlie</l>
+                        <l n="206">Quelque billet galant pour notre Sulpicie,</l>
+                        <l n="207">Apprenez s'il vous plaît que je suis en courroux</l>
+                        <l n="208">Contr'elle, contre lui ; mais bien plus contre vous,</l>
+                        <l n="209">Vous êtes estimé d'avoir beaucoup d'adresse</l>
+                        <l n="210">À servir comme... il faut l'Amant et la Maîtresse,</l>
+                        <l n="211">Ô bien pour cette fois vous aurez le malheur,</l>
+                        <l n="212">De n'avoir pas été fort bon ambassadeur.</l>
+                    </sp>
+<sp who="#ariste">
+                        <speaker>ARISTE.</speaker>
+                        <l n="213">Je ne sais ce qui peut causer votre colère,</l>
+                        <l n="214">Madame, quant à moi je ne veux que vous plaire ;</l>
+                        <l n="215" part="I">Je ne cherche en tous lieux</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="215" part="F">Moi qu'à voir vos talons,</l>
+                        <l n="216">Et je n'écoute plus vos méchantes raisons.</l>
+                        <stage type="exit">Ariste s'en va.</stage>
+                        <stage type="toward">Livie continue et parle à Sulpicie.</stage>
+                        <l n="217">Votre conduite est bien opposée à la gloire</l>
+                        <l n="218">De Manlius et vous il se fait une histoire,</l>
+                        <l n="219">Qui vous devrait fâcher si l'amour suborneur</l>
+                        <l n="220">Ne vous avait ôté les sentiments d'honneur,</l>
+                        <l n="221">Quand Manlius serait encor plus honnête_homme</l>
+                        <l n="222">Je voudrais le quitter m'ayant perdue à Rome,</l>
+                        <l n="223">Le bruit qui court de vous choque votre devoir,</l>
+                        <l n="224">Et met tous vos amis dedans le désespoir :</l>
+                        <l n="225">Il vous a fait grand tort celles qui de justice</l>
+                        <l n="226">Vous ont cédé le pas abusant du caprice,</l>
+                        <l n="227">De ce fâcheux rencontre auront tous les partis</l>
+                        <l n="228">Qui devraient avec vous être mieux assortis,</l>
+                        <l n="229">Pour mon dernier malheur l'on  donne le blâme,</l>
+                        <l n="230">Et l'on croit que je suis cause de votre flamme,</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="231">Madame, je ne puis vous dire ma douleur,</l>
+                        <l n="232">Faut il aussi sur vous j'attire ce malheur ;</l>
+                        <l n="233">Je me consolerais si toute la comédie</l>
+                        <l n="234">Voulait se contenter de mon unique tête ;</l>
+                        <l n="235">Mais que Rome ait l'esprit à. ce point médisant,</l>
+                        <l n="236">Dans ce rencontre ici rien, n'est si déplaisant</l>
+                        <l n="237">À ma juste douleur que son injuste blâme</l>
+                        <l n="238">Cependant ô grands Dieux aujourd'hui je réclame,</l>
+                        <l n="239">Vos yeux toujours ouverts, vos bras toujours puissants :</l>
+                        <l n="240">Si tous mes procédez ne sont pas innocents : </l>
+                        <l n="241">Je ne vois pas de quoi Manlius est coupable </l>
+                        <l n="242">Sinon que sa vertu le rend par trop aimable,</l>
+                        <l n="243">Ni pourquoi ma conduite est digne de pitié</l>
+                        <l n="244">Que parce que l'on croit qu'il a de l'amitié,</l>
+                        <l n="245">Si c'est pour moi, je sais qu'il n'est point d'ennemie.</l>
+                        <l n="246">Qui me puisse blâmer dans l'esprit de l'envie,</l>
+                        <l n="247">Qui ne pouvant souffrir que je vive en repos</l>
+                        <l n="248">Veut encore obscurcir la vertu d'un Héros :</l>
+                        <l n="249">J'espère que le temps qui change toutes choses</l>
+                        <l n="250">Un jour fera pour moi bien des métamorphoses,</l>
+                        <l n="251">Je fonde mon espoir dessus la vérité</l>
+                        <l n="252">Qui garde la vertu toujours fidélité :</l>
+                        <l n="253">Et mon coeur jouira de la paix par avance</l>
+                        <l n="254">Attendant que chacun sache son innocence.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="255">Si Manlius en vous trouve de la bonté,</l>
+                        <l n="256">Il trouvera dans moi grande sévérité : </l>
+                        <l n="257">Et si vous maintenez l'auteur de votre perte</l>
+                        <l n="258">Je lui veux déclarer la guerre à force ouverte,</l>
+                        <l n="259">Je prétends le fâcher en tous temps, en tous lieux,</l>
+                        <l n="260">Et rendre le séjour qu'il fait bien odieux.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="261">Madame, il vous paraît une fureur extrême,</l>
+                        <l n="262">Si vous na la fondez que sur ce que je l'aine,</l>
+                        <l n="263">Vous pouvez sur_le_champ modérez vos transports.</l>
+                        <l n="264">Je suis dans le respect et jamais je n'en sors,</l>
+                        <l n="265">Je dois trop à vos soins, et votre inquiétude</l>
+                        <l n="266">Pour n'avoir pas pour vous toute la gratitude,</l>
+                        <l n="267">Loin de vous attirer de pareils déplaisirs</l>
+                        <l n="268">Je courrai au_devant de vos moindres désirs.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="269">Je vois le naturel d'une fille bien née</l>
+                        <l n="270">Je doutais que votre âme au point fut enchaînée,</l>
+                        <l n="271">Qu'elle ne pût briser la honte de ses fers</l>
+                        <l n="272">Puisque de votre esprit tous les yeux sont ouverts :</l>
+                        <l n="273">Je serai pour jamais votre meilleure amie</l>
+                        <l n="274">Laissez moi cependant ma chère Sulpicie,</l>
+                        <l n="275">Je dois avec Sabine ici communiquer ;</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="276" part="I">Madame j'obéis.</l>
+                        <stage type="exit">Elle s'en va.</stage>
+                        <stage type="together">Livie, Sabine,</stage>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="276" part="F">Et sans me répliquer,</l>
+                        <l n="277">Tout va bien à présent, il est temps de conduire</l>
+                        <l n="278">Tous mes desseins cachés jusqu'où mon coeur aspire :</l>
+                        <l n="279">C'est ici que je puis parler bien librement,</l>
+                        <l n="280">Sabine je sais bien que je puis sûrement.</l>
+                        <l n="281">Raisonner avec toi secrets de mon âme</l>
+                        <l n="282">Et te montrer à fond le sujet qui l'enflamme :</l>
+                        <l n="283">J'aime Sabine, j'aime, et Procule aujourd'hui</l>
+                        <l n="284">Est l'amant dangereux qui cause mon ennui ;</l>
+                        <l n="285">Mais dedans mon ardeur de ma flamme secrète</l>
+                        <l n="286">Comme il est bien fâcheux de vivre incessamment</l>
+                        <l n="287">Et de ne voir jamais le fin de son tourment :</l>
+                        <l n="288">Je veux user ici de grande politique,</l>
+                        <l n="289">Et pour t'en éclaircir il faut que je t'explique :</l>
+                        <l n="290">Je tiens entre mes mains cet objet si charmant,</l>
+                        <l n="291">Quand le dernier chez moi lui vient conter sa peine</l>
+                        <l n="292">Je me plains à la voir ; mais je sens de la haine</l>
+                        <l n="293">Pour le jeune beauté qui le tient sous sa loi</l>
+                        <l n="294">J'enrage que son coeur ne soupire pour moi,</l>
+                        <l n="295">Cependant la raison qui veut qu'on le ménage</l>
+                        <l n="296">Veut qu'avec ma rivale à présent et je l'enrage :</l>
+                        <l n="297">Et pour ce sujet là j'emploie mes efforts</l>
+                        <l n="298">D'elle et de Manlius à rompre les accords ;</l>
+                        <l n="299">Car tu sais bien qu'il est de grande conséquence</l>
+                        <l n="300">Que Procule n'ait plus un rival d'importance,</l>
+                        <l n="301">Si je puis une fois diviser leurs esprits</l>
+                        <l n="302">Procule qui déjà se sent assez épris</l>
+                        <l n="303">Donnera tout son temps à notre Sulpicie,</l>
+                        <l n="304">Peut-être que pour lors il prendra fantaisie</l>
+                        <l n="305">Pour ce reste d'appas qui semble s'envoler</l>
+                        <l n="306">S'il me fait voir son coeur je pourrait le voler,</l>
+                        <l n="307">D'ailleurs j'ai de grands biens, cette grande abondance</l>
+                        <l n="308">Le peut bien obliger à quelque complaisance,</l>
+                        <l n="309">Ma pupille ne peut avec tous ses attraits</l>
+                        <l n="310">Sans l'espoir de mes biens se marier jamais.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="311">Madame je vois bien quel est tout ce mystère</l>
+                        <l n="312">Laissez-moi s'il vous plaît conduire cette affaire,</l>
+                        <stage type="exit">Livie s'en va. </stage>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="313">Madame je vois bien quel est tout ce mystère</l>
+                        <l n="314">Laissez loi s'il vous plaît conduire cette affaire,	</l>
+                        <l n="315" part="I">Allez vous reposer.</l>
+                        <stage type="exit">Livie s'en va.</stage>
+                    </sp>
+</div>
+<div type="scene" n="5">
+                    <head>SCÈNE V. Sabine, Agis.</head>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="315" part="F">Je vois me semble _Agis,</l>
+                        <l n="316">Qui d'un pas [c]urieux cherche notre logis,</l>
+                        <l n="317" part="I">Bonjour _Agis, [e]h bien,</l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="317" part="F">J'allais en promenade.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="318" part="I">Pourquoi ?</l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="318" part="M">Pour mon plaisir.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="318" part="F">Tout beau mon camarade,</l>
+                        <l n="319">Depuis quel temps sais si bien dissimuler.</l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="320">Puisque vous me pressez je ne vous puis celer :</l>
+                        <l n="321">Que mon maître m'a dit de savoir si Manlie,</l>
+                        <l n="322">Était bien fortement aimé de Sulpicie ;</l>
+                        <l n="323">Et que si les froideurs qu'il voit dans son esprit,</l>
+                        <l n="324">Sont causés par l'amour, ou bien par le dépit.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="325">Puisque ton coeur pour moi, est il plein de franchise,</l>
+                        <l n="326">Il faut bien qu'à mon tour, cher ami je t'instruise,</l>
+                        <l n="327">Sulpicie voudrait Procule pour amant ;</l>
+                        <l n="328">Mais elle n'oserait parler bien librement :</l>
+                        <l n="329">Pour que Procule soit aimé de Sulpicie,</l>
+                        <l n="330">Faut qu'il fasse semblant d'en vouloir à Livie,</l>
+                        <l n="331">Il faut qu'apparemment, il lui fasse l'amour,</l>
+                        <l n="332">Et puis tu le verras bien heureux quelque jour,</l>
+                        <l n="333">Tâche de ces avis à faire ta fortune,</l>
+                        <l n="334">L'occasion du moins paraît bien opportune ;</l>
+                        <l n="335">Ne perds aucun moment va vite l'avertir ;</l>
+                        <l n="336">Moi je m'en vais aussi, je te laisse partir.</l>
+                    </sp>
+</div>
+<div type="scene" n="6">
+                    <head>SCÈNE VI. Sulpicie, Sabine.</head>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="337">Sabine puisqu'ici librement expire,</l>
+                        <l n="338">Mon esprit me fournit cent choses pour te dire,</l>
+                        <l n="339">Confesse en vérité que rien n'est plaisant,</l>
+                        <l n="340">Que Livie en colère et son ton menaçant</l>
+                        <l n="341">Je n'ai pas le talent de lire dans son âme :</l>
+                        <l n="342">Mais je gage de l'air qu'elle a daubé ma flamme,</l>
+                        <l n="343">Que dans tout ce discours elle a quelque intérêt.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="344">J'en conviens vous saurez la chose comme elle est.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="345">Me vouloir empêcher de parler à Manlie.</l>
+                        <l n="346">Son dessein n'est-il pas tout empli de folie ?</l>
+                        <l n="347">Je ne crois point choquer les lois de non devoir,</l>
+                        <l n="348">Si je cherche en tous temps, en tous lieux à le voir ;</l>
+                        <l n="349">Quand un illustre coeur du mien veut l'hyménée ;</l>
+                        <l n="350">Et que c'est par le Ciel, que la chose est menée ;</l>
+                        <l n="351">On peut bien mépriser les ordres des parents,</l>
+                        <l n="352">Quand ils sont en effet véritables tyrans.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="353">Vous avez bien raison quand vous croyez Livie</l>
+                        <l n="354">Capable d'un projet qui choque votre vie,</l>
+                        <l n="355">Elle a dedans le coeur un plaisant sentiment,</l>
+                        <l n="356">Elle en veut à Procule et l'aime éperdument</l>
+                        <l n="357">Comme il faut du fracas pour que la chose arrive,</l>
+                        <l n="358">Et des soins furieux pour cet amour furtive ;</l>
+                        <l n="359">Tous est entre mes mains et je dois ménager</l>
+                        <l n="360">Les ardeurs de la dame, et le froid du berger ;</l>
+                        <l n="361">Et comme j'ai trouvé un moment fort propice,</l>
+                        <l n="362">Pour vous continuer mon éternel service ;</l>
+                        <l n="363">J'ai abusé Livie, et puis après _Agis,</l>
+                        <l n="364">Qui venait épier dedans notre logis,</l>
+                        <l n="365">Et Livie et Procule abusés par ma feinte,</l>
+                        <l n="366">Vous donneront le temps de parler sans contrainte.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="367">De grâce en peu de mots fais moi un raccourci.</l>
+                        <l n="368">De tout ce qui te reste à raconter ici.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="369">Comme _Agis me pressait de savoir si Procule.</l>
+                        <l n="370">Était aimé de vous, ou trouvé ridicule,</l>
+                        <l n="371">Sans trop m'embarrasser je lui dis sur le champ,</l>
+                        <l n="372">Que le temps pour son maître était assez méchant</l>
+                        <l n="373">Parce que Sulpicie en faisait cas dans l'âme ;</l>
+                        <l n="374">Mais qu'elle n'osait pas lui déclarer sa flamme,</l>
+                        <l n="375">Et comme il me pressait d'en savoir la raison</l>
+                        <l n="376">Je lui dis que Livie était dans sa maison ;</l>
+                        <l n="377">De fort méchante humeur contre la pauvre fille</l>
+                        <l n="378">Dont la beauté faisait visiter la famille :</l>
+                        <l n="379">Mais pour que son cher maître un jour fut bienheureux ;</l>
+                        <l n="380">Il devait de la tante être faux amoureux, </l>
+                        <l n="381">Et qu'ainsi tout pourrait réussir à merveille.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="382">Sabine pour mon bien feint, invente, conseille,</l>
+                        <l n="383">je veux à l'avenir bien rUSer à mon tour ;</l>
+                        <l n="384" part="I">Mais que faire à ma tante ?</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="384" part="F">Un admirable tour,</l>
+                        <l n="385">Savoir si Manlius tient le même langage,</l>
+                        <l n="386">Et s'il veut pour l'hymen se trouver au bocage ;</l>
+                        <l n="387">Je saurai dedans peu s'il a le sentiment</l>
+                        <l n="388">De faire un bon époux d'un fort honnête amant,</l>
+                        <l n="389">S'il le veut, il faudra que malgré votre tante,</l>
+                        <l n="390">Vous le voyez au bois bois ombre qu'on y chante </l>
+                        <l n="391">Et s'il ne le fait pas vous le devez traiter ;</l>
+                        <l n="392">Comme un homme qu'il faut absolument quitte.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="393">J'aime, tu le sais bien, et avant de (e rendre,</l>
+                        <l n="394">Mon coeur pour son salut osa tout entreprendre :</l>
+                        <l n="395">Mais ce jeune guerrier l'a si bien su charmer ;</l>
+                        <l n="396">Que quand il l'a soumis, il s'en est fait aimer,</l>
+                        <l n="397">Cet aimable vainqueur en gagnant la victoire</l>
+                        <l n="398">A laissé au vaincu, et la joie, et la gloire.</l>
+                        <l n="399">Est le joug qu'il m'impose au lieu d'être pesant,</l>
+                        <l n="400">Est le bien le plus pur, que je goutte à présent,</l>
+                        <l n="401">Oui, mon cher Manlius, quoique fasse Livie,</l>
+                        <l n="402">Je t'aime, et t'aimerai toujours plus que ma vie ;</l>
+                        <l n="403">Mais aussi je prétends que ce parfait amour,</l>
+                        <l n="404">Me donnera l'hymen, ou la perte du jour.</l>
+                    </sp>
+</div>
+</div>
+<div type="acte" n="2">
+                <head>ACTE II</head>
+<div type="scene" n="1">
+                    <head>SCÈNE PREMIÈRE. Procule, Agis.</head>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="405">Hélas ! Faut il passer si tristement sa vie,</l>
+                        <l n="406">Et donner tour son temps pour plaire à Sulpicie</l>
+                        <l n="407">Sans pouvoir seulement l'exciter à pitié,</l>
+                        <l n="408">Pour tant de soins rendus pas un trait d'amitié !</l>
+                        <l n="409">Ô dureté de coeur qui n'a point sa pareille,</l>
+                        <l n="410">Faut il que quand les Dieux font naître une merveille,</l>
+                        <l n="411">La douceur, la bonté, ne se rencontrent pas,</l>
+                        <l n="412">Dans le nombre infini de ces autres appas ;</l>
+                        <l n="413">Que le sort est cruel qui me fait son esclave ;</l>
+                        <l n="414">Plus je flatte son coeur et plus son coeur me brave,</l>
+                        <l n="415">L'insolente se plaît à croître mes ennuis,</l>
+                        <l n="416">Plus l'ingrate me fuit et plus je la poursuis,</l>
+                        <l n="417">Sa haine et mon amour, ou bien par sympathie</l>
+                        <l n="418">Ou pour se faire mieux une guerre infinie,</l>
+                        <l n="419">Ne se quittent jamais et viennent tour a tour,</l>
+                        <l n="420">Pour être de nos coeurs un éternel vautour.</l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="421">Ce n'est plus la saison de tenir ce langage,</l>
+                        <l n="422">Le Ciel envenimé va finir son outrage,</l>
+                        <l n="423">Vos malheurs sont passés, et le destin plus doux,</l>
+                        <l n="424">Va dedans peu de temps se déclarer pour vous ;</l>
+                        <l n="425">J'ai peur vos intérêts tout appris de Sabine,</l>
+                        <l n="426">Livie est amoureuse, et n'en fait pas la mime,</l>
+                        <l n="427">Elle vous aime enfin faites lui doux yeux,</l>
+                        <l n="428">L'amour de Sulpicie en sera beaucoup mieux,</l>
+                        <l n="429">La pauvre enfant ne peut que vous paraître ingrate,</l>
+                        <l n="430">Craignant que le courroux de sa tante n'éclate ;</l>
+                        <l n="431">Mais enfin je sais bien qu'elle vous aime aussi,</l>
+                        <l n="432">Pour un peu de contrainte on est hors de souci,</l>
+                        <l n="433">Trompant adroitement l'amoureuse Livie,</l>
+                        <l n="434">Vous pourrez librement parler à Sulpicie.</l>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="435">Si j'étais moins certain de votre probité,</l>
+                        <l n="436">Je croirais que ceci serait bien inventé.</l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="437">Et bien vous parlerez à Sabine vous-même,</l>
+                        <l n="438">Vous pourrez éprouver si Livie vous aime,</l>
+                        <l n="439">Et Sulpicie aussi vous veut beaucoup de bien,</l>
+                        <l n="440">Vous pourrez tout savoir au premier entretien.</l>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="441">Ne faut pas s'étonner si mon esprit chancelle</l>
+                        <l n="442">Dés la première fois qu'il sait cette nouvelle.</l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="443">Je n'ai point vu d'amant qui n' affecte un malheur,</l>
+                        <l n="444">Qui ne fasse un plaisir d'une fausse douleur ;</l>
+                        <l n="445">Et parmi ces messieurs, la plainte est si commune,</l>
+                        <l n="446">Qu'ils ne peuvent souffrir l'état leur fortune,</l>
+                        <l n="447">Cependant la raison veut qu'on suive le temps ;</l>
+                        <l n="448">Quelquefois qu'on soit gai, quelquefois mécontent,</l>
+                        <l n="449">Si vous m'abandonnez tout le soin de l'intrigue,</l>
+                        <l n="450">Vous serez soulagé d'une grande fatigue,</l>
+                        <l n="451">Dans cette obscurité j'espère voir si clair,</l>
+                        <l n="452">Qu'il fera malaisé de faire un pas de clair.</l>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="453">J'ai pour tes sentiments beaucoup de gratitude</l>
+                        <l n="454">Achève de guérir ma triste inquiétude,</l>
+                        <l n="455">Je m'abandonne à toi, je mets entre tes mains</l>
+                        <l n="456">La bonne volonté de mes nouveaux destins.</l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="457">Pour donner un succès heureux à votre affaire,</l>
+                        <l n="458">Il vous faut ménager un moyen nécessaire ;</l>
+                        <l n="459">Vous devez visiter Livie tous les soirs,</l>
+                        <l n="460">Rendez lui finement mille petits devoirs,</l>
+                        <l n="461">Si bien que vous voyant fort épris elle pense,</l>
+                        <l n="462">Que votre passion vous sert de récompense,</l>
+                        <l n="463">Offrez à sa beauté votre jeune printemps.</l>
+                        <l n="464">Affectez en un mot un esprit si constant,</l>
+                        <l n="465">Que la vieille amoureuse et bien préoccupée</l>
+                        <l n="466">Ne puisse pas douter d'être jamais trompée.</l>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="467">Avec tous ces devoirs je ne vois pas comment</l>
+                        <l n="468">Sulpicie pourra soulager mon tourment.</l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="469">Livie ayant l'esprit rempli de votre flamme</l>
+                        <l n="470">N'ira plus sans raison persécuter la Dame,</l>
+                        <l n="471">Qui voyant comme elle est cause de tous vos soins</l>
+                        <l n="472">Vous pourra des lieux pour parler sans témoins.</l>
+                    </sp>
+</div>
+<div type="scene" n="2">
+                    <head>SCÈNE II. Agis, Sulpicie, Sabine,</head>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="473">Sabine tu m'as dit sans doute par grimace</l>
+                        <l n="474">Que mon maître en son coeur tient une bonne place</l>
+                        <stage type="show">Il montre du doigt Sulpicie.</stage>
+                        <l n="475">Je connais votre esprit, qui m'en voudrait donner.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="476">Pourriez vous sans raison ainsi me soupçonner,</l>
+                        <l n="477">Toute fille qui ment certes se déshonore</l>
+                        <l n="478">Oui Procule est aimé je vous le dis encore.</l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="479">Comme il aime beaucoup je puis donc l'assurer.</l>
+                        <l n="480">Qu'il ne s'afflige point et qu'il peut espérer.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="481" part="I">Sans doute.</l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="481" part="F">Je m'en vais le trouver tout à l'heure</l>
+                        <l n="482">Je crains que tout d'abord ce pauvre amant ne meure.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="483">Madame j'ai encor confirmé ce garçon</l>
+                        <l n="484">Que vous aimiez son maître de bonne façon,</l>
+                        <l n="485">J'ai vu pareillement Manlius qui se fâche</l>
+                        <l n="486">Que l'on croie son coeur assez fourbe, assez lâche ;</l>
+                        <l n="487">Pour ne vous pas tenir ce qu'il vous a promis</l>
+                        <l n="488">Il dit que votre peur vient de vos ennemis,</l>
+                        <l n="489">Il jura tous les Dieux qu'il brûle d'une flamme</l>
+                        <l n="490">Qui ne laisse jamais de repos à son âme ;</l>
+                        <l n="491">Qu'il n'est point de moment que l'hymen et l'amour</l>
+                        <l n="492">Ne poussent son esprit à vous faire la cour.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="493">Sabine tu me prends par ce qui m'est sensible</l>
+                        <l n="494">Quoi qu'il ne me soit pas présentement visible,</l>
+                        <l n="495">Par ce discours si franc, je lui vois mille appas</l>
+                        <l n="496">Que tu me viens montrer et que tu ne vois pas :</l>
+                        <l n="497">Il est dedans l'amour une délicatesse</l>
+                        <l n="498">Qui fait l'extrême joie et l'extrême tristesse ;</l>
+                        <l n="499">Mais peu savent goûter les mouvements divers ;</l>
+                        <l n="500">Car il est peu de coeurs qui ne soient de travers.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="501">Votre Tante par moi fera toujours déçue</l>
+                        <l n="502">Je veux malgré ses soins faire votre entrevue</l>
+                        <l n="503">Mais la voici qui vient, et Procule la suit :</l>
+                        <l n="504">De ce que j'ai semé voilà déjà le fruit.</l>
+                    </sp>
+</div>
+<div type="scene" n="3">
+                    <head>SCÈNE III. Livie, Procule, Sulpicie, Sabine, Le Page.</head>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="505">Madame je crains fort que de cette visite</l>
+                        <l n="506">Votre esprit contre moi justement ne s'irrite,</l>
+                        <l n="507">Je crains fort de troubler vos moments précieux.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>LIVIE, en parlant à Sulpicie.</speaker>
+                        <l n="508">Ma fille, laissez nous un moment en ces lieux</l>
+                        <stage type="exit">Sulpicie et Sabine, S'en vont.</stage>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="509">Je ne pourrais jamais me consoler, Madame,</l>
+                        <l n="510">Si j'avais empêché les plaisirs de votre âme.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="511">Faut que vous me croyez de fort méchante humeur</l>
+                        <l n="512">Pour ne recevoir pas dignement cet honneur,</l>
+                        <l n="513">Bien loin de mépriser votre aimable visite,</l>
+                        <l n="514">À m'en faire souvent au moins je vous invite,</l>
+                        <l n="515">Tout ce qui vient de vous se doit fort estimer</l>
+                        <l n="516">Vous avez en parlant le don de nous charmer</l>
+                        <l n="517">Moi qui connais l'effet d'un si puissant langage</l>
+                        <l n="518">Je dois appréhender un si grand avantage.</l>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="519">Hélas ! Si mon discours avait assez d'appas</l>
+                        <l n="520">Au lieu d'être estimé pour ne déplaire pas,</l>
+                        <l n="521">Je serais satisfait de l'ingrate fortune</l>
+                        <l n="522">Mais la civilité vous étant si commune,</l>
+                        <l n="523">Elle vous fait parler d'un ton si gracieux</l>
+                        <l n="524">Je n'en ferai plus fier ni plus audacieux.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="525">Il n'y a rien en vous qui ne soit raisonnable</l>
+                        <l n="526">Vous avez l'art de plaire, et vous êtes aimable,</l>
+                        <l n="527">Quand on se veut de vous avec soin informer</l>
+                        <l n="528">Procule, on ne peut pas ne vous point estimer :</l>
+                        <l n="529">L'estime qu'on en fait cause une douce image</l>
+                        <l n="530">Qui prend dessus nos coeurs un si grand avantage,</l>
+                        <l n="531">Que quand on s'aperçoit qu'elle nous sait charmer</l>
+                        <l n="532">On s'aperçoit aussi qu'elle nous faisait aimer.</l>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="533">Madame, je ne sais si j'oserais vous dire</l>
+                        <l n="534">Que depuis plus d'un as mon pauvre coeur soupire.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="535">Mais pour qui ? Ne peut-on en savoir le secret.</l>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="536">Madame, c'est pour vous je le dis à regret :</l>
+                        <l n="537">Puisque j'en ai tant dit, il faut que je confesse</l>
+                        <l n="538">Pour plaire ou pour fâcher ma force ou ma faiblesse,</l>
+                        <l n="539">Oui, depuis plus d'un an je suis dans le tourment</l>
+                        <l n="540">Vous avez vu toujours un malheureux amant :</l>
+                        <l n="541">Qui n'a jamais osé parler de son martyre</l>
+                        <l n="542">Ni dire en soupirant pour vos yeux je soupire ;</l>
+                        <l n="543">Mais un feu violent qu'on ne peut retenir</l>
+                        <l n="544">M'oblige malgré moi de vous entretenir,</l>
+                        <l n="545">Ah ! Vous en rougissez comme d'un grand outrage</l>
+                        <l n="546">Je viens d'empoisonner la douceur du langage,</l>
+                        <l n="547">Mon discours si charmant a perdu sa beauté</l>
+                        <l n="548">Quand il s'est étendu dessus la vérité.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="549">Procule, se peut-il que l'on ne vous admire</l>
+                        <l n="550">D'être un an tout entier sans oser me rien dire ?</l>
+                        <l n="551">Savez-vous bien qu'un autre en ma place craindrait</l>
+                        <l n="552">Que vous eussiez gardé sans peine le secret :</l>
+                        <l n="553">Ou votre âme est bien forte, ou votre amour bien lente</l>
+                        <l n="554">D'avoir tant ménagé mon humeur indulgente,</l>
+                        <l n="555">Enfin que tout ceci soit ou qu'il ne soit pas</l>
+                        <l n="556">Vous avez eu grand peur de choquer mes appas :</l>
+                        <l n="557">Et je suis obligée à votre grand silence.</l>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="558">La Dame assurément ne dit ce qu'elle pense,</l>
+                        <l n="559">Après ce que j'entends il ne faut plus douter</l>
+                        <l n="560">Qu'à tort ou à travers il lui en faut conter :</l>
+                        <l n="561">Madame, quoi qu'enfin vous soyez en colère</l>
+                        <l n="562">Depuis un an ou plus je m'occupe à vous plaire ;</l>
+                        <l n="563">Quand votre esprit serait pour jamais courroucé</l>
+                        <l n="564">Je finirai toujours par où j'ai commencé.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="565">Il est fort à propos que seule ici je songe</l>
+                        <l n="566">Si ce discours est vrai ou si c'est un mensonge.</l>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="567">La Dame en tient sans doute, elle est dans le tourment</l>
+                        <l n="568">Et conte dessus moi comme sur son amant.</l>
+                    </sp>
+</div>
+<div type="scene" n="4">
+                    <head>SCÈNE IV. Livie, Sulpicie, Sabin.</head>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="569">Sabine où meniez vous une fille si sage ?</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="570">Madame, prendre l'air dans ce petit bocage.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="571">Il est pur, il est beau, propre à se promener</l>
+                        <l n="572">Ma Sabine, ce soir je te veux gouverner,</l>
+                        <l n="573">Après avoir fini cette course innocente</l>
+                        <l n="574">Viens un peu soulager mon âme impatiente :</l>
+                        <l n="575">Je prétends te parler ce soir a coeur ouvert.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="576">Je n'y manquerai  pas quand nous aurons pris l'air,</l>
+                        <stage type="exit">Livie s'en va.</stage>
+                        <stage type="continue">Sabine continue.</stage>
+                        <l n="577">Nous avons fort bien fait de passer devant elle</l>
+                        <l n="578">Voici ce rendez-vous, si discret, si fidèle ;</l>
+                        <l n="579">Madame, où vous pourrez parler tout à loisir.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="580">Sabine fait toujours ma joie et mon plaisir ;</l>
+                        <l n="581">Mais si quelqu'un y vient pour rêver à sa belle.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="582">Soyez fort en repos je ferai sentinelle,</l>
+                        <l n="583">De cet intrigue ici je veux avoir l'honneur.</l>
+                        <stage type="entrance/slow/hide/costume">Manlius entre à pas comptés. Le manteau sur son nez.</stage>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="584">J'aperçois Manlius, qui vient comme un voleur,</l>
+                        <l n="585">Il vient comptant ses pas avec grande mesure.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="586">Un soin bien circonspect marque une flamme pure.</l>
+                    </sp>
+</div>
+<div type="scene" n="5">
+                    <head>SCÈNE V. Manlius, Sulpicie, Sabine.</head>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="587">Puisqu'enfin le destin nous force malgré nous</l>
+                        <l n="588">De parler dans ce bois où l'on voit tant de loups,</l>
+                        <l n="589">Puisque pour assurer nos précieux mystères</l>
+                        <l n="590">Faut prendre son asile aux endroits solitaires :</l>
+                        <l n="591">Comment puis-je répondre à coeur généreux,</l>
+                        <l n="592">Qui vous fait mépriser le péril de ces lieux ;</l>
+                        <l n="593">Cet excès d'amitié vient si fort me confondre</l>
+                        <l n="594">Que mes yeux tous baignez, vont en larmes se fondre.</l>
+                        <l n="595">Et je ne sais comment pour répondre mon tour</l>
+                        <l n="596">Je pourrai égaler un si parfait amour :</l>
+                        <l n="597">J'ai dans un coeur mortel d'immortelles blessures,</l>
+                        <l n="598">Il a pour vous souffert de cruelles tortures ;</l>
+                        <l n="599">Il a pour vous souffert la peine des enfers</l>
+                        <l n="600">Quand Livie a voulu forger de nouveaux fers.</l>
+                        <l n="601">De ses ordres mon âme au dernier point outrée</l>
+                        <l n="602">Pensa laisser son corps pour une autre contrée</l>
+                        <l n="603">Qui ne pouvant souffrir d'être privé de vous</l>
+                        <l n="604">Resta sans mouvement de la voix et du poux ;</l>
+                        <l n="605">Et je n'ai consenti à revoir la lumière</l>
+                        <l n="606">Que quand l'amie fait ma fortune première.</l>
+                        <stage type="show">Il montre Sabine.</stage>
+                        <l n="607">À présent que je vous voir tout loisir</l>
+                        <l n="608">Jugez, jugez, quel est l'excès de mon plaisir :</l>
+                        <l n="609">Vos yeux font une joie en moi si délicate</l>
+                        <l n="610">Qu'il faut que son transport dessus les miens éclate ;</l>
+                        <l n="611">Et je ne sais pas bien comme on peut résister</l>
+                        <l n="612">Au plaisir, de revoir ce qu'on a cru quitter ;</l>
+                        <l n="613">Mais comme enfin l'état de mon âme amoureuse</l>
+                        <l n="614">Est le seul bien qui peut rendre ma vie heureuse,</l>
+                        <l n="615">Je crains d'en voir la fin par cet esprit jaloux</l>
+                        <l n="616">Par quelqu'autre ennemi ou peut être par vous.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="617">J'avoue, Manlius, que j'ai beaucoup de joie</l>
+                        <l n="618">Quand je vois le chagrin où votre âme se noie,</l>
+                        <l n="619">Vos craintes sans raison, votre inutile peur</l>
+                        <l n="620">Me donnent du plaisir, et font ma belle humeur ;</l>
+                        <l n="621">Vous savez être aimée, vous craignez quelque chose</l>
+                        <l n="622">Votre coeur n'est plus vôtre, à présent j'en dispose :</l>
+                        <l n="623">Et lorsque vous craignez de perdre mon amour</l>
+                        <l n="624">Le mien vous acquis sans espoir de retour.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="625">Il faut appréhender que la noire Livie</l>
+                        <l n="626">Ne fit pour me chercher une étrange sortie.</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="627">Madame, il ne faut pas plus longtemps demeurer</l>
+                        <l n="628">J'estime fort l'avis qu'elle vient inspirer.</l>
+                    </sp>
+</div>
+<div type="scene" n="6">
+                    <head>SCÈNE VI. Livie, Sabine.</head>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="629">Vous avez bien longtemps resté en promenade,</l>
+                        <l n="630">L'excès dans le plaisir, rend le plaisir bien fade.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE. </speaker>
+                        <l n="631">Madame, je marchais pour vous aller trouver ;</l>
+                        <l n="632">Mais pour me soulager vous venez d'arriver,</l>
+                        <l n="633">Vous me croyez sans doute à mon devoir bien lente,</l>
+                        <l n="634">Vous qui pour vos amis êtes si vigilante.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="635">Sais-tu bien que Procule, en veut à mes appas,</l>
+                        <l n="636">Il a depuis un an pour moi bien fait des pas :</l>
+                        <l n="637">Il a toujours brûlé de flammes fort discrètes ;</l>
+                        <l n="638">Mais ses yeux de son coeur fidèles interprètes,</l>
+                        <l n="639">Me l'ont bien fait savoir, quand j'y songe en effet.</l>
+                        <l n="640">Plus un amour cache et plus il est parfait.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="641">Avez-vous témoigné une fierté fort grande</l>
+                        <l n="642">Avez-vous méprisé ses feux et son offrande ?</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="643">Oui, Sabine, j'ai fait dignement mon devoir,</l>
+                        <l n="644">Il en est plus épris, il brûle de me voir.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="645">Il vous faut gouverner avec grande prudence</l>
+                        <l n="646">S'il vous aime beaucoup, faut peu de complaisance,</l>
+                        <l n="647">S'il vient à se lasser coulés quelques douceurs</l>
+                        <l n="648">C'est ainsi que l'on sait se conserver les coeurs ;</l>
+                        <l n="649">Pour que sa passion écoute sa vie</l>
+                        <l n="650">Souffrez que librement il voit Sulpicie,</l>
+                        <l n="651">Cet abandonnement vous fera glorieux</l>
+                        <l n="652">Comme vous pouvez bien vous passer de ses yeux,</l>
+                        <l n="653">Procule étant à vous, soyez plus généreuse,</l>
+                        <l n="654">Et laissez en repos la pauvre malheureuse :</l>
+                        <l n="655">Et comme il est à vous, il ne peut être à deux.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="656">Mais si pour mon malheur il s'en fait amoureux.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="657">Si vous continuez à fâcher Sulpicie</l>
+                        <l n="658">Cela fera parler de votre jalousie,</l>
+                        <l n="659">Pour se bien établir, faut mieux se gouverner</l>
+                        <l n="660">Vous devez prendre soin de ne la point gêner.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="661">J'estime le conseil il que ta bonté me donne,</l>
+                        <l n="662">C'est ainsi qu'un esprit fort bien sensé raisonne</l>
+                        <l n="663">J'ai failli mille fois par trop d'emportement</l>
+                        <l n="664">Le Consul que tu sais qui fait tout gravement,</l>
+                        <note type="L">Rediserie : redite, répétition.</note>
+                        <l n="665">À l'esprit alarmé de mes rediseries</l>
+                        <l n="666">J'espère quelque jour corriger mes folies ;</l>
+                        <l n="667">Et le désabuser de ce discours trompeur,</l>
+                        <l n="668">Qui met dans son esprit tant d'alarme et de peur.</l>
+                    </sp>
+</div>
+</div>
+<div type="acte" n="3">
+                <head>ACTE III</head>
+<div type="scene" n="1">
+                    <head>SCÈNE PREMIÈRE. Le Consul, Ariste.</head>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="669">La nature tremblante et fertile en chimères,</l>
+                        <l n="670">Afflige en cent façons nos esprits débonnaires,</l>
+                        <l n="671">Un père bien sensé qui chérit fort son fils</l>
+                        <l n="672">Le croit toujours mêlé parmi ses ennemis,</l>
+                        <l n="673">Surtout quand il lui croit une amour qui le presse,</l>
+                        <l n="674">Il craint par son rival, par lui, par sa maîtresse,</l>
+                        <l n="675">Il craint dans son rival un esprit irrité,</l>
+                        <l n="676">Dans la dame un mépris ou trop de cruauté,</l>
+                        <l n="677">Qui sont que bien souvent l'amant se désespère,</l>
+                        <l n="678">Voyant une beauté sauvage et trop sévère,</l>
+                        <l n="679">Je ne sens point pour moi les mêmes mouvements,</l>
+                        <l n="680">Que je ressens pour lui dans ses événements ;</l>
+                        <l n="681">Quand je vois dans mon fils quelque sujet de joie,</l>
+                        <l n="682">Mon âme en son transport s'abandonne et se noie,</l>
+                        <l n="683">Et s'il est menacé du moindre des malheurs,</l>
+                        <l n="684">Je ne puis revenir le cour de mes douleurs</l>
+                        <l n="685">Mais nos enfants n'ont pas pour nous même tendresse</l>
+                        <l n="686">La longueur de nos ans les chagrine et les blesse ;</l>
+                        <l n="687">Ils voudraient de nos jours voir le cours arrêté,</l>
+                        <l n="688">Pressant de leurs désir notre mortalité ;</l>
+                        <l n="689">Pour le moins aujourd'hui mes craintes domestiques</l>
+                        <l n="690">Deviendront ses succès ou des pertes publiques,</l>
+                        <l n="691">Faites venir mon fils il est bon de la voir,</l>
+                        <l n="692">Pour qu'il ne puisse plus douter de son devoir,</l>
+                        <l n="693">J'ai bien voulu jeter les yeux sur sa personne,</l>
+                        <l n="694">L'État est attaqué, l'ennemi nous talonne,</l>
+                        <l n="695">C'est aujourd'hui qu'il doit partir sans plus tarder.</l>
+                        <stage type="exit">Ariste sort et va chercher Manlius.</stage>
+                        <stage type="continue">Le consul continue.</stage>
+                        <l n="696">La nature ne peut sans crainte se hasarder.</l>
+                    </sp>
+</div>
+<div type="scene" n="2">
+                    <head>SCÈNE II. Le Consul, Ariste, Manlius.</head>
+<sp who="#ariste">
+                        <speaker>ARISTE.</speaker>
+                        <l n="697">Son ordre n'est plus faux, et il vous faudra suivre.</l>
+                        <l n="698">Celui que par ses mains le Sénat vous délivre.</l>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="699">Il faut sans plus tarder marcher aux, ennemis,</l>
+                        <l n="700">Sans discourir beaucoup il faut partir mon fils,</l>
+                        <l n="701">Le temps presse j'ai cru que vous iriez sans peine,</l>
+                        <l n="702">Attaquer l'ennemi de la grandeur Romaine ;</l>
+                        <l n="703">Que le Sénat pouvait sur vous se reposer,</l>
+                        <l n="704">Quand ces bras insolents sont prêts de tout oser,</l>
+                        <l n="705">Ils sont bien prés de nous joignez donc notre armée,</l>
+                        <l n="706">Qui de tous leurs progrès est beaucoup alarmée,</l>
+                        <l n="707">L'état de nos soldats demande un Général,</l>
+                        <l n="708">Qui les puisse exempter de la peur et du mal.</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="709">Partir tout sur le champ, le Sénat le désire,</l>
+                        <l n="710">Ne me sera-t-il pas permis que je respire ?</l>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="711">Mon fils, il faut partir, sans nul retardement.</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="712" part="I">Hélas !</l>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="712" part="F">D'où peut venir ce refroidissement</l>
+                        <l n="713">Mon fils il faut partir vous en savez la cause,</l>
+                        <l n="714">Quelque obstacle qu'enfin votre esprit vous propose.</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="715" part="I">Je n'y puis consentir.</l>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="715" part="F">Mon fils votre refus,</l>
+                        <l n="716">Après ce que j'ai dit rend mon esprit confus,</l>
+                        <l n="717">J'avais fait jusqu'ici fond sur votre courage.</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="718" part="I">Seigneur j'en ai aussi.</l>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="718" part="F">Vous n'êtes donc pas sage,</l>
+                        <l n="719">Dites moi franchement qui vous peut empêcher,</l>
+                        <l n="720">De courir un emploi qui vous doit être cher ?</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="721">Seigneur je ne sais pas à présent que répondre.</l>
+                    </sp>
+<sp who="#ariste">
+                        <speaker>ARISTE.</speaker>
+                        <l n="722">Tout votre empressement ne fer qu'à le confondre,</l>
+                        <l n="723">Laissez l'en paix ici dissiper ses regrets.</l>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="724">J'approuve ton conseil et je fors tout exprès.</l>
+                        <stage type="exit">Le consul sort et Ariste.</stage>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS, sort.</speaker>
+                        <stage type="title">STANCES</stage>
+                        <ab type="stances"><!--<poem>-->
+<lg n="1">
+	<l n="725">Surpris, confus et immobile,</l>
+	<l n="726">Je ne sais plus que devenir,</l>
+	<l n="727">Mon sang s'échauffe au souvenir,</l>
+	<l n="728">Qu'à présent faut quitter le ville,</l>
+	<l n="729">Je sens bien que mon pauvre coeur,</l>
+	<l n="730">Aimant tendrement Sulpicie,</l>
+	<l n="731">Et mon honneur plus que ma vie ;</l>
+	<l n="732">Est prêt d'expirer de douleur.</l>
+</lg>
+<lg n="2">
+	<l n="733">Hélas ! Mon père s'imagine,</l>
+	<l n="734">Qu'ainsi l'on quitte son amour,</l>
+	<l n="735">Tyran viens savoir que le jour</l>
+	<l n="736">Est moins qu'une flamme divine,</l>
+	<l n="737">Un coeur épris bien vivement,</l>
+	<l n="738">D'éclat charmant d'une belle,</l>
+	<l n="739">Sans hésiter fait tout pour elle,</l>
+	<l n="740">Et se déshonore aisément.</l>
+</lg>
+<lg n="3">
+	<l n="741">Mais quoi dans l'esprit de l'armée.</l>
+	<l n="742">Voudrais tu te déshonorer ? </l>
+	<l n="743">Quoi pourrais-tu te séparer :</l>
+	<l n="744">D'une si belle renommée ? </l>
+	<l n="745">Dieux à quoi se déterminer,</l>
+	<l n="746">Mon esprit ne peut dans la gêne,</l>
+	<l n="747">Que lui fait cette double peine,</l>
+	<l n="748">Ni résoudre ni raisonner.</l>
+</lg>
+<lg n="4">
+	<l n="749">D'un côté mon père me presse,</l>
+	<l n="750">Mon ambition, mon honneur,</l>
+	<l n="751">De l'autre l'amour de mon coeur,</l>
+	<l n="752">Et les charmes de ma maîtresse.</l>
+	<l n="753">Parlez devoir, honneur, amour</l>
+	<l n="754">Parlez que faut-il que je fasse ?</l>
+	<l n="755">Mais mon discours n'est que grimace,</l>
+	<l n="756">Puisqu'au leur je veux être lourd</l>
+</lg>
+<lg n="5">
+	<l n="757">Mais tu dois partir tout à l'heure,</l>
+	<l n="758">Non je ne saurais consentir,</l>
+	<l n="759">Ni de rester ni de partir ;</l>
+	<l n="760">Que faire donc ? Faut que je meure,</l>
+	<l n="761">Mourant j'évite le malheur,</l>
+	<l n="762">Après cet ordre qui me presse,</l>
+	<l n="763">De renoncer à ma maîtresse,</l>
+	<l n="764">Ni renoncer à mon honneur.</l>
+</lg>
+</ab>
+                        <stage type="entrance">Le Consul entre et Ariste.</stage>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="765">Et bien vous reste-t-il encor quelque caprice,</l>
+                        <l n="766" part="I">Êtes vous résolu.</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="766" part="F">Faut bien que j'obéisse.</l>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="767">Votre bonheur est grand, votre sort est si doux,</l>
+                        <l n="768">Qu'il fait dans notre Cour grand nombre de jaloux,</l>
+                        <l n="769">Je ne savais que dire et je ne pouvais croire,</l>
+                        <l n="770">Que vous eussiez voulu renoncer à la gloire.</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <stage type="threat">Tire son épée.</stage>
+                        <l n="771">C'en est fait, et ce fer que je tiens dans ma main,</l>
+                        <l n="772">Saura venger l'honneur de tout l'État Romain,</l>
+                        <l n="773">Je veux pour son bonheur avoir tant de conduite,</l>
+                        <l n="774">Qu'on verra dedans peu tous leurs soldats en fuite,</l>
+                        <l n="775">Et je crois fermement que le Dieu des combats,</l>
+                        <l n="776">Conduira prudemment ma cervelle et mon bras.</l>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="777">Allez, allez, partez : mais surtout prenez garde,</l>
+                        <l n="778">Que rien de votre part se fasse, et se hasarde,</l>
+                        <note type="L">Préfix : Fixé d'avance, déterminé. [L]</note>
+                        <l n="779">Sans des ordres préfix de moi et du Sénat,</l>
+                        <l n="780">Il n'est point de pardon pour les crimes d'État,</l>
+                        <l n="781">Allez, allez, partez, en toute diligence :</l>
+                        <l n="782">Mais surtout évitez la fatale présence,</l>
+                        <l n="783">Des femmes que je vois qui s'en viennent à nous.</l>
+                        <l n="784">Croyez en tout celui qui ne songe qu'à vous.</l>
+                    </sp>
+</div>
+<div type="scene" n="3">
+                    <head>SCÈNE III. Le Consul, Livie, Sulpicie, Sabine.</head>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="785">Madame dites moi un mot en confidence.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <stage type="toward">Elle parle à Sulpicie.</stage>
+                        <l n="786">Ma fille, j'ai besoin, de la seule présence,</l>
+                        <l n="787">De Sabine qui sait mes intimes secrets,</l>
+                        <l n="788">Touchant le bien public, et d'autres intérêts.</l>
+                        <stage type="away">Sulpicie s'en va.</stage>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="789">Savez vous si la foi de Manlius l'engage,</l>
+                        <l n="790">À_l_insu_de nous deux de faire un mariage.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="791">Seigneur, j'eus fort grand tort quand je vous fis la peur</l>
+                        <l n="792">J'étais en vous partant de fort méchante humeur ;</l>
+                        <l n="793">Mais je vous dirai bien que Manlius est sage,</l>
+                        <l n="794">Et n'osera sans vous conclure un mariage.</l>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="795">Mes soins à l'avenir vont pour lui redoubler,</l>
+                        <l n="796">À Dieu dans vos secrets je crains de vous troubler</l>
+                        <stage type="exit">Il s'en va.</stage>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="797">Sais-tu bien que Procule épris de mon mérite,</l>
+                        <l n="798">Continue toujours à me rendre visite,</l>
+                        <l n="799">Son amour m'a paru plus fort de la moitié</l>
+                        <l n="800">J'ai vu plus de chaleur dedans son amitié ;</l>
+                        <l n="801">Mais comme j'ai des feux remplis d'impatience,</l>
+                        <l n="802">Je trouve qu'il n'a pas assez de complaisance,</l>
+                        <l n="803">Son esprit paresseux ne répond pas assez</l>
+                        <l n="804">Aux soupirs que mon coeur en secret a poussés,</l>
+                        <l n="805">Lorsque pour lui chez moi, la porte est ouverte,</l>
+                        <l n="806">Sa passion devait être bien plus alerte,</l>
+                        <l n="807">Quand j'ouvris mon logis dès ce premier signal,</l>
+                        <l n="808">Il devait bien des siens être plus libéral,</l>
+                        <l n="809">Et comme cet esprit est plein de raillerie</l>
+                        <l n="810">Je crains que tout son jeu ne soit que menterie.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="811">Non, non, je ne crois pas qu'il vous fasse un faux bon ;</l>
+                        <l n="812">Mais je veux aujourd'hui le sonder tout de bon,</l>
+                        <l n="813">Je saurai bien au vrai ce qu'il a dedans l'âme</l>
+                        <l n="814" part="I">Laisse moi donc ici.</l>
+                        <stage type="exit">Livie sort.</stage>
+                        <stage type="continue">Sabine continue.</stage>
+                        <l n="814" part="F">Faut achever ma trame.</l>
+                        <l n="815">Et faire réussir tout mon subtil dessein,</l>
+                        <l n="816">Procule heureusement tombe dessous ma main.</l>
+                    </sp>
+</div>
+<div type="scene" n="4">
+                    <head>SCÈNE IV. Sabine, Procule, Agis.</head>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="817">Tout le plus fort est fait vous avez vu Livie.</l>
+                        <l n="818">Il faut voir à présent tout de bon Sulpicie,</l>
+                        <l n="819">Vous pouvez de Sabine être fort bien servi.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="820">Si je le puis, Seigneur, mon coeur sera ravi.</l>
+                        <l n="821">Pour mieux vous faire voir la chaleur de mon zèle,</l>
+                        <l n="822">Dans un petit moment vous verrez cette belle.</l>
+                        <stage type="pull">Sabine, va quérir Sulpicie.</stage>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="823">Que puis-je cher _Agis, pour tant de soins rendus,</l>
+                        <l n="824">Certes il ne faut point, que ses pas soient perdu.</l>
+                    </sp>
+</div>
+<div type="scene" n="5">
+                    <head>SCÈNE V. Sulpicie, Sabine, Procule, Àgis.</head>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="825">Enfin depuis longtemps, aimable Sulpicie,</l>
+                        <l n="826">En soupirant pour vous que je traîne ma vie,</l>
+                        <l n="827">Je n'ai pu rencontrer que ce petit moment,</l>
+                        <l n="828">Pour vous entretenir de mon cruel tourment ;</l>
+                        <l n="829">Mes yeux vous ont parlé mille fois de mes peines,</l>
+                        <l n="830">Sans avoir jamais fait que des rencontres vaines,</l>
+                        <l n="831">Et sans avoir jamais pu dire à coeur ouvert,</l>
+                        <l n="832">Le mal rude et pressant que mon âme a souffert ;</l>
+                        <l n="833">Puisque présentement l'occasion est belle,</l>
+                        <l n="834">De vous entretenir de ma flamme fidèle</l>
+                        <l n="835">Ne puis-je point savoir si vos yeux moins cruels,</l>
+                        <l n="836">Jamais ne finiront mes soupirs éternels,</l>
+                        <l n="837">Me ferez vous savoir sachant que je vous aime,</l>
+                        <l n="838">Que vous avez perdu cette rigueur extrême ?</l>
+                        <l n="839">Mais d'un autre côté je crains de trop savoir,</l>
+                        <l n="840">J'aime mieux ignorant conserver mon espoir,</l>
+                        <l n="841">Je crains avec raison que trop de connaissance.</l>
+                        <l n="842">Ne soit de mon malheur la dernière assurance,</l>
+                        <l n="843">Je crains que mon désir n'ait trop de repentirs,</l>
+                        <l n="844">Et qu'il ne soit suivi de cuisants déplaisirs,</l>
+                        <l n="845">Si je n'espère plus, si je sais ma disgrâce,</l>
+                        <l n="846">Grands Dieux après cela que faut-il que je fasse,</l>
+                        <l n="847">Le moyen de pouvoir vivre après ce malheur,</l>
+                        <l n="848">Étant sûr de revoir tous les jours ma douleur.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="849">Pourquoi s'imaginer mille choses nouvelles</l>
+                        <l n="850">Pour rendre dans raison vos peines plus cruelles :</l>
+                        <l n="851">Si j'ai trop témoigné de froideurs pour vos feux</l>
+                        <l n="852">Mon coeur n'en était pas pour lors moins amoureux,</l>
+                        <l n="853">J'avais premièrement à souffrir bien des gênes,</l>
+                        <l n="854">De l'amour, du secret, et de mille autres peines,</l>
+                        <l n="855">Puisqu'il fallait tromper deux yeux fort alarmés</l>
+                        <l n="856">Qui des vôtres étaient prévenus et charmés,</l>
+                        <l n="857">J'espère une autre fois vous mieux conter ma peine ;</l>
+                        <l n="858">Mais je crains qu'en ces lieux quelqu'un ne nous surprenne</l>
+                        <stage type="exit">Sulpicie et Sabine s'en vont.</stage>
+                        <stage type="drop">Sulpicie laisse tomber un billet de sa poche en tirant son mouchoir.</stage>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="859">Qu'il est doux de souffrir du martyre amoureux</l>
+                        <l n="860">Quand le coeur de la Dame est aussi langoureux :</l>
+                        <l n="861">_Agis, je n'en puis plus, mon coeur nage de joie ;</l>
+                        <l n="862">Mais quel est ce billet ? Il faut que je le voie.</l>
+                        <stage type="title">Vers du billet.</stage>
+                        <ab type="billet"><!--<poem>-->
+<lg n="1">
+	<l n="863">Odieux ! que mon destin est triste,</l>
+	<l n="864">J'envoie en diligence Ariste ;</l>
+	<l n="865">Afin de vous mieux avertir</l>
+	<l n="866">Que je dois marcher dans une heure</l>
+	<l n="867">Comme j'enrage de partir</l>
+	<l n="868">Souffrez que devant vous je pleure.</l>
+</lg>
+<lg n="2">
+	<l n="869">Pour me consoler du voyage,</l>
+	<l n="870">Trouvez-vous au petit bocage,</l>
+	<l n="871">Là, j'embrasserai vos genoux</l>
+	<l n="872">Nous y rirons, ma Sulpicie,</l>
+	<l n="873">De Procule qui meurt pour vous</l>
+	<l n="874">Et de notre laide ennemie.</l>
+<stage type="signature">Signé, Manlius.</stage>
+</lg>
+</ab>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE, après avoir lu.</speaker>
+                        <l n="875">Puisque pour mon malheur aujourd'hui tout conspire,</l>
+                        <l n="876">Il ne m'importe plus qu'après cela j'expire,</l>
+                        <l n="877">Le vie quoi que belle, et charmante pour tous</l>
+                        <l n="878">N'a plus pour moi d'attrait après ces rudes coups :</l>
+                        <l n="879">Quand notre âme se voit tout à fait malheureuse</l>
+                        <l n="880">Elle doit de sa fin être plus amoureuse :</l>
+                        <l n="881">Et comme elle se voit toute prête à déchoir</l>
+                        <l n="882">En songeant à finir, elle sait tout prévoir. </l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="883">À moins de ces revers qui n'ont ressource aucune</l>
+                        <l n="884">La vie aux biens sensés n'est jamais importune :</l>
+                        <l n="885">Et quand même on serait accablé de malheur</l>
+                        <l n="886">Le parti d'y rester est toujours le meilleur</l>
+                        <l n="887">Je tiens pour moi qu'il est d'une fine prudence</l>
+                        <l n="888">De bien s'imaginer qu'elle en est l'importance ;</l>
+                        <l n="889">Après avoir souffert mille et mille maux ?</l>
+                        <l n="890">Ne peut on point trouver de remèdes à ses maux ?</l>
+                        <l n="891">Le malheur qui du sort prend toujours sa naissance</l>
+                        <l n="892">Ne soutient	point l'effort d'une grande constance,</l>
+                        <l n="893">Oui, le sort d'ici-bas le second gouverneur</l>
+                        <l n="894">Ne peut rien sur l'esprit qu'il trouve en sa vigueur.</l>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="895">_Agis, je ne vois pas qu'au mal qui me possède</l>
+                        <l n="896">Tous vos raisonnements me soient un  grand remède</l>
+                        <l n="897">Mais suivez mes avis, et mettons nous ici,</l>
+                        <l n="898">Nous aurons du billet le coeur bien éclairci.</l>
+                        <stage type="hide">Ils se cachent dans un coin.</stage>
+                    </sp>
+</div>
+<div type="scene" n="6">
+                    <head>SCÈNE VI. Manlieux, Sulpicie, Sabine.</head>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="899">Madame, vous venez, et moi je viens aussi.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="900">Au moins du rendez-vous nous sommes sans souci.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>PROCULE, en s'avançant.</speaker>
+                        <l n="901">Ô Dieux ! J'étais trompé sans le pouvoir connaître</l>
+                        <l n="902" part="I">Ô rage, ô désespoir ! </l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="902" part="F">On nous entend peut-être ?</l>
+                        <stage type="hide">Procule et Agis se cachent.</stage>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="903">Madame, tous les jours votre grande bonté</l>
+                        <l n="904">Ajoute quelque chose à ma félicité,</l>
+                        <l n="905">Si vous continuez vous allez me confondre</l>
+                        <l n="906">En faisant un ingrat qui ne saurait répondre</l>
+                        <l n="907">Mais pouvez-vous tirer fort grande vanité</l>
+                        <l n="908">De me vaincre enivré de ma prospérité ?</l>
+                        <l n="909">Laissez moi respirer, et redressant mon âme</l>
+                        <l n="910">Souffrez que tout ce temps je parle de ma flamme.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULTICIE.</speaker>
+                        <l n="911">Mais qu'est ce qui vous peut obliger à partir ?</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="912">Le Consul d'avec qui je ne fais que sortir.</l>
+                        <l n="913">L'ennemi près d'ici nous fait bien du ravage</l>
+                        <l n="914">Et c'est cela qui fait avancer mon voyage,</l>
+                        <l n="915">Je ne vous puis celer, au moins en vous quittant</l>
+                        <l n="916">Que si j'ai à mourir je mourrai bien content ;</l>
+                        <l n="917">D'avoir poussé à bout l'amitié la plus tendre</l>
+                        <l n="918">Je crois que d'un amant, c'est ce qu'on peut peut attendre.</l>
+                        <l n="919">Et si je ne meurs pas je serai bien joyeux</l>
+                        <l n="920">De revenir vainqueur, vaincu par vos beaux yeux ;</l>
+                        <l n="921">Comme si ma défaite eut été nécessaire</l>
+                        <l n="922">Pour renverser à bas tout le parti contraire,</l>
+                        <l n="923">Mais dans les deux États de vaincu et vainqueur</l>
+                        <l n="924">Madame, le premier me tient bien plus au coeur.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULTICIE.</speaker>
+                        <l n="925">Quant l'esprit est atteint d'une douleur profonde</l>
+                        <l n="926">Il est bien malaisé, Manlius, qu'on réponde :</l>
+                        <l n="927">Au nom de votre mort mon visage pâlit,</l>
+                        <l n="928">Si vous mourez sanglant, je mourrai dans mon lit :</l>
+                        <l n="929">L'occasion pour moi ne sera pas si belle ;</l>
+                        <l n="930">Mais nos morts ne seront qu'une même nouvelle,</l>
+                        <l n="931">Et nos amours nourris dans un même berceau</l>
+                        <l n="932">Auront la même fin dans un même tombeau.</l>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE, débusque l'épée â la main.</speaker>
+                        <l n="933">Il n'y a plus moyen de souffrir cet outrage,</l>
+                        <l n="934">Ça, Manlius, à moi, montre-nous ton courage ?</l>
+                        <l n="935">Fais nous voir si tu sais gouverner à leur tour,</l>
+                        <l n="936">Et le Dieu des combats, et le Dieu de l'amour.</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS, met l'épée à la main, et parle.</speaker>
+                        <l n="937">Procule, puisqu'enfin il te prend cette envie</l>
+                        <l n="938">Souviens-toi qu'à l'instant tu vas perdre la vie</l>
+                        <l n="939">Souviens-toi que dans peu tu seras repentant</l>
+                        <l n="940">Du tort que tu me fais, de la gloire et du temps,</l>
+                        <l n="941">Madame, au nom des Dieux, soyez un peu tranquille</l>
+                        <l n="942">Cette victoire ici me fera fort facile ; </l>
+                        <l n="943">Mais infâme pour toi, viens vite recevoir</l>
+                        <l n="944">La peine d'un méchant qui sort de mon devoir</l>
+                        <stage type="fight">Manlius désarme Procule, et continue.</stage>
+                        <l n="945">Hé bien, Madame, hé bien, sa main de peur atteinte</l>
+                        <l n="946">N'a rien fait que trembler en voyant cette pointe :</l>
+                        <l n="947">Le voilà désarmé cet infâme poltron, </l>
+                        <l n="948">Qui venait à vos yeux faire le fanfaron.</l>
+                        <stage type="hurt">Procule se déchire les cheveux.</stage>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="949">Quoi pour être vaincu la douleur vous surmonte ?</l>
+                        <l n="950">Tous les plus grands guerriers le sont sans nulle honte</l>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="951">Cher _Agis, laissez-moi expirer à loisir</l>
+                        <l n="952">Après avoir reçu ce dernier déplaisir.</l>
+                        <stage type="exit">Procule et Agis s'en vont.</stage>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULTICIE.</speaker>
+                        <l n="953">Ne faut point abuser de la bonne_fortune,</l>
+                        <l n="954">Pour la trop rechercher souvent on l'importune ;</l>
+                        <l n="955">Ces premières faveurs du grand Dieu des combats</l>
+                        <l n="956">Ne doivent pas, Seigneur, animer votre bras ; </l>
+                        <l n="957">Au point d'exposer trop votre aimable personne</l>
+                        <l n="958">Je sais qu'à sa valeur il faut une couronne ;</l>
+                        <l n="959">Mais pour la mériter, quand il n'est pas besoin,</l>
+                        <l n="960">Il ne faut point pousser sa vaillance trop loin.</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="961">Je ne sais si ma joie est ridicule et folle,</l>
+                        <l n="962">Je goutte par avance un bien qui me console :</l>
+                        <l n="963">Je crois être tout prêt de donner le combat,</l>
+                        <l n="964">Et je crois le gagner pour l'honneur du Sénat ;</l>
+                        <l n="965">Madame, l'on peut bien dans ces excès de joie</l>
+                        <l n="966">Tempérer les ennuis que le départ envoie :</l>
+                        <l n="967">Comme enfin vous régnez, maîtresse de mon sort,</l>
+                        <l n="968">Ou j'aurai la victoire, ou bien je serai mort.</l>
+                    </sp>
+</div>
+</div>
+<div type="acte" n="4">
+                <head>ACTE IV</head>
+<div type="scene" n="1">
+                    <head>SCÈNE I.</head>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="969">Jusqu'ici je n'ai point fait semblant de connaître</l>
+                        <l n="970">L'amour que Manlius n'a que trop fait paraître,</l>
+                        <l n="971">Mais puisqu'il a produit ce combat glorieux</l>
+                        <l n="972">Le sujet ne m'en peut jamais être odieux :</l>
+                        <l n="973">Cette action me plaît étant pleine de gloire</l>
+                        <l n="974">Tout mes jeunes combats rentrent dans ma mémoire :</l>
+                        <l n="975">Et je ne me sens pas lors que je vois mon fils</l>
+                        <l n="976">Faire présentement, ce qu'autrefois je fis;</l>
+                        <l n="977">Cette insigne valeur nous marque une belle âme,</l>
+                        <l n="978">Non, je ne devais pas traverser cette flamme,</l>
+                        <l n="979">Que le Ciel inspirait dedans ce jeune coeur.</l>
+                        <l n="980">C'est peut être par là qu'il est resté vainqueur :</l>
+                        <l n="981">C'est peut être par là qu'il étant fait galant_homme,</l>
+                        <l n="982">Il vaincra sûrement les ennemis de Rome :</l>
+                        <l n="983">Je connais que l'amour est un grand agrément</l>
+                        <l n="984">Quand celui qui le sent en sue prudemment ;</l>
+                        <l n="985">Quand cette passion tient une tête sage, </l>
+                        <l n="986">Il n'en peut arriver qu'un fort grand avantage :</l>
+                        <l n="987">Malheureux je craignais dans le commencement</l>
+                        <l n="988">Qu'on ne blâmât mon fils dans son attachement ;</l>
+                        <l n="989">Mais je vois que son coeur plein de flamme guerrière</l>
+                        <l n="990">Aime plus son honneur que cette beauté fière,</l>
+                        <l n="991">J'ai pressé son départ ; mais à présent je crains</l>
+                        <l n="992">Qu'avec nos ennemis il ne se trouve aux mains :</l>
+                        <l n="993">Je crains un de ses coups qui n'épargnent personne,</l>
+                        <l n="994">Rome, aujourd'hui du moins mon âme t'abandonne ;</l>
+                        <l n="995">Cet enfant si chéri, ce pauvre infortuné</l>
+                        <l n="996">Pour le moins je te rends ce que tu m'as donné :</l>
+                        <l n="997">11 naquit dans l'enclos de tes hautes murailles,</l>
+                        <l n="998">Et pour toi je l'expose aux tristes funérailles :</l>
+                        <l n="999">Je remplis en Consul les lois de mon devoir</l>
+                        <l n="1000">Quand je donne au public ce que je puis avoir ;</l>
+                        <l n="1001">Maudite ambition, qui des plus grands disposes</l>
+                        <l n="1002">Pour te bien assouvir l'on donne toutes choses</l>
+                        <l n="1003">Ton désir inconstant qui presse à tout propos</l>
+                        <l n="1004">Ne nous laisse jamais la paix ni le repos :</l>
+                        <l n="1005">L'on veut tout hasarder pour une ombre de gloire,</l>
+                        <l n="1006">Et l'on est malheureux pour un peu de mémoire :</l>
+                        <l n="1007">J'espère quelque jour après le Consulat</l>
+                        <l n="1008">Pour suivre les plaisirs renoncer à l'éclat ;</l>
+                        <l n="1009">Mais cependant coulons ce temps d'inquiétude</l>
+                        <l n="1010">Ce temps si malheureux dont l'attente est si rude :</l>
+                        <l n="1011">Et dont le seul penser me fait craindre un malheur</l>
+                        <l n="1012">Qui va désespérer mon esprit de douleur ;</l>
+                        <l n="1013">Mais évitons ces lieux où je vois trop Livie</l>
+                        <l n="1014">Qui viendrait me conter encor quelque folie :</l>
+                        <l n="1015">Dans l'état où je suis je ne saurais parler</l>
+                        <l n="1016">Qu'à des gens bien sensés qui sachent consoler,</l>
+                        <l n="1017">Mais comme sa façon d'agir toujours m'afflige,</l>
+                        <l n="1018">Il faut bien qu'à mon tour lui parlant je l'oblige</l>
+                        <l n="1019">À prendre du chagrin faisant valoir l'éclat</l>
+                        <l n="1020">Qu'a fait dans notre coeur ce valeureux combat.</l>
+                    </sp>
+</div>
+<div type="scene" n="2">
+                    <head>SCÈNE II. Le Consul, Livie, Sabine.</head>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="1021">Madame, savez-vous une grande nouvelle ?</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="1022" part="I">Non.</l>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="1022" part="F">Bien vous la savez s'il vous plaît de la Belle :</l>
+                        <l n="1023">Cela regarde fort toute votre maison,</l>
+                        <l n="1024">On ne cite que vous dedans cette saison.</l>
+                        <stage type="exit">Le Consul s'en va.</stage>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="1025">Madame, vous saurez que le trompeur Procule,</l>
+                        <l n="1026">A fait une action depuis peu ridicule,</l>
+                        <l n="1027">Hier Sulpicie et moi, nous vînmes dans ce bois</l>
+                        <l n="1028">Pour avoir le plaisir de sa charmante voix :</l>
+                        <l n="1029">Nous faisions mille tours dans ce lien si champêtre</l>
+                        <l n="1030">Les moutons affamés devant nous venaient paître ;</l>
+                        <l n="1031">Elle chantait, et moi je badinais sans soin,</l>
+                        <l n="1032">Procule nous suivit en ce temps d'assez loin,</l>
+                        <l n="1033">Se mit sans faire bruit avec beaucoup d'adresse</l>
+                        <l n="1034">Dans un lieu qu'il connut propre pour sa tristesse :</l>
+                        <l n="1035">Manlius, qui venait nous faire ses adieux</l>
+                        <l n="1036">Demeura quelque temps avec nous dans ces lieux,</l>
+                        <l n="1037">Et puis il prit congé de notre Sulpicie,</l>
+                        <l n="1038">Pour lors nous entendons, Procule qui s'écrie :</l>
+                        <l n="1039">Et mit tout aussitôt son épée à la main,</l>
+                        <l n="1040">Manlius fit de même avec un grand dédain ;</l>
+                        <l n="1041">Mais en faisant briller cette fatale pointe,</l>
+                        <l n="1042">Procule vit de peur toute son âme atteinte</l>
+                        <l n="1043">Ne pouvant soutenir ce choc si furieux</l>
+                        <l n="1044">Il rendit son épée, et s'enfuit de ces lieux</l>
+                        <l n="1045">Procule en ce combat n'ayant pas fait son compte,</l>
+                        <l n="1046">S'en alla tout fâché d'infamie et de honte,</l>
+                        <l n="1047">Voyant bien que pour lors nous saurions toutes deux,</l>
+                        <l n="1048">Que de vous il n'avait point été amoureux ;</l>
+                        <l n="1049">Madame, il vous trompait avec grande malice</l>
+                        <l n="1050">Et quand il vous venait faire offre de service,</l>
+                        <l n="1051">Il savait le méchant en faisant tous ses pas,</l>
+                        <l n="1052">Que son but n'était point d'adorer vos appas, </l>
+                        <l n="1053">Il nous trompait, Madame, avec sa flatterie :</l>
+                        <l n="1054">Car son coeur en secret aurait Sulpicie ;</l>
+                        <l n="1055">Mais je n'en savais rien, je le crus bonnement.,</l>
+                        <l n="1056">Aussi son procédé me pique doublement,</l>
+                        <l n="1057">Vous avez bien raison de vous mettre en colère.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="1058">Aurai-je tous les jours quelque nouvelle affaire,</l>
+                        <l n="1059">Un procédé si noir ne mériterait pas,</l>
+                        <l n="1060">Qu'on fit pour se venger d'un ingrat aucun pas,</l>
+                        <l n="1061">Discours fallacieux, trompeuses apparences,</l>
+                        <l n="1062">D'un plaisir d'un moment flatteuses espérances !</l>
+                        <l n="1063">Pourquoi êtes vous donc entrées dans mon coeur,</l>
+                        <l n="1064">Pour me venir traiter avec tant de rigueur ?</l>
+                        <l n="1065">Non, rien ne peut jamais ôter la violence,</l>
+                        <l n="1066">Où s'en va me porter mon extrême vengeance,</l>
+                        <l n="1067">Rien ne peut m'empêcher aussi de me venger,</l>
+                        <l n="1068">À me venir tromper rien n'a pu t'obliger ;</l>
+                        <l n="1069">Oui, je te veux punir déloyal et perfide,</l>
+                        <l n="1070">Bien plus qu'ayant commis un cruel homicide :</l>
+                        <l n="1071">Oui, je te veux venger contre toi déloyal ;</l>
+                        <l n="1072">Comme d'un malheureux qui n'a point son égal:</l>
+                        <l n="1073">Hélas ! À quoi me sert d'avoir tant de richesse,</l>
+                        <l n="1074">Si je n'ai point d'amant qui n'ait quelque finesse ?</l>
+                        <l n="1075">Pourquoi me tant parer et tant chercher d'appas,</l>
+                        <l n="1076">Si je cours un ingrat à qui je ne plais pas,</l>
+                        <l n="1077">Dedans ce grand état chacun me considère,</l>
+                        <l n="1078">Tout y est doux pour moi hors Procule sévère,</l>
+                        <l n="1079">Ah ! Mes charmes sont vain, décevants et flatteurs ;</l>
+                        <l n="1080">Qui ne sont point d'amants et d'amis que trompeurs ;</l>
+                        <l n="1081">Mais Sabine peut-être imprudemment m'abuse</l>
+                        <l n="1082">Que savons nous s'il n'est point capable d'excuse,</l>
+                        <l n="1083">Ne poussons point à bout mon vif ressentiment,</l>
+                        <l n="1084">Sans avoir écouté ce malheureux amant.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="1085">Quand l'amour s'établit parmi les femmes d'âge</l>
+                        <l n="1086">Elle[s] ne sont jamais qu'un méchant personnage,</l>
+                        <l n="1087">Dedans sa passion l'on se laisse endormir.</l>
+                        <l n="1088">Et l'on se fait tromper par son propre désir.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="1089">Non, non, il ne faut plus suspendre sa colère,</l>
+                        <l n="1090">Jamais le malheureux n'eut de me plaire,</l>
+                        <l n="1091">Son crime est médité, loin de s'en affliger,</l>
+                        <l n="1092">Le méchant n'a jamais voulu s'en corriger,</l>
+                        <l n="1093">Jusqu'où va le mépris qu'il a pour ma personne,</l>
+                        <l n="1094">Si pour d'autre que moi sa vie s'abandonne : </l>
+                        <l n="1095">Non j'en fais un ferment je ne le veux point voir.</l>
+                        <l n="1096">Comme il faut le punir consultons tout ce soir.</l>
+                    </sp>
+</div>
+<div type="scene" n="3">
+                    <head>SCÈNE III. Agis, Sabine.</head>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="1097">Après tout ce fracas qu'est ce que l'on peut dire ?</l>
+                        <l n="1098">Procule et moi nous vous donnons assez à rire,</l>
+                        <l n="1099">Puis que votre crédit peut bien tout hasarder,</l>
+                        <l n="1100">Tâchez au moins chez vous de nous raccommoder.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="1101">Commande absolument, il n'est rien que je puisse</l>
+                        <l n="1102">Qui ne soit converti bientôt dans un service.</l>
+                        <stage type="exit">Sabine s'en va.</stage>
+                    </sp>
+</div>
+<div type="scene" n="4">
+                    <head>SCÈNE IV. Procule, Agis.</head>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="1103">_Agis de mes malheurs unique confident </l>
+                        <l n="1104">Et à qui mon désastre est assez évident ;</l>
+                        <l n="1105">Toi qui connais mon sort, et où va ma disgrâce,</l>
+                        <l n="1106">Dis moi présentement que faut il que le fasse,</l>
+                        <l n="1107">Tu sais combien de bruit, tu sais combien d'éclat,</l>
+                        <l n="1108">Parmi tous les Romains à fait notre combat,</l>
+                        <l n="1109">Sans doute qu'on le sait chez la vieille Livie,</l>
+                        <l n="1110">Et que je n'oserai l'aborder de ma vie,</l>
+                        <l n="1111">Dans ce mal si pressant qu'y faire cher _Agis ?</l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="1112">C'est à présent qu'il faut visiter son logis,</l>
+                        <l n="1113">C'est à présent qu'il faut avec beaucoup de ruse,</l>
+                        <l n="1114">De votre aversion que l'on la désabuse,</l>
+                        <l n="1115">Elle est vieille et l'amour dure plus fortement,</l>
+                        <l n="1116">Dans ses membres usez, dans ses vieux ossements,</l>
+                        <l n="1117">Son sang presque gelé ne fera point divorce,</l>
+                        <l n="1118">De cette passion qu'avec beaucoup de force,</l>
+                        <l n="1119">Ainsi c'est un moyen pour vous mieux raccrocher,</l>
+                        <l n="1120">Pourvu que vous preniez le soin d'en approcher.</l>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="1121">Mais _Agis penses-tu que sitôt elle oublie,</l>
+                        <l n="1122">Que toute mon amour était pour Sulpicie</l>
+                        <l n="1123">Son esprit si hautain ne pourra digérer,</l>
+                        <l n="1124">Que pour d'autres appas j'ai osé soupirer,</l>
+                        <l n="1125">Et quand je pousserais des soupirs véritables,</l>
+                        <l n="1126">Elle en croira l'effet comme l'on croit des fables ;</l>
+                        <l n="1127">Quand je prendrais des soins au fonds qui seront vrais</l>
+                        <l n="1128">Elle croira toujours qu'ils seront contrefais,</l>
+                        <l n="1129">Je ne vois rien pour moi de ce qui l'environne;</l>
+                        <l n="1130">Sulpicie en courroux est prêt de sa personne,</l>
+                        <l n="1131">Et Sabine aux yeux fins qui m'a toujours menti ;</l>
+                        <l n="1132">Peut elle s'aviser de prendre mon parti ?</l>
+                        <l n="1133">Pour moi je doute fort que l'on veuille et l'on puisse</l>
+                        <l n="1134">Auprès d'elle jamais me rendre aucun service,</l>
+                        <l n="1135">Je ne vois pas comment après tant de mépris,</l>
+                        <l n="1136">L'on pourra redonner créance à nos esprits.</l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="1137">Les esprits délicats, les personnes subtiles,</l>
+                        <l n="1138">Savent bien surmonter les choses difficiles,</l>
+                        <l n="1139">Faut en si bien user que malgré son courroux,</l>
+                        <l n="1140">Elle tienne à plaisir de revenir à vous,</l>
+                        <l n="1141">De son premier transport pour qu'elle soit remise,</l>
+                        <l n="1142">Il la faut aborder avec grande franchise,</l>
+                        <l n="1143">Lui dire ingénument que vous avez dessein,</l>
+                        <l n="1144">D'épouser Sulpicie, et lui donner la main ;</l>
+                        <l n="1145">Mais que quand vous avez eu reconnu sa flamme</l>
+                        <l n="1146">Vous l'avez aussitôt bannie de votre âme,</l>
+                        <l n="1147">Que pour présentement vous lui venez offrir,</l>
+                        <l n="1148">Un coeur toujours constant jusqu'au dernier soupir</l>
+                        <l n="1149">Et qui lui dit tout bas sans fraude et sans malice,</l>
+                        <l n="1150">Qu'il sera toujours prêt d'embrasser son service.</l>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="1151">Mais _Agis entre nous comme enfin mon combat</l>
+                        <l n="1152">A réduit mon estime en fort mauvais état,</l>
+                        <l n="1153">Si Livie voulait prendre cet avantage.</l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="1154">Pour s'alarmer si fort il faut n'être pas sage,</l>
+                        <l n="1155">Bien loin d'en essuyer un traitement fâcheux,</l>
+                        <l n="1156">Vous verrez devant vous renouveler ses feux ;</l>
+                        <l n="1157">Puisque enfin cent raisons vous forcent de lui plaire,</l>
+                        <l n="1158">Visitez là toujours, ou douce ou en colère,</l>
+                        <l n="1159">Mettez vous tout entier à regagner son coeur,</l>
+                        <l n="1160">Si vous pouvez encor en être le vainqueur,</l>
+                        <l n="1161">Vous êtes rétabli dans sa belle jeunesse,</l>
+                        <l n="1162">Vous voilà pour jamais tout comblé de richesse,</l>
+                        <l n="1163">Le beau monde oubliant vos disgrâces d'amour,</l>
+                        <l n="1164">Se sera plus galant pour vous faire la Cour.</l>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="1165">Je m'en vais donc la voir et lui parler sans feinte.</l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="1166">Elle vient, parlez donc en homme exempt de crainte.</l>
+                    </sp>
+</div>
+<div type="scene" n="5">
+                    <head>SCÈNE V. Procule, Agis, Livie, Sabine, Sulpicie.</head> 
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="1167">Dans les enfers affreux, il n'est point de damné,</l>
+                        <l n="1168">Qu'on puisse comme moi nommer infortuné ?</l>
+                        <l n="1169">Madame, vous voyez l'infortuné de Rome,</l>
+                        <l n="1170">Des gens de qualité le plus malheureux homme,</l>
+                        <l n="1171">Mais pour mettre en leur rang mes insignes bontés,</l>
+                        <l n="1172">Le plus fatal de tous qui me tire des pleurs :</l>
+                        <l n="1173">Madame, vous voulez que j'essuie mes larmes,</l>
+                        <l n="1174">C'est de n'avoir pas bien répondu à vos charmes,</l>
+                        <l n="1175">D'avoir mal reconnu vos insignes bontés,</l>
+                        <l n="1176">Et dont vous me veniez combler de tous côtés,</l>
+                        <l n="1177">Dedans ce comble affreux de triste doléance ;</l>
+                        <l n="1178">Madame, je n'ai plus qu'une seule espérance,</l>
+                        <l n="1179">Comme vous avez eu tant de bonté pour moi,</l>
+                        <l n="1180">Et moi qui tant de fois vous ai manqué de foi,</l>
+                        <l n="1181">Je crois que vous aurez toujours l'âme assez haute,</l>
+                        <l n="1182">Pour donner de bon coeur le pardon de ma faute,</l>
+                        <l n="1183">Je suis un déloyal, un perfide, un méchant ;</l>
+                        <l n="1184">Qui pour vous abuser avais trop de penchant</l>
+                        <l n="1185">Mais lors que vous saurez : trop redoutable Dame,</l>
+                        <l n="1186">Que mon coeur fort longtemps a brûlé d'un flamme,</l>
+                        <l n="1187">Vous êtes bien vengé, en étant consommé,</l>
+                        <l n="1188">Pour un cruel objet qui ne m'a point aimé,</l>
+                        <l n="1189">Vous voyez à vos pieds un malheureux coupable,</l>
+                        <l n="1190">Qui ne peut plus souffrir va remords effroyable,</l>
+                        <l n="1191">Qui ne peut supporter un éternel vautour,</l>
+                        <l n="1192">Qui le ronge depuis qu'il a manqué d'amour</l>
+                        <l n="1193">Ordonnés promptement mes chères funérailles,</l>
+                        <l n="1194">Poussez, poussez, ce fer au fond de mes entrailles,</l>
+                        <l n="1195">Rendez moi le repos en me donnant la mort.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="1196">Voyez que son esprit est matois, est accort.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="1197">Je me sens attendrir, le regret de sa faute</l>
+                        <l n="1198">Désarme mon courroux tout à fait et me l'ôte.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="1199" part="I">Hé Madame.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="1199" part="F">Procule et quoi présentement,</l>
+                        <l n="1200">Ayant changé d'objet, vous changés de tourments,</l>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="1201">N'était-ce pas assez quand j'étais votre esclave,</l>
+                        <l n="1202">Faut il même guéri que votre coeur me brave,</l>
+                        <l n="1203">En tous lieux, en tous temps, quoi me pousser à bout ?</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="1204">Je vous aime en tous lieux, en tous temps et partout.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="1205">Quand la première fois vous vîntes par malice ; ;</l>
+                        <l n="1206">Pour me tromper chez moi m'offrant votre service,</l>
+                        <l n="1207">Dites, n'étais-je point Reine de votre coeur !</l>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="1208">Madame en ce temps là j'étais un imposteur,</l>
+                        <l n="1209">Pour la seconde fois faut-il que je le die ?</l>
+                        <l n="1210">Je n'aimais en ce temps que votre Sulpicie.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="1211">Vous ne m'aimez donc bien que depuis le moment,</l>
+                        <l n="1212">Que vous avez connu qu'elle avait un amant,</l>
+                        <l n="1213">Le mépris de la Belle ou bien fort vous transporte,</l>
+                        <l n="1214">Ou votre passion est sans doute bien forte,</l>
+                        <l n="1215">Vous commencez d'aimer et déjà vous pleurez,</l>
+                        <l n="1216">Si vous continuez sans doute vous mourrez.</l>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="1217">Il faut bien moins de temps à ce Dieu redoutable,</l>
+                        <l n="1218">Pour faire un coup hardi contre un coeur indomptable</l>
+                        <l n="1219">Ses effets violents se font dans un instant,</l>
+                        <l n="1220">Et c'est presque le seul qui se passe du temps,</l>
+                        <l n="1221">Il ne combat jamais que sûr de la victoire,</l>
+                        <l n="1222">Et de tout ce qu'il veut il a toujours la gloire.</l>
+                        <l n="1223">Madame cependant vous vous moquez de moi,</l>
+                        <l n="1224">Parce que je vous aime et vous donne ma foi,</l>
+                        <l n="1225">Justes Dieux je vois bien la noirceur de mes crimes,</l>
+                        <l n="1226">Par vos coups rigoureux autant que légitimes.</l>
+                        <l n="1227">Mon esprit abattu commence à se troubler,</l>
+                        <l n="1228">De ce pesant fardeau qui s'en va l'accabler,</l>
+                        <l n="1229">Vous prenez grand plaisir d'insulter qui vous aime,</l>
+                        <l n="1230">Si mon malheur est grand, mon courage est extrême,</l>
+                        <l n="1231">Plus je fuis malheureux et plus c'est mon devoir,</l>
+                        <l n="1232">De faire en mon malheur des coups de désespoir,</l>
+                        <l n="1233">Ne poussez point à bout un généreux volage.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="1234">Pour un mot vous vouiez montrer votre courage,</l>
+                        <l n="1235">Quoi pour un simple mot se vouloir révolter,</l>
+                        <l n="1236">Voilà bien le moyen de me pouvoir dompter,</l>
+                        <l n="1237">Ô bien ; puisqu'à mon tour il faut que je m'explique,</l>
+                        <l n="1238">Ce n'est pas bien mon fait qu'un amour tyrannique,</l>
+                        <l n="1239">Tout ceci me déplaît et sans dissimuler,</l>
+                        <l n="1240">Procule je n'en veux jamais ouïr parler.</l>
+                    </sp>
+<sp who="#procule">
+                        <speaker>PROCULE.</speaker>
+                        <l n="1241">De ce dépit si prompt ne soyez point outrée,</l>
+                        <l n="1242">Vous aurez le repos, ma mort es assurée.</l>
+                    </sp>
+</div>
+<div type="scene" n="5">
+                    <head>SCÈNE V. Sabine, Agis.</head>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="1243">Parce que vous n'avez pas fait votre devoir,</l>
+                        <l n="1244">Voilà ce pauvre amant dedans le désespoir,</l>
+                        <l n="1245">Tous vos traits d'amitié ce sont des traits de haine,</l>
+                        <l n="1246">Pourquoi nous donniez vous une espérance vaine,</l>
+                        <l n="1247">Et faisiez vous semblant de servir son parti,</l>
+                        <l n="1248">Si vous eussiez bien fait il serait mieux sorti,</l>
+                        <l n="1249">Qu'il ne fait aujourd'hui d'avec votre Livie.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="1250">11 s'est perdu lui-même en servant Sulpicie,</l>
+                        <l n="1251">Son combat insensé ruinait mon devoir,</l>
+                        <l n="1252">Sa fourbe était trop grande et il l'a trop fait voir,</l>
+                        <l n="1253">S'il eut ce déloyal bien suivi ma pensée,</l>
+                        <l n="1254">Son attente aujourd'hui ne serait pas visée,</l>
+                        <l n="1255">Il serait dedans peu le plus heureux humain,</l>
+                        <l n="1256">Qui respire le jour dans tout l'État_Romain.</l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="1257">Je crois qu'il est l'auteur principal de sa perte ;</l>
+                        <l n="1258">Mais n'avez vous pas aidé à force ouverte ?</l>
+                        <l n="1259">Quand Livie tantôt paraissait revenir,</l>
+                        <l n="1260">Vous l'avez empêchée, il en faut convenir.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="1261">Je ne pouvais jamais garder mon innocence,</l>
+                        <l n="1262">Si j'eusse consenti au pardon de l' offense,</l>
+                        <l n="1263">Quel conseil doux pouvais-je en ce temps là donner.</l>
+                        <l n="1264">Sans que cet esprit Feint ne me vint soupçonner,</l>
+                        <l n="1265">Et comme il est caché, souvent il dissimule</l>
+                        <l n="1266">Aussi je voyais bien qu'elle jouait Procule,</l>
+                        <l n="1267">Par ce que je savais qu'elle avait fait dessein</l>
+                        <l n="1268">De se venger de lui comme d'un assassin.</l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="1269">Vous me jouez, Sabine, aussi bien que Procule,</l>
+                        <l n="1270">Et chacun à son tour vous sert de ridicule.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="1271">Bien donc j'ai l'esprit fin jusques au dernier point</l>
+                        <l n="1272">Croyez-le ou non, cela ne m'embarrasse point.</l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="1273">Vaut mieux jouer d'esprit que d'être si cruelle</l>
+                        <l n="1274">La fourbe parmi nous n'est qu'une bagatelle.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="1275">Vaut mieux savoir fourber que de n'être qu'un sot.</l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="1276">Je l'avoue entre-nous, je ne puis dire un mot.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="1277">Votre esprit est ma foi capable en toute chose,</l>
+                        <l n="1278">Témoin le procédé de celui dont on cause.</l>
+                    </sp>
+<sp who="#agis">
+                        <speaker>AGIS.</speaker>
+                        <l n="1279">Sabine, savez-vous qu'en s'emportant un peu</l>
+                        <l n="1280">L'esprit se peut troubler et le sang prendre feu,</l>
+                        <l n="1281">Vous avez dessus moi de fort grands avantages,</l>
+                        <l n="1282">Et vous faites bien mieux beaucoup de personnages.</l>
+                    </sp>
+</div>
+</div>
+<div type="acte" n="5">
+                <head>ACTE V</head>
+<div type="scene" n="1">
+                    <head>SCÈNE I. Sabine, Sulpicie, Ariste.</head>
+<sp who="#ariste">
+                        <speaker>ARISTE.</speaker>
+                        <l n="1283">Madame, en peu de mots je ferai mon histoire,</l>
+                        <l n="1284">L'illustre Manlius, a gagné la victoire :</l>
+                        <l n="1285">Le combat s'est donné, il est resté vainqueur,</l>
+                        <l n="1286">L'ennemi s'est rendu, surpris, que ce grand coeur ;</l>
+                        <l n="1287">Entreprit à ses yeux tant et tant de merveilles,</l>
+                        <l n="1288">J'en sais, j'en sais assez pour ravir vos oreilles :</l>
+                        <l n="1289">Si j'avais le talent de me bien exprimer,</l>
+                        <l n="1290">Oui, Madame, j'en sais assez pour vous charmer ;</l>
+                        <l n="1291">L'ennemi triomphait, et pillait nos villages,</l>
+                        <l n="1292">Il faisait tous les jours mille et mille ravages :</l>
+                        <l n="1293">Les paysans alarmés fuyaient de tous côtés,</l>
+                        <l n="1294">Et les bons laboureurs avaient tous désertés ;</l>
+                        <l n="1295">Manlius arrivant, connut que son armée</l>
+                        <l n="1296">Du progrès ennemi était fort alarmée ;</l>
+                        <l n="1297">Il guérit peu à peu sa première terreur,</l>
+                        <l n="1298">Et insensiblement lui redonna vigueur ;</l>
+                        <l n="1299">Il coula quelques mots de donner la bataille,</l>
+                        <l n="1300">Il en vit le désir jusques dans leurs entrailles :</l>
+                        <l n="1301">Sur ce pied, il fait faire une marche au soldat,</l>
+                        <l n="1302">Qui ne respirait plus que l'honneur du combat :</l>
+                        <l n="1303">Il avance, il apprend, que l'ennemi est proche ;</l>
+                        <l n="1304">L'un ajuste son arc, et quelques traits décoche,</l>
+                        <l n="1305">L'autre tire à demi son bel acier courbé</l>
+                        <l n="1306">Croyant voir dedans peu l'ennemi succombé ;</l>
+                        <l n="1307">Manlius se voyant tout à fait en présence</l>
+                        <l n="1308">Des soldats ennemis le combat se commence :</l>
+                        <l n="1309">Jamais on n'a tant vu de périls ni d'hasards</l>
+                        <l n="1310">Les traits trouvaient les traits, les dards trouvaient les dards :</l>
+                        <l n="1311">L'arc ne suffisant pas fit place au cimeterre </l>
+                        <l n="1312">Le sang à gros bouillons coulait dessus la terre,</l>
+                        <l n="1313">La mort qui fuit toujours les périlleux travaux</l>
+                        <l n="1314">Régnait dessus les champs avec sa grande faux,</l>
+                        <l n="1315">Enfin après beaucoup de dispute et de peine</l>
+                        <l n="1316">Le sort se déclara pour ce grand Capitaine :</l>
+                        <l n="1317">Tous les soldats vaincus mirent les armes bas</l>
+                        <l n="1318">Dedans les deux partis on reconnut son bras :</l>
+                        <l n="1319">Pour le vainqueur de tous, et pour être l'unique</l>
+                        <l n="1320">Dessus lequel roulait l'action héroïque.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="1321">Et que puis-je répondre à des propos si doux,</l>
+                        <l n="1322">Il faut incessamment se jeter à genoux :</l>
+                        <l n="1323">Et rendre grâce aux Dieux de ces faveurs insignes</l>
+                        <l n="1324">Dont ils viennent combler les sujets les plus dignes ;</l>
+                        <l n="1325">Que ses faits ont d'éclat ! Son coeur audacieux</l>
+                        <l n="1326">A sans_doute charmé la volonté des Dieux :</l>
+                        <l n="1327">Que ces exploits hardis chatouillent bien mon âme</l>
+                        <l n="1328">Je sens tant de plaisir que tout mon coeur se pâme</l>
+                        <l n="1329">Mais le Consul sait-il que vous êtes ici ?</l>
+                    </sp>
+<sp who="#ariste">
+                        <speaker>ARISTE.</speaker>
+                        <l n="1330" part="I">Oui, Madame.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="1330" part="F">N'étant pas encor éclairci,</l>
+                        <l n="1331">Il pourrait affaiblir cette grande nouvelle</l>
+                        <l n="1332">Sans doute l'action en paraîtrait moins belle :</l>
+                        <l n="1333">Allez auprès de lui faire votre devoir ;</l>
+                        <l n="1334">Mais qu'il ne sache point que l'on vous ait pu voir.</l>
+                    </sp>
+</div>
+<div type="scene" n="2">
+                    <head>SCÈNE II. Ariste, Le Consul, Manlius.</head>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="1335">Si j'avais déjà su du vigilant Ariste,</l>
+                        <l n="1336">Manlius est vainqueur, et Manlius subsiste :</l>
+                        <l n="1337">Que vous êtes cruel d'avoir tant de valeur</l>
+                        <l n="1338">De faire tant de morts qui vous font tant d'honneur ;</l>
+                        <l n="1339">Manlius à son âge, est parfait Capitaine</l>
+                        <l n="1340">Que mon nom va servir à la grandeur Romaine :</l>
+                        <l n="1341">L'on ne songera plus à nos exploits passés</l>
+                        <l n="1342">Quand les vôtres seront fidèlement tracés</l>
+                        <l n="1343">Mais il faut ordonner des fruits de la victoire,</l>
+                        <l n="1344">Étant digne Consul, il y va de ma gloire :</l>
+                        <l n="1345">Je dois récompenser un service rendu,</l>
+                        <l n="1346">Je vous quitte à regret ; mais je suis attendu ;</l>
+                        <l n="1347">Pour le bien important de votre République,</l>
+                        <l n="1348">Vous, cependant goûtez cette faveur publique:</l>
+                        <l n="1349">Le bruit, ce précurseur de nos honneurs divins,</l>
+                        <l n="1350">Que vont vous préparer nos illustres Romains</l>
+                        <stage type="exit/together">Le Consul s'en va et Ariste.</stage>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="1351">Qu'il est doux ce départ, pour un amant que presse</l>
+                        <l n="1352">Le désir amoureux de revoir sa maîtresse :</l>
+                        <l n="1353">Enfin que le Consul soit attendu ou non,</l>
+                        <l n="1354">Il a toujours donné dans mon intention.</l>
+                        <stage type="closer/together">Manlius s'avance pour aller trouver Sulpicie, qui vient au devant de lui avec Sabine.</stage>
+                    </sp>
+</div>
+<div type="scene" n="3">
+                    <head>SCÈNE III. Manliusn Sulpicie, Sabine</head>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="1355">Madame je courais en toute diligence</l>
+                        <l n="1356">Pour vous mieux assurer de mon impatience :</l>
+                        <l n="1357">Et par bonheur pour moi du Consul occupé</l>
+                        <l n="1358">Après quelques discours je me suis échappé.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="1359">Vous voilà, Manlius, et le Ciel si propice,</l>
+                        <l n="1360">Se déclarant pour vous, vous a rendu justice :</l>
+                        <l n="1361">Par choix s'étant jeté dedans votre parti,</l>
+                        <l n="1362">Il l'a suivi toujours sans l'avoir démenti,</l>
+                        <l n="1363">Votre nom signalé est tout couvert de gloire,</l>
+                        <l n="1364">On va l'éterniser au temple_de_Mémoire :</l>
+                        <l n="1365">Il sera désormais un sujet si pompeux</l>
+                        <l n="1366">Qu'il fera chancelier la foi de nos neveux :</l>
+                        <l n="1367">Vous avez tant fait voir de vertus dans un homme</l>
+                        <l n="1368">Que vous êtes le seul héros dans notre Rome,</l>
+                        <l n="1369">Après ces grands succès, et ces prospérités</l>
+                        <l n="1370">Je pourrais consentir à quelques vanités ;</l>
+                        <l n="1371">Mais si j'aime à vous voir tant d'heur, et tant d'estime</l>
+                        <l n="1372">Manlius, mon plaisir est pur et légitime :</l>
+                        <l n="1373">Comme ses ornements sont faits pour les héros</l>
+                        <l n="1374">Aussi n'en veux-je point user mal_à_propos ;</l>
+                        <l n="1375">J'aime, mais mon amour a des sentiments fermes</l>
+                        <l n="1376">Et je les fuis toujours sans en passer les termes,</l>
+                        <l n="1377">Quand on cite vos faits tout cela m'est bien doux ;</l>
+                        <l n="1378">Mais tout cela, Seigneur, c'est pour l'amour de vous :</l>
+                        <l n="1379">J'aime à vous voir héros, parce qu'on vous révère ;</l>
+                        <l n="1380">Et non pas à dessein que l'on me considère.</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="1381">Je n'ai pas comme vous un si parfait amour</l>
+                        <l n="1382">Mais il faut cependant que j'en parle à mon tour,</l>
+                        <l n="1383">Madame, j'ai vaincu, mon bras en cette guerre</l>
+                        <l n="1384">A mis assurément beaucoup d'hommes par_terre ;</l>
+                        <l n="1385">Mais avec tout cela dans tout ce que j'ai fait</l>
+                        <l n="1386">Votre mérite fut en tous lieux mon objet :</l>
+                        <l n="1387">Mon âme sur vos yeux pour jamais occupée</l>
+                        <l n="1388">Leur a fait un tribut de tous mes coups d'épée,</l>
+                        <l n="1389">Et comme je partis tout percé de vos coups</l>
+                        <l n="1390">Je crus que tout pouvait être digne de vous :</l>
+                        <l n="1391">Je mis dans mon esprit savant par mon exemple</l>
+                        <l n="1392">Qu'il fallait immoler pour orner votre temple:</l>
+                        <l n="1393">Je portais en tous lieux la pointe de mon fer</l>
+                        <l n="1394">Pour vous faire tout vaincre et par tout triompher :</l>
+                        <l n="1395">Je ne trouvais jamais d'action assez belle</l>
+                        <l n="1396">Pour remplir dignement la grandeur du modèle :</l>
+                        <l n="1397">Je me rendis cruel, et traité d'ennemis</l>
+                        <l n="1398">Les gens qui résistaient, et n'étaient point soumis ;</l>
+                        <l n="1399">Dessus tous à l'instant j'entendis mon empire</l>
+                        <l n="1400">Un Général peut tout de qui le coeur soupire,</l>
+                        <l n="1401">Quand un chef aime bien, il peut tout surmonter</l>
+                        <l n="1402">L'amour est un second que l'on doit redouter,</l>
+                        <l n="1403">Chacun dans le combat me venait reconnaître</l>
+                        <l n="1404">Parce qu'il me servait et de guide et de maître :</l>
+                        <l n="1405">Enfin Rome doit tout à l'éclat de vos yeux</l>
+                        <l n="1406">Leur secrète vertu m'a fait victorieux.</l>
+                    </sp>
+<sp who="#ariste">
+                        <speaker>ARISTE, entre.</speaker>
+                        <l n="1407">Votre père, Seigneur, exprès ici m'envoie,</l>
+                        <l n="1408">Pour vous faire savoir qu'il aura grande joie,</l>
+                        <l n="1409">Que vous ayez l'honneur qu'on doit à votre appui,</l>
+                        <l n="1410" part="I">Pour cela tout est prêt.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="1410" part="F">Triomphez aujourd'hui.</l>
+                        <l n="1411">Ne faut point échapper un temps si favorable.</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="1412">Madame, c'est à vous que je suis redevable</l>
+                        <l n="1413">De l'honneur qu'à regret je m'en vais recevoir</l>
+                        <l n="1414">Puisque dans ce temps là je ne pourrai vous voir.</l>
+                    </sp>
+</div>
+<div type="scene" n="4">
+                    <head>SCÈNE IV. Livie, Sulpicie, Sabine, Ariste.</head>
+<stage type="entrance">Livie entre un peu après que Manlius est sorti.</stage>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="1415">Aujourd'hui j'ai quitté l'embarras et la ville</l>
+                        <l n="1416">Pour chercher un remède à mes maux fort utile :</l>
+                        <l n="1417">J'aime la rêverie et bénis le souci</l>
+                        <l n="1418">Qui me font sans dessein vous rencontrer ici,</l>
+                        <l n="1419">Je combattais tantôt seule contre moi-même,</l>
+                        <l n="1420">À la fin j'ai vaincu ma passion extrême ;</l>
+                        <l n="1421">Procule ne peut plus espérer de retour,</l>
+                        <l n="1422">Et je l'ai oublié en perdant mon amour :</l>
+                        <l n="1423">L'on m'a dit qu'apprenant cette grande victoire</l>
+                        <l n="1424">Comme il hait Manlius, et plus encor sa gloire ;</l>
+                        <l n="1425">Il changea de couleur, son visage pâlit,</l>
+                        <l n="1426">Et malade aussitôt se mit dedans son lit :</l>
+                        <l n="1427">Qu'il meure, s'il lui plaît, qu'il meure ou qu'il guérisse</l>
+                        <l n="1428">Je ne veux jamais plus conter sur tel service : </l>
+                        <l n="1429">Sulpicie pour vous je veux vous avertir</l>
+                        <l n="1430">Qu'à votre hymen je suis prête de consentir.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="1431">Quand il ne vous plut pas j'obéis, je suis prête,</l>
+                        <l n="1432">Aussi vous le voulant d'achever ma conquête,</l>
+                        <l n="1433">Enfin je vous y dit que fort aveuglement,</l>
+                        <l n="1434">Je recevrai toujours de vos mains un amant.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="1435">Mon premier mouvement vous dut être fort rude</l>
+                        <l n="1436">Vous dûtes en avoir beaucoup d'inquiétude ;</l>
+                        <l n="1437">Mais cet esprit pliant que j'ai trouvé en vous,</l>
+                        <l n="1438">A bien contribué à vaincre mon courroux ;</l>
+                        <l n="1439">De plus ce jeune héros me plaît sa grande mine,</l>
+                        <l n="1440">Sa majesté, son coeur, cette action divine ,</l>
+                        <l n="1441">Me le font regarder comme un digne héritier ;</l>
+                        <l n="1442">Le Consul n'aura pas toujours l'esprit altier,</l>
+                        <l n="1443">Il aime fort son fils, sans doute à sa prière</l>
+                        <l n="1444">Il pourra bien déchoir de son humeur sévère.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="1445">Madame, je le vois qui marche assez rêveur,</l>
+                        <l n="1446">Vous connaissez aussi cette méchante humeur,</l>
+                        <l n="1447">S'il vous voit se peut-il que cela n'embarrasse,</l>
+                        <l n="1448">Un esprit qui dans Rome à la première place.</l>
+                    </sp>
+</div>
+<div type="scene" n="5">
+                    <head>SCÈNE V. Le Consul, Ariste.</head>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="1449">Mon fils présentement a reçu tout l'honneur,</l>
+                        <l n="1450">Que le juste Sénat devait à sa valeur,</l>
+                        <l n="1451">Ne pensez vous pas bien que la cérémonie,</l>
+                        <l n="1452">Depuis tout ce temps là devrait être finie,</l>
+                        <l n="1453">Allez donc le trouver je voudrais fort le voir.</l>
+                        <stage type="exit/pull">Ariste sort et va quérir Manlius.</stage>
+                        <stage type="continue">Le Consul continue.</stage>
+                        <l n="1454">Hélas ! Il est parti et je n'ai plus d'espoir,</l>
+                        <l n="1455">Je cherche à voir mon fils son abord me soucie,</l>
+                        <l n="1456">Que ferai-je à présent faut il que je m'enfuie ?</l>
+                        <l n="1457">Honneur nature, amour que puis-je devenir,</l>
+                        <l n="1458">Puis-je l'attendre ici pour le faire punir,</l>
+                        <l n="1459">Puis-je considérer la dignité suprême,</l>
+                        <l n="1460">Si je la dois garder aux dépens de moi-même</l>
+                        <l n="1461">Je suis, si je conserve encor le Consulat,</l>
+                        <l n="1462">Bourgeois trop indulgent ou père trop ingrat,</l>
+                        <l n="1463">La natures s'oppose aux biens de la patrie,</l>
+                        <l n="1464">Pour quel des deux partis faut il que je m'écrie</l>
+                        <l n="1465">Mais d'où vient ma faiblesse, et quoi suis je, d'accord.</l>
+                        <l n="1466">Avec mes ennemi pour en craindre la mort,</l>
+                        <l n="1467">Manlius il est vrai a gagné le victoire ;</l>
+                        <l n="1468">Mais quand c'est sans notre ordre en ternit la gloire,</l>
+                        <l n="1469">De pareils procédés inspirent aux esprits</l>
+                        <l n="1470">De la force des lois un éternel mépris,</l>
+                        <l n="1471">La pesanteur du joug aux Romains est bien rude,</l>
+                        <l n="1472">Entre eux ne voit point de belle servitude,</l>
+                        <l n="1473">Et ils voudraient plus reconnaître en ces lieux,</l>
+                        <l n="1474">Pour consul que l'épée, et pour chef que les Dieux</l>
+                        <l n="1475">Mais brisons là-dessus, le criminel arrive.</l>
+                        <stage type="entrance">Manlius entre avec Ariste, et Le Prévôt, vient aussi à part.</stage>
+                        <stage type="continue">Le consul continue.</stage>
+                        <l n="1476">Mon fils, en peu de mots ma douleur est bien vive :</l>
+                        <l n="1477">Mais j'en suis peu le maître, et sans plut discourir,</l>
+                        <l n="1478">Je vous dit à regret que vous devez mourir,</l>
+                        <l n="1479">L'arrêt en est donné, cette grande tempête</l>
+                        <l n="1480">Retiendra les guerriers qui fout tout de leur tête.</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="1481" part="I">Moi, Seigneur, qu'ai je fait ?</l>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="1481" part="F">Un cruel attentat,</l>
+                        <l n="1482">Contre l'autorité de l'Auguste Sénat.</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="1483" part="I">J'ai combattu.</l>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="1483" part="M">Sans ordre.</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="1483" part="M">Et j'ai vaincu.</l>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="1483" part="F">N'importe.</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="1484">Maintenons, maintenons, toujours une âme forte ;</l>
+                        <l n="1485">Mais avant que d'entrer dedans le monument,</l>
+                        <l n="1486">Pourrai-je entretenir Sulpicie un moment ?</l>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="1487" part="I">Il ne sert à rien.</l>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="1487" part="F">Mais pour le moins écrire.</l>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="1488">Bien si vous le voulez, qu'avez vous à lui dire.</l>
+                        <stage type="write">Manlius écrit et donne à Ariste ce qu'il écrit.</stage>
+                    </sp>
+<sp who="#manlius">
+                        <speaker>MANLIUS.</speaker>
+                        <l n="1489">Je n'ai rien à mander contre le bien commun,</l>
+                        <l n="1490">Adieu, Seigneur, adieu, je crains d'être opportun</l>
+                        <stage type="exit">Manlius s'en va, et Le Prévôt.</stage>
+                    </sp>
+<sp who="#le-consul">
+                        <speaker>LE CONSUL.</speaker>
+                        <l n="1491">Hélas, sans plus tarder qu'on lui tranche la tête.</l>
+                    </sp>
+<sp who="#le-prevot">
+                        <speaker>LE PRÉVÔT, en sortant.</speaker>
+                        <l n="1492">À vous bien obéir ma main est toute prête.</l>
+                    </sp>
+</div>
+<div type="scene" n="6">
+                    <head>SCÈNE VI. Sulpicie, Sabine, Ariste.</head>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="1493">Tu m'as su jusqu'ici tant de fois obliger</l>
+                        <l n="1494">Que je ne pourrai plus jamais me dégager,</l>
+                        <l n="1495">Ma Sabine c'est toi de qui l'esprit manie</l>
+                        <l n="1496">Adroitement celui de l'étrange Livie ;</l>
+                        <l n="1497">Toi seule as pu régler ses premiers mouvements,</l>
+                        <l n="1498">Et faire en ma faveur de si grands changements</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="1499">J'ai fait ce que j'ai pu pour vous rendre service,</l>
+                        <l n="1500">Parfois je ne l'ai pu sans beaucoup de malice ;</l>
+                        <l n="1501">Avec les gens de Cour faut avoir l'esprit fin,</l>
+                        <l n="1502">Et faut souvent ruser pour venir à sa fin :</l>
+                        <l n="1503">L'on ne s'épargne point, l'on met tout en usage,</l>
+                        <l n="1504">Et chaque jour on fait bien plus d'un personnage ;</l>
+                        <l n="1505">Quand on poursuit, l'on est dans le nombre des fous,</l>
+                        <l n="1506">Quand on a réussi, l'on est loué de tous.</l>
+                        <stage type="cry">Ariste est aperçu qui pleure.</stage>
+                        <stage type="continue">Sabine continue.</stage>
+                        <l n="1507">Mais Ariste s'approche, et sa triste prunelle</l>
+                        <l n="1508">Marque qu'il est porteur de méchante nouvelle,</l>
+                        <l n="1509">Le pauvre enfant qui fut toujours officieux</l>
+                        <l n="1510">Essuie encor les pleurs qui lui tombent des yeux :</l>
+                        <l n="1511" part="I">Qu'il est changé !</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="1511" part="F">Sa plaie est sans doute profonde.</l>
+                    </sp>
+<sp who="#ariste">
+                        <speaker>ARISTE.</speaker>
+                        <l n="1512" part="I">Manlius.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="1512" part="M">Continue.</l>
+                    </sp>
+<sp who="#ariste">
+                        <speaker>ARISTE.</speaker>
+                        <l n="1512" part="M">Hélas !</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="1512" part="M">Dis donc.</l>
+                    </sp>
+<sp who="#ariste">
+                        <speaker>ARISTE.</speaker>
+                        <l n="1512" part="F">N'est plus au monde ?</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE, s'évanouit.</speaker>
+                        <l n="1513">Ariste, au nom des Dieux qu'on me donne de l'eau</l>
+                        <l n="1514">Je crois qu'elle est déjà dans le même tombeau.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE, revient et continue.</speaker>
+                        <l n="1515">J'ai pensé cher amant aller joindre ton âme ;</l>
+                        <l n="1516" part="I">Mais j'irai dedans peu.</l>
+                    </sp>
+<sp who="#aristie">
+                        <speaker>ARISTIE.</speaker>
+                        <l n="1516" part="F">Songez à vous, Madame.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="1517">Mais dis moi quelle fut la cause de sa mort .</l>
+                    </sp>
+<sp who="#ariste">
+                        <speaker>ARISTE, donne un billet à Sulpicie et continue.</speaker>
+                        <l n="1518">En lisant ce billet, vous saurez s'il eut tort.</l>
+                        <stage type="title">STANCES DE MANLIUS.</stage>
+                        <ab type="stances"><!--<poem>-->
+<lg n="1">
+	<l n="1519">Mourant aimable Sulpicie</l>
+	<l n="1520">Je n'ai pu vous faire ma Cour</l>
+	<l n="1521">Celui gui m'a donné le jour</l>
+	<l n="1522">Par une rigueur infinie</l>
+	<l n="1523">Me l'ôte au printemps de ma vie ;</l>
+	<l n="1524">Mais il n'ôte pas mon amour.</l>
+</lg>
+<lg n="2">
+	<l n="1525">Vous aurez de la peine à croire,</l>
+	<l n="1526">Qu'on vienne de changer mon sort,</l>
+	<l n="1527">Pour avoir un peu trop de gloire,</l>
+	<l n="1528">Et que mon père soit d'accord,</l>
+	<l n="1529">De récompenser ma victoire,</l>
+	<l n="1530">Par l'arrêt sanglant de ma mort.</l>
+</lg>
+<lg n="3">
+	<l n="1531">Je n'ai plus d'espoir que ma flamme,</l>
+	<l n="1532">Qui vient toujours m'entretenir,</l>
+	<l n="1533">Je suis sûr de la maintenir,</l>
+	<l n="1534">Quand on viendra couper ma trame,</l>
+	<l n="1535">Et mourant sans doute mon âme,</l>
+	<l n="1536">En gardera le souvenir.</l>
+</lg>
+</ab>
+                    </sp>
+<sp who="#ariste">
+                        <speaker>ARISTE.</speaker>
+                        <l n="1537">Après ces mots écrits une nain toute prête,</l>
+                        <l n="1538">Emmena ce beau corps pour en trancher la tête</l>
+                        <l n="1539">Mille petits rameaux ont pouffé dans les airs,</l>
+                        <l n="1540">Ce sang qui fut l'auteur de mille exploits divers.</l>
+                    </sp>
+<sp who="#sulpicie">
+                        <speaker>SULPICIE.</speaker>
+                        <l n="1541">Père dénaturé tyran de qui la rage.</l>
+                        <l n="1542">Passe l'instinct cruel du panthère sauvage ;</l>
+                        <l n="1543">Quand chacun est charmé des vertus de ton fils,</l>
+                        <l n="1544">Tu viens te déclarer chef de ses ennemis,</l>
+                        <l n="1545">Quand les Dieux dans leurs biens autant prudents qu'autres</l>
+                        <l n="1546">Ont protégé son sang contre des mains barbares</l>
+                        <l n="1547">Sans égard de leur choix, sans sujet, sans raison,</l>
+                        <l n="1548">Tu viens de l'épancher dans ta propre maison,</l>
+                        <l n="1549">Ta faute assurément de Dieux sera punie ;</l>
+                        <l n="1550">Ils ont pour les méchants une peine infinie,</l>
+                        <l n="1551">Et tu brasses contr'eux un plus noir attentat ;</l>
+                        <l n="1552">Que celui que tu feins qui regarde l'État,</l>
+                        <l n="1553">Le mérite d'un fils dont la vie est si belle,</l>
+                        <l n="1554">Ne connaissait pas bien à ton humeur cruelle,</l>
+                        <l n="1555">Il n'était point son fils sa nourrice au berceau,</l>
+                        <l n="1556">Le changea pour le sien. Il s'en fait le bourreau ?</l>
+                        <l n="1557">Parce qu'il n'était pas comme lui sanguinaire,</l>
+                        <l n="1558">L'honnêteté du fils fut la honte du père :</l>
+                        <l n="1559">Aussi dès fort longtemps il forma ce dessein ;</l>
+                        <l n="1560">Mais il ne pouvait pas être son assassin,</l>
+                        <l n="1561">Sans mettre en son parti la force Consulaire,</l>
+                        <l n="1562">Il eut eu à combattre un trop fort adversaire ;</l>
+                        <l n="1563">Mais pour que son forfait ait bien plus de couleur,</l>
+                        <l n="1564">Il nous vient objecter quel ferait le malheur,</l>
+                        <l n="1565">De n'avoir pas pour chef un Consul bien sévère ;</l>
+                        <l n="1566">Puisque par vanité ce titre te doit plaire, .</l>
+                        <note type="L">Rhadamanthe : Fils de Jupiter et d'Europe, et frère de Minos, un des trois juges des enfers. [L]</note>
+                        <l n="1567">Je vais solliciter Minos et Rhadamanthe,</l>
+                        <l n="1568">De te vouloir punir du même jugement,</l>
+                        <l n="1569">Je veux bien partager cette même aventure ;</l>
+                        <l n="1570">Pour des ombres chercher cette demeure obscure,</l>
+                        <l n="1571">Et je suis trop heureuse en ce dernier malheur,</l>
+                        <l n="1572">De joindre mon amant par ma forte douleur.</l>
+                        <stage type="fall/die/furniture">Elle tombe morte dans sa chaise.</stage>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="1573" part="I">Ô dieux.</l>
+                    </sp>
+<sp who="#ariste">
+                        <speaker>ARISTE.</speaker>
+                        <l n="1573" part="M">Hélas.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE, vient avec le Page, et dit.</speaker>
+                        <l n="1573" part="F">Quels cris ont frappé mes oreilles ?</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="1574">On n'a point vu encor d'aventures pareilles :</l>
+                        <l n="1575">Madame, au nom des Dieux ne vous tourmentez pas.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="1576">Ma nièce n'est plus, et je vois son trépas</l>
+                        <l n="1577" part="I">Écrit sur son visage.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE. </speaker>
+                        <l n="1577" part="F">Il n'est plus de remède</l>
+                        <l n="1578">Pour animer du corps toute la masse froide :</l>
+                        <l n="1579">11 n'est plus animé, et n'a plus de chaleur.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="1580" part="I">La cause de sa mort.</l>
+                    </sp>
+<sp who="#sabine">
+                        <speaker>SABINE.</speaker>
+                        <l n="1580" part="F">La trop grande douleur</l>
+                        <l n="1581" part="I">De perdre son amant.</l>
+                    </sp>
+<sp who="#livie">
+                        <speaker>LIVIE.</speaker>
+                        <l n="1581" part="F">Ô constance admirable !</l>
+                        <l n="1582">Qu'on emporte son corps, je suis inconsolable.</l>
+                    </sp>
+</div>
+</div>
+</body>
+</text>
+</TEI>

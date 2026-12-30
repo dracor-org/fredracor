@@ -6,7 +6,7 @@
   <xsl:template match="/">
     <xsl:apply-templates select="//play"/>
   </xsl:template>
-  <xsl:template match="play[@slug]">
+  <xsl:template match="play[@file]">
     <xsl:value-of select="@file"/>
     <xsl:text>:</xsl:text>
     <xsl:value-of select="@slug"/>

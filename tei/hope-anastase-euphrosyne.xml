@@ -1,0 +1,857 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre002068" type="dracor">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Anastase et Euphrosyne</title>
+                <title type="sub">Drame Historique en un Acte</title>
+                <author>
+      <persName>
+        <forename>Alexandre</forename>
+        <surname>Hope</surname>
+      </persName>
+    </author><!--Alexandre HOPE-->
+                <editor>Paul FIEVRE</editor>
+            </titleStmt>
+            <publicationStmt>
+                <publisher xml:id="dracor">DraCor</publisher>
+                <idno type="URL">https://dracor.org</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="digitalSource">
+                    <ref target="http://theatre-classique.fr/pages/documents/HOPE_ANASTASEEUPHROSYNE.xml">Théâtre Classique</ref>
+                    <availability>
+                        <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+                    </availability>
+                </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k5759314x">https://gallica.bnf.fr/ark:/12148/bpt6k5759314x</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1837">
+                        <desc/>
+                    </event>
+                </listEvent>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <particDesc>
+                <listPerson>
+                    <person xml:id="anastase" sex="MALE">
+                        <persName>Anastase</persName>
+                    </person>
+                    <person xml:id="alexis" sex="MALE">
+                        <persName>Alexis</persName>
+                    </person>
+                    <person xml:id="toute-la-flotte-tourque" sex="UNKNOWN"><!--WARNING: no castItem found for reference in @who-->
+                        <persName>Toute la Flotte Tourque</persName>
+                    </person>
+                    <person xml:id="le-commandant-des-crayons" sex="MALE">
+                        <persName>Le Commandant des Crayons</persName>
+                    </person>
+                </listPerson>
+            </particDesc>
+            <textClass>
+                <keywords scheme="http://theatre-classique.fr"> <!--extracted from "genre" and "type" elements-->
+                    <term>Drame</term>
+                    <term>mixte</term>
+                </keywords>
+            </textClass>
+        </profileDesc>
+        <revisionDesc>
+            <listChange>
+                <change when="2020-12-04">(mg) file conversion from source</change>
+            </listChange>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:lang="fr">
+	<front>
+		<docTitle>
+			<titlePart type="main">ANASTASE ET EUPHROSYNE</titlePart>
+			<titlePart type="sub">DRAME HISTORIQUE EN UN ACTE</titlePart>
+		</docTitle> 
+		<docDate when="1837">1837.</docDate>
+		<docAuthor>Par A.H.</docAuthor>
+		<!--<docImprint>-->
+            <docImprint>PARIS, Chez Barba, libraire, Galerie de Chartes, 2 et 3, derrière le Théâtre Français.</docImprint>
+            <docImprint>Impr. de L. - E. BERHAN et RIMONT, rue St-Denis, 380.</docImprint><!--</docImprint>-->
+	<castList>
+                <head>PERSONNAGES</head>
+		<castItem>
+                    <role corresp="#anastase">ANASTASE</role>.</castItem>
+		<castItem>
+                    <role corresp="#le-commandant-des-crayons">LE COMMANDANT DES CRAYONS</role>.</castItem>
+		<castItem>
+                    <role corresp="#alexis">ALEXIS</role>, fils d'Anastase.</castItem>
+		<castItem>
+                    <role corresp="#euphrosyne">EUPHROSYNE</role>, femme d'Anastase.</castItem>
+		<castItem>
+                    <role corresp="#toute-la-flotte-turque">TOUTE LA FLOTTE TURQUE</role>.</castItem>
+		<castItem>
+                    <role corresp="#toute-la-flotte-grecque">TOUTE LA FLOTTE GRECQUE</role>.</castItem>
+	</castList>
+	<!--TODO: usage of set in correct place but with unknown attributes <set location="L'île de Scio" country="Grèce" periode="XVIII ème" gps="38.3758131, 26.0646552">L'île de Scio, en 1700 de l'ère chrétienne.
+</set>-->
+</front>
+<body>
+<div type="acte" n="1">
+                <head>ANASTASE ET EUPHROSYNE</head>
+<div type="scene" n="1">
+                    <head>SCÈNE PREMIÈRE.</head>
+<stage>L'intérieur d'un ancien palais grée, la mer. Anastase seul chante la Muette de Portici, sur l'air : Il faut armer le peuple.</stage>
+<sp who="#anastase">
+                        <speaker>ANASTASE.</speaker>
+                        <l n="1">J'aime la constance,</l>
+                        <l n="2">Et la tendre persévérance</l>
+                        <l n="3">De celle qui n'a pas d'esprit, mais du bon sens</l>
+                        <l n="4">Je ne crains pas son inconstance,</l>
+                        <l n="5">Et... à sa beauté, de l'encens.</l>
+                        <l n="6">J'aime ses égarements</l>
+                        <l n="7">Et ses épanchements ;</l>
+                        <l n="8">Elle a de bons raisonnements,</l>
+                        <l n="9">Et elle est fidèle</l>
+                        <l n="10">A une belle peau,</l>
+                        <l n="11">Ne fut pas infidèle.</l>
+                        <l n="12">Ses yeux sont ceux de la gazelle,</l>
+                        <l n="13">Ma comtesse du Tonneau,</l>
+                        <note type="L">Moricaud : Terme familier. Qui a le teint de couleur brune. Il est moricaud.  [L]</note>
+                        <l n="14">Je ne suis pas un moricaud.</l>
+                        <l n="15">Elle met le comble ;</l>
+                        <l n="16">Plus belle qu'Hélène d'Argos,</l>
+                        <l n="17">Ma vierge de Lemnos,</l>
+                        <l n="18">Mon bonheur elle comble.</l>
+                        <l n="19">Ce n'est point un chaos ;</l>
+                        <l n="20">Elle n'est pas froide,</l>
+                        <l n="21">11 est pur son front</l>
+                        <l n="22">Et jamais raide</l>
+                        <l n="23">Cette fille de l'Hellespont.</l>
+                        <l n="24">Je bois des confitures,</l>
+                        <l n="25">Faites avec de l'abricot,</l>
+                        <note type="L">Sure : Qui a un goût acide et aigre. Ce fruit est sur. L'oseille est sure. [L]</note>
+                        <l n="26">Elles ne sont pas sures,</l>
+                        <l n="27">Et à plein pot,</l>
+                        <l n="28">On sait la puissance</l>
+                        <l n="29">De bien vouloir,</l>
+                        <l n="30">C'est bien pouvoir ;</l>
+                        <l n="31">Et la vaillance</l>
+                        <l n="32">Du beau prince noir,</l>
+                        <l n="33">Et de son vouloir,</l>
+                        <l n="34">Et de son pouvoir.</l>
+                        <l n="35">Ce n'est pas un amalgame</l>
+                        <l n="36">Et du ciel descendu ;</l>
+                        <l n="37">Et c'est une gamme,</l>
+                        <l n="38">Qui du coeur réclame,</l>
+                        <l n="39">Et d'elle je me suis bien fout...</l>
+                        <l n="40">Jamais je ne diffame,</l>
+                        <note type="L">Henri-Louis Caïn, dit Lekain, est un tragédien français né le 31 mars 1729 à Paris et mort dans la même ville le 8 février 1778. [WIKIPEDIA] </note>
+                        <l n="41">Comme Lekain déclame.</l>
+                        <l n="42">Sa beauté m'a confondu,</l>
+                        <l n="43">Et je m'en suis bien fichu.</l>
+                        <l n="44">J'ai vu les Dardanelles,</l>
+                        <l n="45">Avec ses messieurs je viens à partager,</l>
+                        <l n="46">Et mon modeste dîner,</l>
+                        <l n="47">Et je peins des aquarelles,</l>
+                        <l n="48">Qui ne sont pas sales à manger.</l>
+                        <note type="L">Antoine-Gaston de Roquelaure, marquis puis 2e et dernier duc de Roquelaure, né en janvier 1656 et mort le 6 mai 1738, est un aristocrate et militaire français. [WIKIPEDIA]</note>
+                        <l n="49">Le duc_de_Roquelaure</l>
+                        <l n="50">Montra son postérieur</l>
+                        <l n="51">À Pétrarque et à Laure,</l>
+                        <l n="52">Et au noir Maure,</l>
+                        <note type="L">Bucentaure : Vaisseau de cérémonie que montait le doge de Venise quand il épousait la mer. [L]</note>
+                        <l n="53">Au navire Bucentaure,</l>
+                        <l n="54">À d'Autriche l'empereur,</l>
+                        <l n="55">À plus d'un ambassadeur,</l>
+                        <l n="56">Et à plus d'une fille d'honneur,</l>
+                        <l n="57">À Louis quatorze, maître et seigneur,</l>
+                        <l n="58">Au politique seigneur,</l>
+                        <l n="59">Et au plat accoucheur,</l>
+                        <l n="60">À celui qui tue les omelettes, le docteur,</l>
+                        <note>Louis Mandrin est un contrebandier français, né le 11 février 1725 à Saint-Étienne-de-Saint-Geoirs (Dauphiné) et mort supplicié le 26 mai 1755 à Valence. [L]</note>
+                        <l n="61">À Mandrin ce voleur,</l>
+                        <l n="62">Et le consul Brute</l>
+                        <l n="63">Fut un Romain citoyen,</l>
+                        <l n="64">Fut une vieille brute,</l>
+                        <l n="65">Un vieux concombryen.</l>
+                        <l n="66">Vous qui courtisez les femmes,</l>
+                        <l n="67">Surtout méfiez-vous, mes amis,</l>
+                        <l n="68">Des vieilles sages-femmes ;</l>
+                        <l n="69">Soyez leurs ennemis.</l>
+                        <l n="70">C'est mon Euphrosyne,</l>
+                        <l n="71">Qui est ma moitié ;</l>
+                        <l n="72">Sa beauté me domine, </l>
+                        <l n="73">Quand sur elle je suis penché,</l>
+                        <l n="74">L'amant de Fatmé,</l>
+                        <l n="75">L'amant de Niobé.</l>
+                        <l n="76">Elle est criblée de qualité,</l>
+                        <note type="L">vers 77, il faut lire "chic".</note>
+                        <l n="77">Et elle a du chique, </l>
+                        <note type="L">Étique : Fièvre étique, fièvre habituelle qui amaigrit le corps. On dit aujourd'hui fièvre hectique. [L]</note>
+                        <l n="78">Et je ne suis pas étique.</l>
+                        <l n="79">Je lui apprends la musique,</l>
+                        <l n="80">Et c'est sur un piano,</l>
+                        <l n="81">Que je lui apprends la gamme_chromatique,</l>
+                        <l n="82">Dans mon île_de_Scio ;</l>
+                        <l n="83">Et moi, Anastase ;</l>
+                        <l n="84">Durant que je lui apprenais,</l>
+                        <l n="85">La musique me met en extase,</l>
+                        <l n="86">Sa voix tu m'enflammais,</l>
+                        <l n="87">Un enfant je lui faisais,</l>
+                        <l n="88">Qu'Euphrosyne tu engendrais,</l>
+                        <l n="89">Euphrosyne, je t'épousais,</l>
+                        <l n="90">Et bien je te poussais.</l>
+                        <l n="91">Il n'y a rien qui rapproche</l>
+                        <l n="92">Le plus le mortel,</l>
+                        <l n="93">Qui toujours approche,</l>
+                        <l n="94">Qui soit plus proche,</l>
+                        <l n="95">Du séjour de l_Éternel.</l>
+                        <l n="96">Je vis la tour de Babel.</l>
+                        <l n="97">Il n'y a rien comme la bienfaisance,</l>
+                        <l n="98">Pour approcher l'homme de la divinité,</l>
+                        <l n="99">Que de soulager la souffrance ,</l>
+                        <l n="100">La souffrante humanité,</l>
+                        <l n="101">D'avoir de la bonté,</l>
+                        <l n="102">De croire en des choses humaines l'instabilité.</l>
+                        <l n="103">C'est d'une grande fortune</l>
+                        <l n="104">Le plus bel attribut,</l>
+                        <l n="105">Et avoir une âme peu commune.</l>
+                        <l n="106">Cela doit être du riche le seul but ;</l>
+                        <l n="107">Du malheureux il est le salut.</l>
+                        <l n="108">Ma femme débute,</l>
+                        <l n="109">Elle a des cheveux blonds,</l>
+                        <l n="110">Et sa sagesse qui chute,</l>
+                        <l n="111">Dans ses appas tout ronds.</l>
+                        <l n="112">Je suis en morue, </l>
+                        <note type="L">Dey : Titre du chef barbaresque qui gouvernait la régence d'Alger. [L]</note>
+                        <l n="113">Je vis le beau Dey,</l>
+                        <l n="114">Et des chameaux la vue, </l>
+                        <l n="115">Jamais je ne salue</l>
+                        <note type="L">Le philosophe de Ferney : Voltaire.</note>
+                        <l n="116">Le philosophe de Ferney ;</l>
+                        <l n="117">Il a une queue de morue , </l>
+                        <l n="118">Je vis l'Albanie,</l>
+                        <l n="119">Le Tyrol ; et mais</l>
+                        <l n="120">La belle Assyrie, </l>
+                        <l n="121">La belle Clélie ;</l>
+                        <l n="122">Je sais ses appas frais,</l>
+                        <l n="123">Je sais qu'ils sont vrais,</l>
+                        <l n="124">Je fis une bonne partie</l>
+                        <l n="125">À Scio ma patrie, </l>
+                        <l n="126">L'amant d'Herminie ;</l>
+                        <l n="127">Je mangeai de l'eau de vie.</l>
+                        <l n="128">Mon âme active</l>
+                        <l n="129">Aime le sol poussiéreux, </l>
+                        <l n="130">Et bien je m'active,</l>
+                        <l n="131">Dans le combat glorieux ;</l>
+                        <l n="132">Ils sont nobles mes aïeux ,</l>
+                        <l n="133">Et j'ai pour ancêtre</l>
+                        <l n="134">Les Comméros empereurs de Stambol.</l>
+                        <l n="135">On veut me faire prêtre,</l>
+                        <l n="136">Moi je naquis à Scio le sol,</l>
+                        <l n="137">Je préfère le Cid l'espagnol.</l>
+                        <l n="138">Et j'imiterais Gonzalve,</l>
+                        <l n="139">Qui combattit le Musulman ;</l>
+                        <l n="140">Il retentit du canon la salve.</l>
+                        <l n="141">À son retour vainqueur du Sultan,</l>
+                        <l n="142">11 triomphe de l'Ottoman ,</l>
+                        <l n="143">Et Gonzalve de Cordoue,</l>
+                        <l n="144">Et aimait Zuléma,</l>
+                        <l n="145">Et partout on les loue,</l>
+                        <l n="146">Ils habitent l'Alhambra ;</l>
+                        <l n="147">Le Cid don Rodrigue,</l>
+                        <l n="148">Sa Chimène il l'adorait,</l>
+                        <l n="149">L'encens on lui prodigue ;</l>
+                        <l n="150">Sa maîtresse il ne l'oubliait.</l>
+                        <l n="151">Il se nommait le Cidre,</l>
+                        <l n="152">Pas froid comme un Allemand,,</l>
+                        <l n="153">Et il boit du cidre,</l>
+                        <l n="154">Comme un franc Normand.</l>
+                        <l n="155">J'entends une bombe,</l>
+                        <l n="156">Et du canon les boulets.</l>
+                        <l n="157">Constantinople l'on rebombe,</l>
+                        <l n="158">Ce sont des Russes les jouets,</l>
+                        <l n="159">Et tous ces benêts,</l>
+                        <l n="160">Ce sont de vrais hochets ,</l>
+                        <l n="161">Qui méritent des coups de fouets,</l>
+                        <l n="162">Et je préfère des sorbets,</l>
+                        <l n="163">Et des beaux oeillets ;</l>
+                        <l n="164">Us assiègent Constantinople,</l>
+                        <l n="165">Et tous ces Russiens,</l>
+                        <note type="L">Andrinople : autre de l'actuelle Edirne, se situant à l'extrême est de la Turquie, touchant la Bulgarie.</note>
+                        <l n="166">Et sont à Andrinople,</l>
+                        <l n="167">Et tous ces tas de chiens.</l>
+                        <l n="168">Je n'aime pas le vieux dromadaire,</l>
+                        <l n="169">Et j'irais au Caire.</l>
+                        <l n="170">Les hommes n'y sont pas blancs.</l>
+                        <l n="171">D'amour je veux m'y refaire,</l>
+                        <l n="172">De volupté m'y repaire,</l>
+                        <l n="173">Chez un Mage le repaire ;</l>
+                        <l n="174">Mais ils y sont francs ,</l>
+                        <l n="175">Au Péra y sont les Francs.</l>
+                        <l n="176">Je verrais Alexandrie,</l>
+                        <l n="177">Et que brûla Omar,</l>
+                        <l n="178">La bibliothèque il y incendie,</l>
+                        <l n="179">Et monté sur son char,</l>
+                        <note type="L">Phanar : Nom d'un quartier de Constantinople. [L]</note>
+                        <l n="180">Et je vais au Phanar.</l>
+                        <l n="181">Et tu es la comète,</l>
+                        <l n="182">Sa figure est replète.</l>
+                        <l n="183">Je n'aime pas le blanc-bec,</l>
+                        <l n="184">Et son miroir reflète,</l>
+                        <l n="185">Sa volupté qui m'humecte,</l>
+                        <l n="186">Quand je lui montre mon bec,</l>
+                        <l n="187">Et que l'encens fume</l>
+                        <l n="188">Sur un riche autel.</l>
+                        <l n="189">L'amour nous allume,</l>
+                        <l n="190">L'amour nous rallume,</l>
+                        <l n="191">Femme et mortel.</l>
+                        <l n="192">Toujours je me conforme</l>
+                        <l n="193">À son beau corps,</l>
+                        <l n="194">À sa beauté conforme,</l>
+                        <l n="195">À mon juste-au-corps.</l>
+                        <l n="196">Ce n'est pas un concombre,</l>
+                        <l n="197">Et ni un potiron ;</l>
+                        <l n="198">Ce n'est point l'ombre</l>
+                        <l n="199">D'un antique chaudron, </l>
+                        <note type="L">Ciron : petit insecte. Familièrement. Il n'est pas plus gros qu'un ciron, il est extrêmement petit. [L]</note>
+                        <l n="200">Et ni d'un ciron,</l>
+                        <l n="201">Et d'un antique poêlon,</l>
+                        <note type="L">Aga : Chef militaire chez les Turcs. Aga des janissaires. [L]</note>
+                        <l n="202">Et ni d'un Aga mais non, </l>
+                        <l n="203">Et que son touffeux gazon.</l>
+                        <l n="204">Je ne suis pas un Jean-Farine,</l>
+                        <l n="205">Mi un Fesse-Mathieu ;</l>
+                        <l n="206">Ce n'est pas une gredine,</l>
+                        <l n="207">Que cet ange de Dieu,</l>
+                        <l n="208">Je ne suis pas un Polype,</l>
+                        <l n="209">Qui vit dans la mer,</l>
+                        <l n="210">Qui fume sa pipe,</l>
+                        <l n="211">Qui fume une tulipe,</l>
+                        <l n="212">Dans l'Océan amer,</l>
+                        <l n="213">Avec le masque de fer.</l>
+                        <l n="214">Je ne suis pas un Jean-bête,</l>
+                        <l n="215">Et qui un beau jour,</l>
+                        <l n="216">Qui jamais ne m'embête,</l>
+                        <l n="217">Et alla à la cour,</l>
+                        <l n="218">Chez Louis_quatorze, roi rare,</l>
+                        <l n="219">Il y vit la Montpensier.</l>
+                        <l n="220">Ce marin y fuma son cigare,</l>
+                        <l n="221">En y montant l'escalier ,</l>
+                        <l n="222">On se salua d'un air altier.</l>
+                        <l n="223">Il vainquit en Hollande,</l>
+                        <l n="224">Et à Amsterdam,</l>
+                        <l n="225">Et il y commande,</l>
+                        <l n="226">De même que près de Rotterdam,</l>
+                        <l n="227">Avec toute sa flotte,</l>
+                        <l n="228">Il triompha, ce marin,</l>
+                        <l n="229">Et rien ne se complote ;</l>
+                        <l n="230">Il y sirota du cu-min,</l>
+                        <note type="L">René Trouin, sieur du Gué, dit Duguay-Trouin, né le 10 juin 1673 à Saint-Malo et mort le 27 septembre 1736 à Paris, est un corsaire et amiral français. [WIKIPEDIA]</note>
+                        <l n="231">Le grand Dugay-Trouin.</l>
+                        <l n="232">Il se rendit en Espagne,</l>
+                        <l n="233">Et le noble Condé,</l>
+                        <l n="234">Le déshonneur l'y gagne.</l>
+                        <l n="235">En France est retourné,</l>
+                        <l n="236">Son honneur y a nettoyé.</l>
+                        <note type="L">Hippomène : Fils de Mégarée, roi d’Onchestos en Béotie1, le jeune homme défie à la course Atalante : il pourra l’épouser s’il remporte l’épreuve, mais devra mourir s'il perd. [WIKIPEDIA]</note>
+                        <l n="237">Le coeur comme Hippomène.</l>
+                        <l n="238">Il est solide sur ses arçons ,</l>
+                        <note type="L">Henri de La Tour d'Auvergne, dit Turenne, né le 11 septembre 1611 au château de Sedan (Ardennes) et mort le 27 juillet 1675 près de Sasbach (Principauté épiscopale de Strasbourg, Saint-Empire romain germanique), est un gentilhomme et célèbre militaire français passé à la postérité sous le nom que lui donne son titre de courtoisie de vicomte de Turenne. [WIKIPEDIA]</note>
+                        <l n="239">Le vaillant Turenne.</l>
+                        <l n="240">Il gagna ses éperons.</l>
+                        <l n="241">Et je vis Clorinde,</l>
+                        <l n="242">Avec Tancrède le beau.</l>
+                        <l n="243">Ce n'est pas une dinde.</l>
+                        <l n="244">Ils tirent un sceau ,</l>
+                        <l n="245">Il est plein d'eau.</l>
+                        <l n="246">Et je vis la tombe</l>
+                        <note type="L">Jean de Dunois ou Jean d'Orléans, comte de Dunois, dit « le bâtard d'Orléa8ns », né en février 14031 et mort le 24 novembre 1468 au château de Lay (L'Haÿ-les-Roses), près de Paris, est un noble et officier français, connu comme un des grands chefs militaires de la guerre de Cent Ans, et particulièrement comme compagnon d'armes de Jeanne d'Arc lors de la levée du siège d'Orléans (1429). [WIKIPEDIA]</note>
+                        <l n="247">De ce brave Dunois ;</l>
+                        <l n="248">Sur la terre il retombe ,</l>
+                        <l n="249">Avec son beau minois.</l>
+                        <l n="250">Je vis la Sémiramide,</l>
+                        <l n="251">À l'ombre de Ninus</l>
+                        <l n="252">Belle comme Armide </l>
+                        <l n="253">La perte de ses vertus.</l>
+                        <l n="254">Et elle épousa Arsace,</l>
+                        <l n="255">Et dans son souvenir,</l>
+                        <l n="256">Par ce mariage elle efface ,</l>
+                        <l n="257">Pour de Ninus ne plus se souvenir,</l>
+                        <l n="258">Son ombre, je la vis partir.</l>
+                        <note type="L">Galata : Ancien nom du quartier de Karaköy à Istanbul, situé sur la rive nord de la Corne d'Or. [L]</note>
+                        <l n="259">Et je suis à Galata,</l>
+                        <l n="260">Les Francs sont à Péra.</l>
+                        <l n="261">Mathilde, fille naturelle</l>
+                        <l n="262">De la sainte Basilique ;</l>
+                        <l n="263">Son père un pape l'épousa.</l>
+                        <l n="264">Quel coeur diabolique !</l>
+                        <l n="265">Et je n'ai pas un para ;</l>
+                        <l n="266">Jamais on abdique,</l>
+                        <l n="267">Et on criait Allah,</l>
+                        <l n="268">Sur eux tonnait Jéhova,</l>
+                        <l n="269">Et un Mueius_Scévola.</l>
+                        <l n="270">Henri_huit, monarque,</l>
+                        <l n="271">Baisa la mule du pape souverain.</l>
+                        <l n="272">Tremblez pour notre parque ;</l>
+                        <l n="273">Vous n'entrerez pas dans l'église soudain ;</l>
+                        <l n="274">Vous êtes mon suzerain,</l>
+                        <l n="275">Roi trop hautain,</l>
+                        <l n="276">Sors de Saint_Pierre, Constantin.</l>
+                        <l n="277">Jamais à tout prix la grosse Sultane,</l>
+                        <l n="278">Le roi d'Arménie, Tigrane,</l>
+                        <l n="279">Mithridate roi du Pont,</l>
+                        <l n="280">Fut dompté par plus d'une Jeanne.</l>
+                        <note type="C">Jean Raince (1639-1699) écrivit une tragédie en cinq actes et en verzs nommée "Mithridate". Elle fut jouée pour la première fois en fin décembre 1672.</note>
+                        <l n="281">Racine chanta de Mithridate le front,</l>
+                        <l n="282">Je suis plus haut qu'un pouce ,</l>
+                        <l n="283">Que de Notre-Dame les tours.</l>
+                        <l n="284">Cerises à la douce, à la douce,</l>
+                        <l n="285">Et plus rot que ses contours.</l>
+                        <l n="286">Le beau commerce,</l>
+                        <l n="287">Et de chaque c... ,</l>
+                        <l n="288">Qui d'amour vous berce,</l>
+                        <l n="289">De maladie vous perce,</l>
+                        <l n="290">Est fort étendu,</l>
+                        <l n="291">Et on y perd sa vertu.</l>
+                        <l n="292">Il y a des hommes,</l>
+                        <l n="293">Qui du postérieur des femmes vivent,</l>
+                        <l n="294">Du pays d'où nous sommes,</l>
+                        <l n="295">Bien ils en revivent ;</l>
+                        <l n="296">Et plus d'une personne</l>
+                        <l n="297">A de chaque côté un faux téton,</l>
+                        <l n="298">Et je serais bien polissonne,</l>
+                        <l n="299">J'ôterais avant mes faux nennets de coton,</l>
+                        <l n="300">Et je tairais ma langue de cochon.</l>
+                        <l n="301">Il y en a qui ont des fausses tournures,</l>
+                        <l n="302">Et des faux nennets,</l>
+                        <l n="303">Faits avec des navets ;</l>
+                        <l n="304">De vraies caricatures, </l>
+                        <l n="305">Allant dans des voitures,</l>
+                        <l n="306">Et des peintes figures,</l>
+                        <l n="307">Le tout peintures,</l>
+                        <l n="308">D'après les fausses natures.</l>
+                        <l n="309">L'amitié d'un grand homme</l>
+                        <l n="310">Est du ciel un bienfait ;</l>
+                        <l n="311">Davantage il vous renomme.</l>
+                        <l n="312">C'est plus beau qu'un haut fait,</l>
+                        <l n="313">Il nous élève chez Dieu parfait ;</l>
+                        <l n="314">Le coeur il nous élève,</l>
+                        <l n="315">Dans le séjour de Dieu.</l>
+                        <l n="316">Moi, du génie l'élève,</l>
+                        <l n="317">J'adore Jéhova en ce lieu.</l>
+                        <l n="318">Ma femme n'est pas une salope,</l>
+                        <l n="319">Je suis son admirateur.</l>
+                        <l n="320">Un mâle se maria avec ma mère Hope,</l>
+                        <l n="321">Ce nouveau Polyphonte avec Mérope,</l>
+                        <l n="322">J'oubliais l'auteur Hope.</l>
+                        <note type="L">Bambocheur : Homme, femme de vie déréglée. Populaire.[L]</note>
+                        <l n="323">Et vive le bambocheur !</l>
+                        <l n="324">Et vive le rieur !</l>
+                        <l n="325">Tu es jeune et rieuse,</l>
+                        <l n="326">Euphrosyne aux cheveux d'or,</l>
+                        <l n="327">Tu promettais d'être heureuse</l>
+                        <l n="328">Tu as tenu plus encor,</l>
+                        <l n="329">Tu es aujourd'hui belle comme un trésor.</l>
+                        <l n="330">Je ne suis pas tartare,</l>
+                        <l n="331">Jamais elle se prépare</l>
+                        <l n="332">À aller avec des jeunes gens ;</l>
+                        <l n="333">Sa beauté pour moi par elle se pare.</l>
+                        <l n="334">Ma passion se déclare,</l>
+                        <l n="335">Dans mes perdus moments ;</l>
+                        <l n="336">Je n'aime pas le partage,</l>
+                        <l n="337">En mariage d'un tiers,</l>
+                        <l n="338">Et qu'il ne partage.</l>
+                        <l n="339">J'aime les coeurs fiers.</l>
+                        <l n="340">Je vis l'aurore du Guide,</l>
+                        <note type="C">Le temple de Gnide st un petit roman publié par Montesqieu en 1724. </note>
+                        <l n="341">Dans ton temple_de_Gnide, </l>
+                        <l n="342">L'amour m'y guide, </l>
+                        <l n="343">Pour y recevoir de tes appas</l>
+                        <l n="344">L'amoureux trépas,</l>
+                        <l n="345">Sur d'Euphrosyne les bras.</l>
+                        <l n="346">Vois de grâce,</l>
+                        <l n="347">Je cueille cet arlequinier,</l>
+                        <l n="348">Que rien n'efface</l>
+                        <l n="349">Le chant du nautonier.</l>
+                        <l n="350">Tu as deux pommes_d_apis sur chaque joue :</l>
+                        <l n="351">Ma chaîne je secoue,</l>
+                        <l n="352">Et mon amour j'avoue ;</l>
+                        <l n="353">Et, beau de sublimité,</l>
+                        <l n="354">Je n'aime pas la boue,</l>
+                        <l n="355">De la vieille liberté</l>
+                        <l n="356">Je préfère la générosité ;</l>
+                        <l n="357">Je n'aime pas la chaîne,</l>
+                        <l n="358">Je suis comme le lion,</l>
+                        <l n="359">Jamais on m'enchaîne ;</l>
+                        <l n="360">Au bagne de Stambol je me déchaîne,</l>
+                        <l n="361">Je suis un Grec qui aime la superstition ;</l>
+                        <l n="362">Je suis dans un bastion,</l>
+                        <l n="363">Je suis un nouveau Scipion ;</l>
+                        <l n="364">Et, par Henri_quatre,</l>
+                        <l n="365">Il fut créé de Nantes l'édit ;</l>
+                        <note type="L">Faire le diable, le diable à quatre, faire grand bruit, grand tumulte, se donner beaucoup de mouvement pour une chose. [L]</note>
+                        <l n="366">Ce vrai diable_à_quatre</l>
+                        <l n="367">Fut pieux comme Jésus-Christ.</l>
+                        <l n="368">Le roi Louis_quatorze,</l>
+                        <l n="369">Surnommé le Grand,</l>
+                        <l n="370">Grand comme Sforze,</l>
+                        <l n="371">Et chassa le brigand,</l>
+                        <l n="372">Au passage des reins dompta l'Allemand.</l>
+                        <l n="373">À l'amour ils sont sensibles,</l>
+                        <l n="374">Et jamais insensibles,</l>
+                        <l n="375">Les vieux sont aux Invalides ;</l>
+                        <l n="376">Et, avec leurs lauriers,</l>
+                        <l n="377">Ce sont les intrépides</l>
+                        <l n="378">Que ces vieux inflexibles,</l>
+                        <l n="379">Dans leurs courses rapides,</l>
+                        <l n="380">Ils virent les Pyramides.</l>
+                        <l n="381">Je chantai Diane_de_Poitiers ;</l>
+                        <l n="382">Ils vivent de la poudre,</l>
+                        <l n="383">Sous leurs étendards, </l>
+                        <l n="384">De là mitraille envoyèrent la foudre ;</l>
+                        <l n="385">Dans des guerres les hasards,</l>
+                        <l n="386">Us plongèrent leurs français dards ;</l>
+                        <l n="387">Et il faut que j'atteigne,</l>
+                        <note type="L">Haytagan : vraisemblablement Yatagan sabre courbé tuilisée par les turcs. </note>
+                        <l n="388">Et avec ce haytagan,</l>
+                        <l n="389">Et que je lui enseigne</l>
+                        <l n="390">Que je ne suis pas une teigne,</l>
+                        <l n="391">Qu'il doit mourir de ma main ce tyran,</l>
+                        <l n="392">Appelé le Sultan ;</l>
+                        <note type="L">Alcoran : Le Coran.</note>
+                        <l n="393">Mais je lis l'Alcoran ;</l>
+                        <l n="394">Mais je suis Musulman :</l>
+                        <l n="395">Il faut qu'il meure.</l>
+                        <l n="396">La vérité, qu'importe d'où elle sort.</l>
+                        <l n="397">Ne réveillez pas le chat qui dort ;</l>
+                        <l n="398">Que je rie, que je pleure,</l>
+                        <l n="399">Au Sultan je donnerai la mort.</l>
+                        <l n="400">Et Euphrosyne je l'aime fort,</l>
+                        <l n="401">Et je n'ai pas tort ;</l>
+                        <l n="402">Et c'est au beau Capitole, </l>
+                        <l n="403">Et que sont suspendus</l>
+                        <l n="404">Les dépouilles des ennemis vaincus,</l>
+                        <l n="405">Que sur eux on immole.</l>
+                        <l n="406">Les lauriers y sont pendus.</l>
+                        <l n="407">Les dépouilles de Romulus,</l>
+                        <l n="408">Les dépouilles de Dullius,</l>
+                        <l n="409">Celles prises sur Brennus ;</l>
+                        <l n="410">À Rome je n'y vois que des vertus, </l>
+                        <l n="411">On vient de les y suspendre,</l>
+                        <l n="412">Les couronnes de chêne de Scipion,</l>
+                        <l n="413">Et de bien les y pendre.</l>
+                        <l n="414">Scipion, il mourut du poison.</l>
+                        <l n="415">Elles y sont complètes leurs armures,</l>
+                        <l n="416">Et toutes de bel acier,</l>
+                        <l n="417">Pour les grandes aventures,</l>
+                        <l n="418">Avec leur bouclier,</l>
+                        <l n="419">Leurs armures y sont complètes ;</l>
+                        <l n="420">Dans ce sol poudreux,</l>
+                        <l n="421">Fait pour les conquêtes,</l>
+                        <l n="422">Ils y vont au combat comme à des fêtes ;</l>
+                        <l n="423">Le Romain devient ambitieux,</l>
+                        <l n="424">Brennus au Capitole s'avance,</l>
+                        <l n="425">Ils y vont sous ses ordres les Gaulois,</l>
+                        <l n="426">Et, avec sa forte lance,</l>
+                        <l n="427">Pour donner aux Romains des lois.</l>
+                        <l n="428">Sans du Capitole les oies,</l>
+                        <l n="429">Le Gaulois entrait dans Rome les murs ;</l>
+                        <l n="430">Et sans les grandes joies,</l>
+                        <l n="431">Dont ils étaient les proies,</l>
+                        <l n="432">Rome souffrait des maux durs.</l>
+                        <note type="L">Gracques : « Gracques » est le nom donné à deux frères et hommes d'État romains, Tiberius Gracchus et Caius Gracchus, connus pour leur tentative infructueuse de réformer le système social romain durant la deuxième moitié du IIe siècle av. J.-C. [WIKIPEDIA] </note>
+                        <l n="433">Des Gracques la mère,</l>
+                        <l n="434">Qui par Scipion furent tués,</l>
+                        <l n="435">Que toujours je vénère,</l>
+                        <l n="436">Ne furent plus adorés,</l>
+                        <l n="437">Jamais mère par ses enfants</l>
+                        <l n="438">À une mère jamais rien ils n'auraient refusé.</l>
+                        <l n="439">Une matrone visita leur mère en larmes,</l>
+                        <l n="440">La matrone lui demanda si elle portait des diamants,</l>
+                        <l n="441">La mère lui dit : Rendez-moi les armes.</l>
+                        <l n="442">Voici mes seuls bijoux, mes enfants.</l>
+                        <l n="443">Chez les Volsques il se retire,</l>
+                        <l n="444">Coriolan le bilieux ;</l>
+                        <l n="445">Il sent toute son ire,</l>
+                        <l n="446">Car il n'est pas vieux.</l>
+                        <l n="447">Près de ce nouvel Achille,</l>
+                        <l n="448">De Rome y venait le sénat ;</l>
+                        <l n="449">Sa mère y vient, sa bonté pétille :</l>
+                        <l n="450">Son intérieur il combat,</l>
+                        <l n="451">Dans les bras de sa mère il se débat.</l>
+                        <l n="452">Il veut le roi_des_Etrusques,</l>
+                        <l n="453">Et Mutius_Scévola</l>
+                        <l n="454">Veut tuer ce roi des brusques :</l>
+                        <l n="455">Il est courageux comme Attila ;</l>
+                        <l n="456">C'est le premier ministre,</l>
+                        <l n="457">Que pour l'instant il tuait.</l>
+                        <l n="458">Quel projet sinistre, </l>
+                        <l n="459">Pour un jeune cuistre !</l>
+                        <l n="460">Mutius_Scévola se trompait,</l>
+                        <l n="461">Monsieur Cervelas son bras brûlait.</l>
+                        <l n="462">Cinéas nommé Rome,</l>
+                        <l n="463">Appelle le sénat une assemblée de Dieux,</l>
+                        <l n="464">Où l'on y respire l'arôme.</l>
+                        <l n="465">Et des célestes cieux,</l>
+                        <l n="466">Le peuple romain le nomme une assemblée,</l>
+                        <l n="467">Et toute de rois,</l>
+                        <l n="468">À la terre rassemblée</l>
+                        <l n="469">Et elle dicta ses lois.</l>
+                        <l n="470">Rome fut la maîtresse du monde,</l>
+                        <l n="471">Comme elle fut maîtresse de soi,</l>
+                        <l n="472">Comme je suis maître de moi :</l>
+                        <l n="473">Et chacun sait pourquoi,</l>
+                        <l n="474">En liberté Rome fut féconde.</l>
+                        <l n="475">Ne produisit pas d'animal immonde :</l>
+                        <l n="476">Du monde elle fut la maîtresse,</l>
+                        <l n="477">Et eut la gentillesse</l>
+                        <l n="478">Et tout-à-fait, sur la fin,</l>
+                        <note type="L">Le dieu du Permesse : Apollon. [L]</note>
+                        <l n="479">Adora le dieu du Permesse,</l>
+                        <l n="480">Fut aimable à son déclin,</l>
+                        <l n="481">Comme celui qui vient de naître,</l>
+                        <l n="482">Et je suis comme l'enfant,</l>
+                        <l n="483">Et qui vient de paraître ;</l>
+                        <l n="484">Je suis plus innocent,</l>
+                        <l n="485">Plus que l'enfant qui tète :</l>
+                        <l n="486">Et le tout petit,</l>
+                        <l n="487">Qui sur un sein se jette.</l>
+                        <l n="488">Je suis plus innocent que le conscrit,</l>
+                        <l n="489">Plus qu'un tambour-major j'ai de l'esprit :</l>
+                        <l n="490">Jamais je ne trompe</l>
+                        <l n="491">Le beau sexe féminin, </l>
+                        <l n="492">J'aime sa riche pompe ;</l>
+                        <l n="493">Du malaise je pompe</l>
+                        <l n="494">Dans mon gosier masculin,</l>
+                        <l n="495">Moi innocent, moi incapable</l>
+                        <l n="496">De ne jamais tromper</l>
+                        <l n="497">Ce beau sexe aimable,</l>
+                        <l n="498">Et gentil à croquer.</l>
+                        <l n="499">Je n'ai pas l'air tout-chose,</l>
+                        <l n="500">Et elle a quelque chose,</l>
+                        <l n="501">Mon Euphrosyne, d'aimant ;</l>
+                        <l n="502">Et je lui ravis sa rose : </l>
+                        <l n="503">Elle était belle sa vertu à peine éclose :</l>
+                        <l n="504">Euphrosyne est mon diamant, :</l>
+                        <l n="505">Son amour est de l'aimant ;</l>
+                        <l n="506">Elle est bien candide ,</l>
+                        <l n="507">Belle comme le paon,</l>
+                        <l n="508">Avec d'autres mâles est timide,</l>
+                        <l n="509">Belle comme Sapho, l'amande douce pas amère de Phaon.</l>
+                        <l n="510">Elle n'est pas vilaine,</l>
+                        <l n="511">Ma seule prochaine,</l>
+                        <l n="512">La fille d'Adam,</l>
+                        <l n="513">Ma souveraine,</l>
+                        <l n="514">Ira dans le sein d'Abraham.</l>
+                        <l n="515">Elle aime si je b...,</l>
+                        <l n="516">Si je fais la chose proprement ;</l>
+                        <l n="517">À mon affaire elle commande,</l>
+                        <l n="518">Ne va pas si promptement.</l>
+                        <l n="519">Il faut que je lampe,</l>
+                        <l n="520">Et à bien plein bord,</l>
+                        <l n="521">Et avec ma lampe,</l>
+                        <l n="522">J'entends le parfait accord.</l>
+                        <note type="L">Malvoisie : Vin grec qui est fort doux. [L]</note>
+                        <l n="523">Je bois du Malvoisie,</l>
+                        <l n="524">Et à bien longs flots,</l>
+                        <l n="525">Je chante la courtoisie</l>
+                        <l n="526">De la vieille chevalerie,</l>
+                        <l n="527">Qui des Sarrasins arrête les complots.</l>
+                        <l n="528">Je cueille une anémone,</l>
+                        <l n="529">Chez le commandeur des crayons ;</l>
+                        <l n="530">Euphrosyne est ma madone ;</l>
+                        <l n="531">Je mange des saucissons,</l>
+                        <l n="532">Du voisin les lardons.</l>
+                        <l n="533">Ils retentissent les clairons ,</l>
+                        <l n="534">Et je vois des caméléons.</l>
+                        <l n="535">Mahomet est son prophète,</l>
+                        <l n="536">Et Dieu seul est grand ;</l>
+                        <l n="537">Son Alcoran le fit poète.</l>
+                        <l n="538">Mahomet est un brigand,</l>
+                        <l n="539">Ce fils de chameaux le marchand.</l>
+                        <l n="540">Je n'aime pas la femme vieille,</l>
+                        <l n="541">Et par la vieillesse courbée,</l>
+                        <l n="542">Jadis une jeune merveille,</l>
+                        <l n="543">Mais jadis à la peau vermeille ;</l>
+                        <l n="544">Mais on joue de la vieille.</l>
+                        <l n="545">De fond en comble elle est ridée.</l>
+                        <l n="546">La mode est du caprice,</l>
+                        <l n="547">Et l'unique enfant,</l>
+                        <l n="548">C'est pour la beauté un vrai délice, </l>
+                        <l n="549">Et jamais constant,</l>
+                        <l n="550">Et toujours inconstant.</l>
+                        <l n="551">Il y a plus eunuque</l>
+                        <l n="552">Dans le grand sérail ;</l>
+                        <l n="553">Ils portent perruque,</l>
+                        <l n="554">Jeune ou vieux caduque ;</l>
+                        <l n="555">Ils vivent dans un carous en sérail,</l>
+                        <l n="556">On leur coupa leurs affaires,</l>
+                        <l n="557">Ils sont dans un harem,</l>
+                        <l n="558">Où ils y vont ces pachas téméraires,</l>
+                        <l n="559">Y aiment les retraites peu claires.</l>
+                        <l n="560">Je préfère les tulipes de Harlem.</l>
+                        <l n="561">Il y a des pachas à trois queues,</l>
+                        <l n="562">C'est commode quand on veut en changer,</l>
+                        <l n="563">Et vieux ils n'ont plus de queues.</l>
+                        <l n="564">Vieux, la femme vient vous abandonner.</l>
+                        <l n="565">Je cueille une hyacinthe,</l>
+                        <l n="566">Et une gueule de loup,</l>
+                        <l n="567">Et dans cette enceinte,</l>
+                        <l n="568">Et j'y tue un vieux loup.</l>
+                        <l n="569">La liberté est une chimère,</l>
+                        <l n="570">Je ne lui fais plus les doux yeux,</l>
+                        <l n="571">Tu n'es plus mon amie très chère,</l>
+                        <l n="572">Il faut de la vertu trop sévère ;</l>
+                        <l n="573">Je n'en suis plus amoureux.</l>
+                        <l n="574">La liberté est une farceuse,</l>
+                        <l n="575">Tu n'as plus rien pour moi de charmant.</l>
+                        <l n="576">La liberté est une gueuse.</l>
+                        <l n="577">Je préfère Euphrosyne belle,</l>
+                        <l n="578">Pas bête à se mettre à genoux devant.</l>
+                    </sp>
+</div>
+<div type="scene" n="2">
+                    <head>SCÈNE II.</head>
+<stage type="decor/locatop,">Les bords de la mer dans l'île de Scio, Alexis à cheval, Anastase à pied, Euphrosyne en dernier.</stage>
+<sp who="#anastase">
+                        <speaker>ANASTASE.</speaker>
+                        <p n="1">
+	<s n="1">Un jeune et bel étranger, un mâle à cheval, vient de m'éclabousser mon costume tout neuf, et grec, sorti des mains d'un tailleur, artiste habile, qui voit le jour aujourd'hui, pour la première fois, et cela juste au beau milieu du ruisseau, dans l'île_de_Scio, ma ville natale. </s>
+	<s n="2">Je jure d'en tirer vengeance, de couvrir tout son habit de sang ; je bouillonne de la rage, comme un bouillon de poulet, non pas de poulet en prose, ou en vers, pour prendre tous les coeurs de toutes les pelles, ou comme un boulet de viaux.</s>
+</p>
+                        <p n="2">
+	<s n="1">Il n'est jamais rien de tel, comme le grand Guillaume_un_Tel, et rien d'aussi supérieur pour captiver les dames, pour plaire au jeu de dames, pour emporter d'assaut la place invisible du trou Madame, que les tames aient été, aient tétées pucelles, autant et surtout aussi longtemps, que Jeanne d'Arc, ou actrices, comme la comtesse de Miel, ma mère, qui disait un jour qu'elle voulait faire oublier qu'elle l'avait jamais été, actrice ou grisette, ou une folle de corps et d'âme, et les femmes , et de toute espèce, et de tout calibre, et d'un mauvais naturel, et d'un beau, et d'un bon naturel ; je ne connais jamais pas de femme plus naturelle que ma légitime moitié, mon Euphrosyne, et de plus pelle.</s>
+</p>
+                        <p n="3">
+	<s n="1">Les vers l'ont toujours emporté, et de tout temps, sur la prose : une missive en vers tournés avec grâce, aisance et facilité , a toujours triomphé, sans cesse, de toutes les âmes féminines, même les plus rebelles et aussi les plus scrupuleuses sur les sentiments. </s>
+	<s n="2">Quel est ce mauvais génie qui s'avance vers moi,  et que je ne connais pas ? </s>
+	<s n="3">Mais il fait sa prière habituelle à la divinité. </s>
+	<s n="4">Je t'accorde cinq minutes pour prier le Dieu des armées ; après cela, tu mourras avec mon poignard : je disais bien que mon poignard me servirait, et je regarde ma montre. </s>
+	<s n="5">Les cinq minutes sont écoulées, tu meurs avec mon poignard.</s>
+</p>
+                    </sp>
+<sp who="#alexis">
+                        <speaker>ALEXIS.</speaker>
+                        <p n="4">
+	<s n="1">Je suis ton, ton étranger, je meurs. </s>
+	<s n="2">Euphrosyne court, paraît mon poux, d'époux, malheureux Anastase, meurtrier, tu as tué ton fils, ton Alexis, Alexis, l'âme d'Alexis vient de rejoindre Dieu. </s>
+	<s n="2">Son âme était pure de souillure, Dieu en fera un ange. </s>
+	<s n="3">Ainsi soit-il...</s>
+</p>
+                    </sp>
+</div>
+<div type="scene" n="3">
+                    <head>SCÈNE III.</head>
+<stage>Le port de Scio, toute la Flotte Turque, toute la Flotte Grecque, combattant dans la mer. Le commandant des Crayons commande toute la flotte turque , Anastase, toute la flotte grecque.</stage>
+<sp who="#anastase">
+                        <speaker>ANASTASE chante avec toute la flotte grecque la Muette de Portici, sur l'air : Amour sacré de la Patrie.</speaker>
+                        <l n="579">Compagnons, à l'abordage,</l>
+                        <l n="580">Allons tous de bâbord,</l>
+                        <l n="581">Brisons ce lâche couillon de servage,</l>
+                        <l n="582">Nous ne sommes plus en sevrage ;</l>
+                        <l n="583">Allons tous de tribord,</l>
+                        <l n="584">Sortez ces caronades,</l>
+                        <l n="585">Allons, chers camarades,</l>
+                        <l n="586">Vous n'êtes plus malades,</l>
+                        <l n="587">Vous qui avez le mal de mer ;</l>
+                        <l n="588">Aux Turcs les fusillades,</l>
+                        <l n="589">Répondez par vos canonnades ;</l>
+                        <l n="590">Paraissez, et mourez dans l'océan amer.</l>
+                        <l n="591">Il faut armer le grec peuple,</l>
+                        <l n="592">D'armes il faut le couvrir ;</l>
+                        <l n="593">Que l'empire turc il dépeuple,</l>
+                        <l n="594">Qu'il sache vaincre, ou mourir,</l>
+                        <l n="595">De la Grèce ma patrie,</l>
+                        <l n="596">Et amour sacré,</l>
+                        <l n="597">Beau vallon de l'Helvétie,</l>
+                        <l n="598">Tu es un séjour consacré.</l>
+                        <l n="599">Et nation grecque,</l>
+                        <l n="600">Peuple toujours endurci,</l>
+                        <l n="601">Et tu étais presque</l>
+                        <l n="602">Par la paresse ramolli ;</l>
+                        <l n="603">Mais Grec, tu t'es rajeuni.</l>
+                        <l n="604">Et prends les armes ,</l>
+                        <l n="605">Et vole aux combats,</l>
+                        <l n="606">Des musulmans rois les alarmes,</l>
+                        <l n="607">Contre eux tu te bats.</l>
+                        <l n="608">Il faut que tu t'endurcisses,</l>
+                        <l n="609">Dans les grands périls,</l>
+                        <l n="610">Que tu domptes, ou que tu périsses,</l>
+                        <l n="611">Sous les turcs fusils</l>
+                        <l n="612">Arrange ces câbles,</l>
+                        <l n="613">Et dans cet instant,</l>
+                        <l n="614">Du rhum il faut que tu sables,</l>
+                        <l n="615">Pour te rendre conquérant.</l>
+                        <l n="616">Il faut que l'on me baisse,</l>
+                        <l n="617">Et ce mât_d_artimon,</l>
+                        <l n="618">Encore que l'on me rabaisse</l>
+                        <l n="619">Et ce beau ponton,</l>
+                        <l n="620">Et puisque l'on m'arrange</l>
+                        <l n="621">Et ce mât de perroquet,</l>
+                        <l n="622">Et que bien l'on me range</l>
+                        <l n="623">Pour mon dîner ce brochet,</l>
+                        <l n="624">Et avancez-moi ce bidet.</l>
+                        <l n="625">Maintenant que l'on me lève,</l>
+                        <l n="626">Et ce mât_de_beaupré,</l>
+                        <l n="627">Et qu'on le relève,</l>
+                        <l n="628">Et avec impétuosité.</l>
+                        <l n="629">Ils sont à moi ces navires,</l>
+                        <l n="630">Avec leurs trois mâts ;</l>
+                        <l n="631">Mais il faut des rires,</l>
+                        <l n="632">Mais il faut des sourires,</l>
+                        <l n="633">En prolongeant nos délires,</l>
+                        <l n="634">Et manger des rats,</l>
+                        <l n="635">Et boire des chats.</l>
+                        <l n="636">Et chantons la Vestale,</l>
+                        <l n="637">Qui n'aime pas tout ce qui est mou,</l>
+                        <l n="638">Et sa figure originale ;</l>
+                        <l n="639">Je ne suis pas un sapajou.</l>
+                        <l n="640">Elle aime tout ce qui est raide,</l>
+                        <l n="641">N'aime pas pour cela les Goths,</l>
+                        <l n="642">Et ni la faible Mède,</l>
+                        <l n="643">Et non plus les Wisigoths.</l>
+                        <l n="644">Mon intonation est argentine,</l>
+                        <l n="645">Elle est aimable ma voix,</l>
+                        <l n="646">Et jolie la figure de Christine,</l>
+                        <l n="647">Et celle de Françoise_de_Foix,</l>
+                        <l n="648">Et celle de Godefroy.</l>
+                        <l n="649">Je ne suis pas un grand bonace,</l>
+                        <l n="650">Ni un jeune déhonté,</l>
+                        <l n="651">Ni l'air tout cocasse,</l>
+                        <l n="652">Ni un jeune dépravé,</l>
+                        <l n="653">Ni un jeune débauché.</l>
+                        <l n="654">Je ne suis pas une grande_gigue,</l>
+                        <l n="655">Je n'ai pas [l'air] tout goguenard,</l>
+                        <l n="656">Et je bois cette figue.</l>
+                        <l n="657">Je serais un vieux grognard,</l>
+                        <l n="658">Je ne suis pas une grande gigasse,</l>
+                        <l n="659">Et oui, morbleu, </l>
+                        <l n="660">Jamais je ne jacasse, </l>
+                        <l n="661">Et avec une jacasse,</l>
+                        <l n="662">Et oui, ventrebleu.</l>
+                    </sp>
+<sp who="#anastase">
+                        <speaker>ANASTASE.</speaker>
+                        <p n="1">
+	<s n="1">Je te tue au coeur, avec mon fusil, commandant des Crayons.</s>
+</p>
+                    </sp>
+<sp who="#toute-la-flotte-tourque">
+                        <speaker>TOUTE LA FLOTTE TOURQUE.</speaker>
+                        <p n="2">
+	<s n="1">On nous coule au fond de la mer.</s>
+</p>
+                    </sp>
+<sp who="#le-commandant-des-crayons">
+                        <speaker>LE COMMANDANT DES CRAYONS.</speaker>
+                        <p n="3">
+	<s n="1">Je meurs, tué par la main d'Anastase.</s>
+</p>
+                    </sp>
+</div>
+</div>
+</body>
+</text>
+</TEI>

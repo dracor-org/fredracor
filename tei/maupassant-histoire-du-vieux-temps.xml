@@ -1,0 +1,585 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre002106" type="dracor">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Histoire du Vieux Temps</title>
+                <title type="sub">Interprétée pour la première fois, sur le troisième Théâtre-Français - Ballande, directeur- le 19 février 1879, et reprise à la Comédie-Française, le 2 mars 1899.</title>
+                <author>
+      <idno type="wikidata">Q9327</idno>
+      <persName>
+        <forename>Guy</forename>
+        <nameLink>de</nameLink>
+        <surname>Maupassant</surname>
+      </persName>
+      <!--ISNI not found in Wikidata-->
+      <idno type="isni">0000000121258201</idno>
+    </author><!--Guy de MAUPASSANT (1850-1893)-->
+            </titleStmt>
+            <publicationStmt>
+                <publisher xml:id="dracor">DraCor</publisher>
+                <idno type="URL">https://dracor.org</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="digitalSource">
+                    <ref target="http://theatre-classique.fr/pages/documents/MAUPASSANT_HISTOIREDUVIEUXTEMPS.xml">Théâtre Classique</ref>
+                    <availability>
+                        <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+                    </availability>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1910">
+                        <desc/>
+                    </event>
+                </listEvent>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <particDesc>
+                <listPerson>
+                    <person xml:id="le-comte" sex="MALE">
+                        <persName>Le Comte</persName>
+                    </person>
+                    <person xml:id="un-valet" sex="UNKNOWN"><!--WARNING: no castItem found for reference in @who-->
+                        <persName>Un Valet</persName>
+                    </person>
+                    <person xml:id="la-marquise" sex="FEMALE">
+                        <persName>La Marquise</persName>
+                    </person>
+                </listPerson>
+            </particDesc>
+            <textClass>
+                <keywords scheme="http://theatre-classique.fr"> <!--extracted from "genre" and "type" elements-->
+                    <term>Comédie</term>
+                    <term>vers</term>
+                </keywords>
+                <classCode scheme="http://www.wikidata.org/entity/">Q40831</classCode>
+            </textClass>
+        </profileDesc>
+        <revisionDesc>
+            <listChange>
+                <change when="2020-12-04">(mg) file conversion from source</change>
+            </listChange>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:lang="fr">
+<front>
+	<docTitle>
+		<titlePart type="main">HISTOIRE DU VIEUX TEMPS</titlePart>		<titlePart type="sub">Interprétée pour la première fois, sur le troisième Théâtre-Français - Ballande, directeur- le 19 février 1879, et reprise à la Comédie-Française, le 2 mars 1899.</titlePart>
+	</docTitle>
+	<docDate when="1910">M DCCCCX Tous droits réservés</docDate>
+	 
+	<!--<docImprint>-->
+            <docImprint>À PARIS, LOUIS CONARD, LIBRAIRE-ÉDITEUR, 17, BOUELVARD DE LA MADELEINE, 17.</docImprint><!--</docImprint>-->
+	<div type="dedicace">
+                <opener>
+                    <salute>A MADAME CAROLINE COMMANVILLE</salute>
+                </opener>
+		<head>Madame,</head>
+		<p>Je vous ai offert, alors que vous seule la connaissiez, cette toute petite pièce qu'on devrait appeler plus simplement « dialogue ». Maintenant quelle a été jouée devant le public et applaudie par quelques amis, permettez-moi de vous la dédier.</p>
+		<p>C'est ma première oeuvre dramatique. Elle vous appartient de toute façon, car après avoir été la compagne de mon enfance, vous êtes devenue une amie charmante et sérieuse ; et, comme pour nous rapprocher encore, une affection commune, celle de votre oncle que j'aime tant, nous a, pour ainsi dire, faits de la même famille.</p>
+		<p>Veuillez donc agréer, Madame, l'hommage de ces quelques vers comme témoignage des sentiments très dévoués, respectueux et fraternels de votre ami bien sincère et ancien camarade.</p>
+		<signed>GUY DE MAUPASSANT.</signed>
+		<dateline>Paris, le 23 février 1879.</dateline>
+	</div>
+	<div type="preface">
+		<p>Je ne publierai point cette fréle comédie sans adresser mes bien vifs remerciements à l'homme éclairé et bienveillant qui l'a accueillie et aux artistes de talent qui l'ontfait applaudir.</p>
+		<p>Sans M. Ballande, qui ouvre si généreusement son théâtre aux inconnus repoussés ailleurs, elle n'aurait peut-être jamais été jouée. Sans Mme Daudoird, si fine comédienne, si attendrie et si charmante dans le rôle de la vieille marquise, et sans M. Leloir, qui porte avec tant de dignité les cheveux blancs du comte, personne ne l'eût, sans doute, remarquée.</p>
+		<p>Le succès, grâce à eux, a dépassé mes espérances : aussi je veux écrire leurs noms à la première page pour les assurer de ma profonde reconnaissance.</p>
+		<signed>GUY DE MAUPASSANT.</signed>
+		<dateline>Paris, le 23 février 1879.</dateline>
+	</div>
+	<castList>
+                <head>PERSONNAGES.</head>
+		<castItem>
+                    <role corresp="#le-comte">LE COMTE</role>, M. LELOIR (1879 3e Théâtre-Français.), M. LELOIR (1899 Comédie-Française.).</castItem>
+		<castItem>
+                    <role corresp="#la-marquise">LA MARQUISE</role>, Mme DAUDOIRD (1879 3e Théâtre-Français.). Mme PIERSON (1899 Comédie-Française.).</castItem>
+	</castList>
+	<!--TODO: usage of set in correct place but with unknown attributes <set location="Paris" country="France" periode="XIXème" gps=""/>-->
+	<note>Texte tiré de "OEuvres complètes de Guy de Maupassant. Théâtre".- Paris, Louis Conard, libraire-éditeur, 1910. pp 25-43.</note>
+</front>
+<body>
+<div type="acte" n="1">
+                <head>HISROIRE DU VIEUX TEMPS</head>
+<div type="scene" n="1">
+<stage type="decor/costume">Un salon. - Portes au fond et à droite. - Madame Destournelles, habillée en bergère Watteau, arrange sa coiffure devant la glace.</stage>
+<sp who="#le-comte">
+                        <speaker>LE COMTE.</speaker>
+                        <l n="1" part="I">Bonsoir, Marquise.</l>
+                        <note type="C">À la Comédie-Française, la mise en scène a été modifiée ainsi : Chambre Louis XV. Vieux portraits pendus aux murs. Grand feu dans la cheminée. On est en hiver. La marquise regarde tomber la neige par la fenêtre au fond, puis elle se dirige vers son clavecin et joue un vieil air. Entre le comte.</note>
+                        <stage type="decor/sit">Chambre Louis XV. - Grand feu dans la cheminée. - On est en hiver. La vieille marquise est dans son fauteuil, un livre sur les genoux ; elle parait s'ennuyer.</stage>
+                    </sp>
+<sp who="#un-valet">
+                        <speaker>UN VALET, annonçant.</speaker>
+                        <note type="C">(La suite sans modifications.)</note>
+                        <l n="1" part="F">« Monsieur le comte. »</l>
+                    </sp>
+<sp who="#la-marquise">
+                        <speaker>LA MARQUISE.</speaker>
+                        <l n="1" part="F">Enfin, cher comte, vous voici ;</l>
+                        <l n="2">Vous, pensez donc toujours aux vieux amis, - merci.</l>
+                        <l n="3">Je vous attendais presque avec inquiétude ;</l>
+                        <l n="4">De vous voir chaque jour on a pris l'habitude ;</l>
+                        <l n="5">Puis, je ne sais pourquoi, je suis triste ce soir.</l>
+                        <l n="6">Venez, auprès du feu nous allons nous asseoir</l>
+                        <l n="7" part="I">Et causer.</l>
+                    </sp>
+<sp who="#le-comte">
+                        <speaker>LE COMTE, s'asseyant, après lui avoir baisé la main.</speaker>
+                        <l n="7" part="F">Moi, je suis tout triste aussi, marquise,</l>
+                        <l n="8">Et, lorsqu'on se fait vieux, cela démoralise.</l>
+                        <l n="9">Les jeunes ont au coeur cargaison de gaîté ;</l>
+                        <l n="10">Un nuage en leur ciel est bien vite emporté,</l>
+                        <l n="11">Et toujours tant de buts, tant d'amours à poursuivre !</l>
+                        <l n="12">Nous autres, il nous faut de la gaîté pour vivre ;</l>
+                        <l n="13">La tristesse nous tue, elle s'attache à nous</l>
+                        <l n="14">Comme la mousse à l'arbre épuisé. Voyez-vous,</l>
+                        <l n="15">Contre ce mal terrible il faut se défendre.</l>
+                        <l n="16">Et puis, tantôt, d'Armont est venu me surprendre ;</l>
+                        <l n="17">Nous avons remué la cendre des vieux jours,</l>
+                        <l n="18">Parlé des vieux amis et des vieilles amours ;</l>
+                        <l n="19">Et, depuis ce moment, comme une ombre incertaine,</l>
+                        <l n="20">Je revois s'agiter ma jeunesse lointaine.</l>
+                        <l n="21">Aussi je suis venu, tout triste et tout blessé,</l>
+                        <l n="22">M'asseoir auprès de vous, et parler du passé.</l>
+                    </sp>
+<sp who="#la-marquise">
+                        <speaker>LA MARQUISE.</speaker>
+                        <l n="23">Moi, depuis le matin, l'horrible froid m'assiège ;</l>
+                        <l n="24">J'entends souffler le vent, je vois tomber la neige.</l>
+                        <l n="25">A notre âge, l'hiver afflige et fait souffrir :</l>
+                        <l n="26">Quand il gèle bien fort on croit qu'on va mourir.</l>
+                        <l n="27">Oui, causons, car un bon souvenir de jeunesse</l>
+                        <l n="28">Ravive par instants notre froide vieillesse.</l>
+                        <l n="29" part="I">C'est un peu de soleil...</l>
+                    </sp>
+<sp who="#le-comte">
+                        <speaker>LE COMTE.</speaker>
+                        <l n="29" part="F">Mais dans un jour d'hiver ;</l>
+                        <l n="30">Mon soleil est bien pâle et mon ciel bien couvert.</l>
+                    </sp>
+<sp who="#la-marquise">
+                        <speaker>LA MARQUISE.</speaker>
+                        <l n="31">Allons, racontez-moi quelque folle équipée.</l>
+                        <l n="32">Vous étiez, dit l'histoire, un grand traîneur_d_épée,</l>
+                        <l n="33">Jadis, monsieur le comte, insolent, beau garçon,</l>
+                        <l n="34">Riche, bon gentilhomme et de fière façon ;</l>
+                        <l n="35">Vous avez fait scandale, et croisé votre lame</l>
+                        <l n="36">Avec plus d'un mari ; car une belle dame,</l>
+                        <l n="37">Un soir que nous causions, m'a raconté, tout bas,</l>
+                        <l n="38">Que tous les coeurs sautaient au seul bruit de vos pas.</l>
+                        <l n="39">Si l'on ne m'a menti, vous avez été page,</l>
+                        <l n="40">Grand coureur de ruelle et faiseur de tapage ;</l>
+                        <l n="41">Et vous avez dormi quatre mois en prison</l>
+                        <l n="42">Pour un certain manant pendu dans sa maison,</l>
+                        <l n="43">Lequel avait, dit-on, femme jeune et jolie.</l>
+                        <l n="44">La femme d'un manant, comte, quelle folie !</l>
+                        <l n="45">Quatre mois en prison pour cela ! C'eût été</l>
+                        <l n="46">Dame de haute race et de grande beauté,</l>
+                        <l n="47">Soit... - Voyons, trouvez-moi quelque galante histoire</l>
+                        <l n="48">De grande dame ; amour romanesque, et l'armoire</l>
+                        <l n="49">Classique où le mari, dans ses retours subits,</l>
+                        <l n="50">Surprend l'amant transi parmi les vieux habits.</l>
+                    </sp>
+<sp who="#le-comte">
+                        <speaker>LE COMTE.</speaker>
+                        <l n="51">Et pourquoi donc toujours, toujours la grande dame ?</l>
+                        <l n="52">Les autres, cependant, plaisent aussi : la femme</l>
+                        <l n="53">Est faite pour charmer, qu'elle soit noble ou non.</l>
+                        <l n="54">La grâce est sans aïeux et la beauté sans nom.</l>
+                    </sp>
+<sp who="#la-marquise">
+                        <speaker>LA MARQUISE.</speaker>
+                        <l n="55">Merci ! -Je ne veux point de vos amours banales.</l>
+                        <l n="56">Vous avez autre chose au fond de vos annales,</l>
+                        <l n="57">Cher comte, et maintenant, je vous écoute.- Allez !</l>
+                    </sp>
+<sp who="#le-comte">
+                        <speaker>LE COMTE.</speaker>
+                        <l n="58">Il faut vous obéir, puisque vous le voulez.</l>
+                        <l n="59">Ah ! certes, le proverbe est bien vrai, sur mon âme,</l>
+                        <l n="60">Qui prétend que Dieu veut ce que veut une femme.</l>
+                        <l n="61">Quand je vins à la Cour j'étais sentimental ;</l>
+                        <l n="62">J'ouvris bientôt les yeux ; le réveil fut brutal</l>
+                        <l n="63">Par exemple. J'aimai, j'aimai la toute belle</l>
+                        <l n="64">Comtesse_de_Paulé. Je la croyais fidèle.</l>
+                        <l n="65">Je la surpris, un soir, aux bras d'un autre amant ;</l>
+                        <l n="66">J'en eus le coeur brisé, marquise, et sottement</l>
+                        <l n="67">Je la pleurai deux mois ! Mais la Cour et la Ville</l>
+                        <l n="68">Ont bien ri. Cette engeance est envieuse et vile,</l>
+                        <l n="69">Siffle les malheureux, applaudit au succès ;</l>
+                        <l n="70">J'étais trompé, j'avais donc perdu mon procès.</l>
+                        <l n="71">Pourtant, bientôt après, j'eus une autre maîtresse ;</l>
+                        <l n="72">Mais nous logions encore à deux dans sa tendresse.</l>
+                        <l n="73">L'autre était un poète. Il lui tournait des vers,</l>
+                        <l n="74">L'appelait fleur, étoile, astre de l'univers,</l>
+                        <l n="75">Et je ne sais quels noms. - Je provoquai le drôle ;</l>
+                        <l n="76">C'était un bel esprit ; il resta dans son rôle ;</l>
+                        <l n="77">Trop lâche pour se battre, il fit un plat sonnet...,</l>
+                        <l n="78">Et l'on en rit encor, me traitant de benêt.</l>
+                        <l n="79">La leçon, cette fois, mit un terme à mes doutes,</l>
+                        <l n="80">Je cessai d'en voir une, et je les aimai toutes.</l>
+                        <l n="81">Or je pris pour devise un dicton très ancien :</l>
+                        <l n="82">« Bien fol est qui s'y fie » - et je m'en trouvai bien.</l>
+                    </sp>
+<sp who="#la-marquise">
+                        <speaker>LA MARQUISE.</speaker>
+                        <l n="83">Mais, autrefois, quand vous déclariez votre flamme,</l>
+                        <l n="84">Et soupiriez aux pieds de quelque belle dame,</l>
+                        <l n="85">L'enveloppant d'amour, de respects et de soins,</l>
+                        <l n="86" part="I">Parliez-vous ainsi ?</l>
+                    </sp>
+<sp who="#le-comte">
+                        <speaker>LE COMTE.</speaker>
+                        <l n="86" part="F">Non ; mais avouez du moins,</l>
+                        <l n="87">Entre nous, que la femme est une enfant gâtée.</l>
+                        <l n="88">On l'a trop adulée, et surtout trop chantée.</l>
+                        <l n="89">Ses flatteurs attitrés, les faiseurs de sonnets,</l>
+                        <l n="90">Lui versant tout le jour, comme des robinets,</l>
+                        <l n="91">Compliments distillés au suc de poésie,</l>
+                        <l n="92">En ont fait un enfant gonflé de fantaisie.</l>
+                        <l n="93">Aime-t-elle du moins ? - Point du tout ; il lui faut,</l>
+                        <l n="94">Non l'amour de vingt ans, et dont le seul défaut</l>
+                        <l n="95">Est d'aimer saintement, comme on aime à cet âge,</l>
+                        <l n="96">Mais un roué ; celui qu'on regarde au passage</l>
+                        <l n="97">Avec étonnement et presque avec respect,</l>
+                        <l n="98">Toute femme s'émeut et tremble à son aspect,</l>
+                        <l n="99">Parce qu'il est, - mérite assurément fort rare, - </l>
+                        <l n="100">Le premier séducteur de France et de Navarre !</l>
+                        <l n="101">Non qu'il soit jeune, non qu'il soit beau, non qu'il ait</l>
+                        <l n="102">De grandes qualités... rien ; mais cet homme plaît</l>
+                        <l n="103">Parce qu'il a vécu. Voilà la chose étrange ;</l>
+                        <l n="104">Et c'est ainsi pourtant que l'on séduit cet ange !</l>
+                        <l n="105">Mais quand un autre vient demander, par hasard,</l>
+                        <l n="106">De quel tribut payer l'aumône d'un regard,</l>
+                        <l n="107">Elle lui rit au nez et demande la lune !</l>
+                        <l n="108">Et, vous le savez bien, je ne parle pas d'une,</l>
+                        <l n="109" part="I">Mais de beaucoup.</l>
+                    </sp>
+<sp who="#la-marquise">
+                        <speaker>LA MARQUISE.</speaker>
+                        <l n="109" part="F">C'est très galant ; encor merci !</l>
+                        <l n="110">A mon tour, à présent, écoutez bien ceci :</l>
+                        <note type="L">Perclus : Qui ne peut exécuter aucun mouvement soit d'un membre, soit de tout le corps. [L]</note>
+                        <l n="111">Un vieux renard perclus, mais de chair fraîche avide,</l>
+                        <l n="112">Rôdait, certaine nuit, triste et le ventre vide ;</l>
+                        <l n="113">Il allait, ruminant ses festins d'autrefois,</l>
+                        <l n="114">La poulette surprise un soir au coin d'un bois,</l>
+                        <l n="115">Et le souple lapin qu'on prenait à la course.</l>
+                        <l n="116">L'âge, de ces douceurs avait tari la source ;</l>
+                        <note type="L">Ingambe : Qui est bien en jambes, léger, dispos, alerte. [L]</note>
+                        <l n="117">On était moins ingambe et l'on jeûnait souvent.</l>
+                        <l n="118">Quand un parfum de chasse apporté par le vent</l>
+                        <l n="119">Le frappe ; un éclair brille en sa vieille prunelle.</l>
+                        <l n="120">Il aperçoit, dormant et la tête sous l'aile,</l>
+                        <l n="121">Quelques jeunes poulets perchés sur un vieux mur.</l>
+                        <l n="122">Mais renard est bien lourd et le chemin peu sûr,</l>
+                        <l n="123">Et malgré son envie, et sa faim, et son jeûne :</l>
+                        <l n="124">« Ils sont trop verts, dit-il, et bons... pour un plus jeune.»</l>
+                    </sp>
+<sp who="#le-comte">
+                        <speaker>LE COMTE.</speaker>
+                        <l n="125">Marquise, c'est méchant, ce que vous dites là ;</l>
+                        <l n="126">Mais je vous répondrai : Samson et Dalila,</l>
+                        <l n="127">Antoine et Cléopâtre, Hercule aux pieds d'Omphale.</l>
+                    </sp>
+<sp who="#la-marquise">
+                        <speaker>LA MARQUISE.</speaker>
+                        <l n="128">Vous avez en amour une triste morale !</l>
+                    </sp>
+<sp who="#le-comte">
+                        <speaker>LE COMTE.</speaker>
+                        <l n="129">Non ; l'homme est comme un fruit que Dieu sépare en deux.</l>
+                        <l n="130">Il marche par le monde ; et, pour qu'il soit heureux,</l>
+                        <l n="131">Il faut qu'il ait trouvé, dans sa course incertaine,</l>
+                        <l n="132">L'autre moitié de lui ; mais le hasard le mène ;</l>
+                        <l n="133">Le hasard est aveugle et seul conduit ses pas ;</l>
+                        <l n="134">Aussi, presque toujours, il ne la trouve pas.</l>
+                        <l n="135">Pourtant, quand d'aventure il la rencontre..., il aime ;</l>
+                        <l n="136">Et vous étiez, je crois, la moitié de moi-même</l>
+                        <l n="137">Que Dieu me destinait et que je cherchais, mais</l>
+                        <l n="138">Je ne vous trouvai pas, et je n'aimai jamais.</l>
+                        <l n="139">Puis voilà qu'aujourd'hui, nos routes terminées,</l>
+                        <l n="140">Le sort unit, trop tard, nos vieilles destinées.</l>
+                    </sp>
+<sp who="#la-marquise">
+                        <speaker>LA MARQUISE.</speaker>
+                        <l n="141">Enfin, cela vaut mieux, mais vous avez péché,</l>
+                        <l n="142">Et je ne vous tiens pas quitte à si bon marché.</l>
+                        <l n="143">Savez-vous, mon cher comte, à quoi je vous compare ?</l>
+                        <l n="144">Votre coeur est fermé comme un logis d'avare :</l>
+                        <l n="145">Vous êtes l'hôte ; quand on vient pour visiter</l>
+                        <l n="146">Vous vous imaginez qu'on va tout emporter,</l>
+                        <l n="147">Et ne montrez aux gens qu'un tas de vieilleries.</l>
+                        <l n="148">Voyons, plus de détours et trêve aux railleries !</l>
+                        <l n="149">Tout avare, en un coin, cache un coffret plein d'or,</l>
+                        <l n="150">Et le coeur le plus pauvre a son petit trésor.</l>
+                        <l n="151">Qu'avez-vous tout au fond ? Portrait de jeune fille</l>
+                        <l n="152">De seize ans, qu'on aima jadis ; légère idylle</l>
+                        <l n="153">Dont on rougit peut-être et qu'on cache avec soin,</l>
+                        <l n="154">N'est-ce pas ? Mais, parfois, plus tard, on a besoin</l>
+                        <l n="155">De venir contempler ces images, laissées</l>
+                        <l n="156">Là-bas, derrière soi ; ces histoires passées</l>
+                        <l n="157">Dont on souffre et pourtant dont on aime souffrir.</l>
+                        <l n="158">On s'enferme tout seul, une nuit, pour ouvrir</l>
+                        <l n="159">Certain vieux livre et son vieux coeur ; comme on regarde</l>
+                        <l n="160">La pauvre fleur donnée un beau soir, et qui garde</l>
+                        <l n="161">La lointaine senteur des printemps d'autrefois !</l>
+                        <l n="162">On écoute, on écoute, et l'on entend sa voix</l>
+                        <l n="163">Par les vieux souvenirs faiblement apportée.</l>
+                        <l n="164">Et l'on baise la fleur, dont l'empreinte est restée</l>
+                        <l n="165">Comme au feuillet du livre à la page du coeur.</l>
+                        <l n="166">Hélas ! Quand la vieillesse apporte la douleur,</l>
+                        <l n="167">Vous embaumez encore nos dernières journées,</l>
+                        <l n="168">Parfums des vieilles fleurs et des jeunes années !</l>
+                    </sp>
+<sp who="#le-comte">
+                        <speaker>LE COMTE.</speaker>
+                        <l n="169">C'est vrai ! Même à l'instant j'ai senti revenir,</l>
+                        <l n="170">Tout au fond de mon coeur, un très vieux souvenir ;</l>
+                        <l n="171">Et je suis prêt à vous le raconter, marquise.</l>
+                        <l n="172">Mais j'exige de vous une égale franchise,</l>
+                        <l n="173">Caprice pour caprice, et récit pour récit ;</l>
+                        <l n="174" part="I">Et vous commencerez.</l>
+                    </sp>
+<sp who="#la-marquise">
+                        <speaker>LA MARQUISE.</speaker>
+                        <l n="174" part="F">Je le veux bien ainsi.</l>
+                        <l n="175">Pourtant mon histoire est un simple enfantillage.</l>
+                        <l n="176">Mais, je ne sais pourquoi, les choses du jeune âge</l>
+                        <l n="177">Prennent, comme le vin, leur force en vieillissant,</l>
+                        <l n="178">Et d'année en année elles vont grandissant.</l>
+                        <l n="179">Vous connaissez beaucoup de ces historiettes :</l>
+                        <l n="180">C'est le premier roman de toutes les fillettes,</l>
+                        <l n="181">Et chaque femme, au moins, en compte deux ou trois ;</l>
+                        <l n="182">Je n'en eus qu'une seule ; et c'est pourquoi, je crois,</l>
+                        <l n="183">Je l'ai gardée au coeur plus vive et plus tenace ;</l>
+                        <l n="184">Et dans ma vie elle a rempli beaucoup de place.</l>
+                        <l n="185">J'étais bien jeune alors, car j'avais dix-huit ans ;</l>
+                        <l n="186">J'avais appris à lire avec les vieux romans ;</l>
+                        <l n="187">J'avais souvent rêvé dans les vieilles allées</l>
+                        <l n="188">Du vieux parc, regardant, le soir, sous les saulées,</l>
+                        <l n="189">Les reflets de la lune, écoutant si le vent</l>
+                        <l n="190">Ne parlait pas d'amour à la branche, et rêvant</l>
+                        <l n="191">A celui que tout bas la jeune fille appelle,</l>
+                        <l n="192">Qu'elle attend, qu'elle croit que Dieu créa pour elle !</l>
+                        <l n="193">Puis voilà que celui que j'avais tant rêvé,</l>
+                        <l n="194">Jeune, fier et charmant, un jour, est arrivé ;</l>
+                        <l n="195">Et je sentis bondir mon coeur de jeune fille.</l>
+                        <l n="196">Je me pris à l'aimer ; il me trouva gentille...</l>
+                        <l n="197">Mon beau jeune homme, hélas ! partit le lendemain ;</l>
+                        <l n="198">Rien de plus : un baiser, un serrement_de_main,</l>
+                        <l n="199">Un regard échangé qu'il oublia bien vite.</l>
+                        <l n="200">Il s'était dit : «Elle est mignonne, la petite.»</l>
+                        <l n="201">Et cela lui sortit du coeur ; mais Dieu défend</l>
+                        <l n="202">De se jouer ainsi de l'amour d'une enfant !</l>
+                        <l n="203">Ah ! vous trouvez la femme insensible ; elle saute</l>
+                        <l n="204">De caprice en caprice ; allez, c'est votre faute.</l>
+                        <l n="205">Elle pourrait aimer, mais vous l'en empêchez ;</l>
+                        <l n="206">Le premier amour qui lui vient, vous l'arrachez !</l>
+                        <l n="207">Pauvre fille ! j'étais bien folle et bien crédule ;</l>
+                        <l n="208">Mais vous allez trouver cela fort ridicule,</l>
+                        <l n="209">Vous qui raillez l'amour... Longtemps je l'attendis !...</l>
+                        <l n="210">Comme il ne revint pas, j'épousai le marquis.</l>
+                        <l n="211">Mais je confesse que j'aurais préféré l'autre !</l>
+                        <l n="212">J'ai mis mon coeur à nu, découvrez-moi le vôtre</l>
+                        <l n="213" part="I">Maintenant.</l>
+                    </sp>
+<sp who="#le-comte">
+                        <speaker>LE COMTE, souriant.</speaker>
+                        <l n="213" part="F">Ainsi, c'est une confession ?</l>
+                    </sp>
+<sp who="#la-marquise">
+                        <speaker>LA MARQUISE.</speaker>
+                        <l n="214">Et vous n'obtiendrez pas mon absolution</l>
+                        <l n="215">Si vous raillez encor, méchant homme insensible.</l>
+                    </sp>
+<sp who="#le-comte">
+                        <speaker>LE COMTE.</speaker>
+                        <l n="216">C'était dans la Bretagne, à l'époque terrible</l>
+                        <l n="217">Qu'on nomme la Terreur. - Partout on se battait,</l>
+                        <note type="L">Jean-Nicolas Stofflet (1753-1796) , général royaliset de la guerre de Vendée. </note>
+                        <l n="218">Moi j'étais Vendéen ; je servais sous Stofflet.</l>
+                        <l n="219">Or, cela dit, ici commence mon histoire.</l>
+                        <l n="220">On venait, ce jour-là, de repasser la Loire.</l>
+                        <l n="221">Nous étions demeurés, postés en partisans,</l>
+                        <l n="222">Quelques braves amis, quelques vieux paysans,</l>
+                        <l n="223">Et moi leur chef, en tout peut-être une centaine,</l>
+                        <l n="224">Cachés dans les buissons qui contournaient la plaine,</l>
+                        <l n="225">Protégeant la retraite et cédant peu à peu.</l>
+                        <l n="226">Nos hommes, à la fin, avaient cessé le feu ;</l>
+                        <l n="227">Et l'on se dispersait, selon notre coutume,</l>
+                        <l n="228">Quand un soldat soudain, un Bleu, qui, je présume,</l>
+                        <l n="229">S'était, grâce aux buissons, avancé jusqu'à nous,</l>
+                        <l n="230">Sauta dans le chemin et me tira deux coups</l>
+                        <l n="231">De pistolet. J'ouvris la tête de ce drôle ;</l>
+                        <l n="232">Mais j'avais, pour ma part, deux balles dans l'épaule.</l>
+                        <l n="233">Tout mon monde était loin. En prudent général,</l>
+                        <l n="234">J'enfonçai l'éperon aux flancs de mon cheval.</l>
+                        <l n="235">Alors, à travers champs, et la tête éperdue,</l>
+                        <l n="236">Comme un fou qui s'enfuit, j'allai, bride abattue ;</l>
+                        <l n="237">Tant qu'enfin, harassé, brisé, n'en pouvant plus,</l>
+                        <l n="238">Je tombai, tout en sang, au revers d'un talus.</l>
+                        <l n="239">Mais bientôt, près de moi, je vis une lumière</l>
+                        <l n="240">Et j'entendis des voix. - C'était une chaumière</l>
+                        <l n="241">Où je heurtai, criant : « Ouvrez, au nom du roi ! »</l>
+                        <l n="242">Et puis, à bout de force et tout raidi de froid,</l>
+                        <l n="243">Je m'affaissai, soudain, en travers de la porte.</l>
+                        <l n="244">Suis-je resté longtemps étendu de la sorte ?</l>
+                        <l n="245">Je ne sais ; mais, alors que je repris mes sens,</l>
+                        <l n="246">J'étais dans un bon lit bien chaud ; de braves gens,</l>
+                        <l n="247">Attendant mon réveil avec inquiétude,</l>
+                        <l n="248">S'empressaient, m'entouraient, pleins de sollicitude ;</l>
+                        <l n="249">Et je vis, au milieu de ces lourdauds Bretons,</l>
+                        <l n="250">Comme un oiseau des bois couvé par des dindons,</l>
+                        <l n="251">Une enfant de seize ans ! ah ! marquise, marquise !</l>
+                        <l n="252">Quelle tête ingénue et quelle grâce exquise !</l>
+                        <l n="253">Comme elle était jolie avec ses cheveux blonds</l>
+                        <l n="254">Sous son petit bonnet, si soyeux et si longs,</l>
+                        <l n="255">Qu'une reine pour eux eût donné sa richesse !</l>
+                        <l n="256">Puis elle avait des pieds et des mains de duchesse ;</l>
+                        <l n="257">Si bien que je doutai très fort de la vertu</l>
+                        <l n="258">De sa grosse maman ; j'aurais pour un fétu</l>
+                        <l n="259">Vendu mes droits d'auteur, à la place du père.</l>
+                        <l n="260">Dieu ! Qu'elle était jolie avec sa mine austère</l>
+                        <l n="261">Et pudique ! - Et durant quatre nuits et trois jours</l>
+                        <l n="262">Elle ne quitta pas mon chevet ; et toujours</l>
+                        <l n="263">Je la voyais auprès de moi, tantôt assise,</l>
+                        <l n="264">Tantôt debout, lisant dans son livre d'église</l>
+                        <l n="265">Et priant, mais pour qui ? - Pour moi, pauvre blessé ? - </l>
+                        <l n="266">Ou pour un autre ? Puis, son petit pied pressé</l>
+                        <l n="267">Allait, venait, trottait lestement par la chambre ;</l>
+                        <l n="268">Et puis, de ses yeux clairs et dorés comme l'ambre,</l>
+                        <l n="269">Elle me regardait ; car elle avait un oeil</l>
+                        <l n="270">Jaune comme celui de l'aigle, et plein d'orgueil ;</l>
+                        <l n="271">Et même j'éprouvai, quand je vous vis, marquise,</l>
+                        <l n="272">Pour la première fois, une grande surprise,</l>
+                        <l n="273">En retrouvant cet oeil et ce regard pareil</l>
+                        <l n="274">Qu'on eût dit éclairé d'un rayon de soleil.</l>
+                        <l n="275">Elle était, sur ma foi, si fraîche et si jolie</l>
+                        <l n="276">Que, presque à_mon_insu, j'avais fait la folie</l>
+                        <l n="277">De me mettre à l'aimer. - Mais voilà qu'un matin</l>
+                        <l n="278">J'entendis le canon gronder dans le lointain.</l>
+                        <l n="279">Mon hôte entra soudain, tout pâle et hors d'haleine :</l>
+                        <l n="280">« Les Bleus ! les Bleus ! dit-il, ils vont cerner la plaine,</l>
+                        <l n="281">« Sauvez-vous ! » - Cependant j'étais bien faible encor,</l>
+                        <l n="282">Mais je me dépêchai, car le temps pressait fort.</l>
+                        <l n="283">Comme un cheval frissonne au bruit de la trompette,</l>
+                        <l n="284">La fièvre du combat me montait à la tête.</l>
+                        <l n="285">Mais elle, tout de noir vêtue, et comme en deuil,</l>
+                        <l n="286">Quelques larmes aux yeux, m'attendait sur le seuil.</l>
+                        <l n="287">Elle tint l'étrier quand je me mis en selle ;</l>
+                        <l n="288">En galant chevalier je me penchai vers elle,</l>
+                        <l n="289">Et déposai gaîment un baiser sur son front.</l>
+                        <l n="290">Elle se redressa comme sous un affront ;</l>
+                        <l n="291">Un fauve éclair jaillit de sa fière prunelle,</l>
+                        <l n="292">Et rougissant de honte : « Ah ! Monsieur », me dit-elle.</l>
+                        <l n="293">Certes, elle n'était point ce que j'avais pensé ;</l>
+                        <l n="294">Elle avait trop grand air, et j'avais offensé</l>
+                        <l n="295">Gauchement, lourdement, la noble jeune fille,</l>
+                        <l n="296">L'enfant de quelque ancienne et fidèle famille</l>
+                        <l n="297">Que de vieux serviteurs cachaient au milieu d'eux,</l>
+                        <l n="298">Quand le père, avec nous, luttait contre les Bleus.</l>
+                        <l n="299">Ah ! Je fis tout d'abord contenance assez sotte ;</l>
+                        <l n="300">Mais j'étais, en ce temps, quelque peu Don_Quichotte,</l>
+                        <l n="301">Et tous les vieux romans me tournaient le cerveau.</l>
+                        <l n="302">Aussi, de mon cheval, descendant aussitôt,</l>
+                        <l n="303">Je fléchis humblement un genou devant elle,</l>
+                        <l n="304">Et je lui dis : « Pardon, pardon, mademoiselle ;</l>
+                        <l n="305">« Ce baiser, croyez-moi, car je ne mens jamais,</l>
+                        <l n="306">N'est point d'un libertin ou d'un étourdi, mais,</l>
+                        <l n="307">Si vous le voulez bien, sera de fiançailles.</l>
+                        <l n="308">Je reviendrai, si le permettent les batailles,</l>
+                        <l n="309">Chercher gage d'amour que je vous ai laissé. »</l>
+                        <l n="310">« Soit, dit-elle en riant. - Adieu ! mon fiancé. »</l>
+                        <l n="311">Elle me releva ; puis, de sa main mignonne</l>
+                        <l n="312">M'envoyant un baiser : « Allez, on vous pardonne,</l>
+                        <l n="313">Dit-elle, et revenez bientôt, bel inconnu ! » - </l>
+                        <l n="314" part="I">Et je partis.</l>
+                    </sp>
+<sp who="#la-marquise">
+                        <speaker>LA MARQUISE, tristement.</speaker>
+                        <l n="314" part="F">Et vous n'êtes pas revenu ?</l>
+                    </sp>
+<sp who="#le-comte">
+                        <speaker>LE COMTE.</speaker>
+                        <l n="315">Mon Dieu ! non. Mais pourquoi ? Je ne sais trop moi-même.</l>
+                        <l n="316">Je me suis dit : Est-il possible qu'elle m'aime</l>
+                        <l n="317">Cette enfant que je vis un instant ? Pour ma part</l>
+                        <l n="318">L'aimais-je ? J'hésitais. J'arriverais trop tard,</l>
+                        <l n="319">Peut-être, pour trouver ma belle jeune fille</l>
+                        <l n="320">Aimant quelque autre, aimée et mère de famille ?</l>
+                        <l n="321">Et puis ce vain propos d'un fou, dit en passant,</l>
+                        <l n="322">Sans doute avait glissé sur elle, lui laissant</l>
+                        <l n="323">Un mignon souvenir, une douce pensée.</l>
+                        <l n="324">Et puis, la trouverais-je où je l'avais laissée ?</l>
+                        <l n="325">M'étais-je pas trompé ? Ne valait-il pas mieux</l>
+                        <l n="326">Garder ce souvenir lointain, frais et joyeux,.</l>
+                        <l n="327">La voir telle toujours que je me l'étais peinte,</l>
+                        <l n="328">Et ne point revenir et la revoir, de crainte</l>
+                        <l n="329">De ne trouver, hélas ! que désillusion ?</l>
+                        <l n="330">Mais il m'en est resté comme une obsession,</l>
+                        <l n="331">Une vague tristesse au coeur, et comme un doute</l>
+                        <l n="332">D'un bonheur coudoyé, mais laissé sur ma route.</l>
+                    </sp>
+<sp who="#la-marquise">
+                        <speaker>LA MARQUISE, avec des sanglots dans la voix.</speaker>
+                        <l n="333">Elle l'aurait peut-être aimé, cet inconnu ?</l>
+                        <l n="334">Dieu seul le sait ! mais vous n'êtes point revenu.</l>
+                    </sp>
+<sp who="#le-comte">
+                        <speaker>LE COMTE.</speaker>
+                        <l n="335">Marquise, aurais-je donc commis un si grand crime ?</l>
+                    </sp>
+<sp who="#la-marquise">
+                        <speaker>LA MARQUISE.</speaker>
+                        <l n="336">Ne me disiez-vous point, tout à l'heure : «J'estime</l>
+                        <l n="337">« Que l'homme est comme un fruit que Dieu sépare en deux.</l>
+                        <l n="338">« Il marche par le monde ; et, pour qu'il soit heureux,</l>
+                        <l n="339">« Il faut qu'il ait trouvé, dans sa course incertaine,</l>
+                        <l n="340">«L'autre moitié de lui ; mais le hasard le mène ;</l>
+                        <l n="341">« Le hasard est aveugle et seul conduit ses pas ;</l>
+                        <l n="342">«Aussi, presque toujours, il ne la trouve pas.</l>
+                        <l n="343">«Pourtant, quand d'aventure il la rencontre, il aime.</l>
+                        <l n="344">«Et vous étiez, je crois, la moitié de moi-même</l>
+                        <l n="345">« Que Dieu me destinait et que je cherchais, mais</l>
+                        <l n="346">«Je ne vous trouvai pas, et je n'aimai jamais.</l>
+                        <l n="347">«Puis voilà qu'aujourd'hui, nos routes terminées,</l>
+                        <l n="348">«Le sort unit, trop tard, nos vieilles destinées.»</l>
+                        <l n="349">Trop tard, hélas, car vous n'êtes pas revenu !</l>
+                    </sp>
+<sp who="#le-comte">
+                        <speaker>LE COMTE.</speaker>
+                        <l n="350" part="I">Marquise, vous pleurez !...</l>
+                    </sp>
+<sp who="#la-marquise">
+                        <speaker>LA MARQUISE.</speaker>
+                        <l n="350" part="F">Ce n'est rien, j' ai connu</l>
+                        <l n="351">La pauvre fille dont vous parliez tout à l'heure ;</l>
+                        <l n="352">Ce récit m'attrista ; voilà pourquoi je pleure.</l>
+                        <l n="353" part="I">Ce n'est rien.</l>
+                    </sp>
+<sp who="#le-comte">
+                        <speaker>LE COMTE.</speaker>
+                        <l n="353" part="F">L'enfant qui jadis reçut ma foi,</l>
+                        <l n="354" part="I">Marquise, c'était vous !</l>
+                    </sp>
+<sp who="#la-marquise">
+                        <speaker>LA MARQUISE.</speaker>
+                        <l n="354" part="F">Eh bien ! oui, c'était moi...</l>
+                        <stage type="kneel/kiss/strass">Le comte se met à genoux et lui baise la main. - Il est très ému.</stage>
+                    </sp>
+<sp who="#la-marquise">
+                        <speaker>LA MARQUISE, après un moment de silence.</speaker>
+                        <l n="355">Allons, n'y pensons plus ; il est un temps aux roses.</l>
+                        <l n="356">Notre vieux front pâli n'est plus fait pour ces choses.</l>
+                    </sp>
+</div>
+</div>
+</body>
+</text>
+</TEI>

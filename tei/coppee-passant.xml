@@ -1,0 +1,832 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre002031" type="dracor">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Le Passant</title>
+                <title type="sub">Comédie en un Acte, en Vers,</title>
+                <title type="sub">Représentée pour la Première Fois sur le Théatre de l'Odéon, le 14 Janvier 1869.</title>
+                <author>
+      <persName>
+        <forename>François</forename>
+        <surname>Coppée</surname>
+      </persName>
+      <idno type="wikidata">Q380277</idno>
+      <idno type="isni">000000012130911X</idno>
+    </author><!--François COPPÉE (1842-1908)-->
+                <editor>Paul FIEVRE</editor>
+            </titleStmt>
+            <publicationStmt>
+                <publisher xml:id="dracor">DraCor</publisher>
+                <idno type="URL">https://dracor.org</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="digitalSource">
+                    <ref target="http://theatre-classique.fr/pages/documents/COPPEE_PASSANT.xml">Théâtre Classique</ref>
+                    <availability>
+                        <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+                    </availability>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1879">
+                        <desc/>
+                    </event>
+                    <event type="premiere" when="1869-01-14">
+                        <desc>Représentée pour la première fois sur le Théâtre de l'Odéon, LE 14 JANVIER 1869.</desc>
+                    </event>
+                </listEvent>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <particDesc>
+                <listPerson>
+                    <person xml:id="silvia" sex="FEMALE">
+                        <persName>Silvia</persName>
+                    </person>
+                    <person xml:id="zanetto" sex="FEMALE">
+                        <persName>Zanetto</persName>
+                    </person>
+                </listPerson>
+            </particDesc>
+            <textClass>
+                <keywords scheme="http://theatre-classique.fr"> <!--extracted from "genre" and "type" elements-->
+                    <term>Comédie</term>
+                    <term>vers</term>
+                </keywords>
+                <classCode scheme="http://www.wikidata.org/entity/">Q40831</classCode>
+            </textClass>
+        </profileDesc>
+        <revisionDesc>
+            <listChange>
+                <change when="2020-12-04">(mg) file conversion from source</change>
+            </listChange>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:lang="fr">
+	<front>
+		<docTitle>
+			<titlePart type="main">LE PASSANT</titlePart>
+			<titlePart type="sub">COMÉDIE EN UN ACTE, EN VERS,</titlePart>
+			<titlePart type="sub">Représentée pour la première fois sur LE THÉATRE DE L'ODÉON, LE 14 JANVIER 1869.</titlePart>
+		</docTitle> 
+		<docDate when="1879">1879. Tous droits réservés.</docDate>
+		<docAuthor>FRANÇOIS COPPÉE.</docAuthor>
+		<!--<docImprint>-->
+            <docImprint>PARIS, ALPHONSE LEMERRE, éditeur 23-31, Passage Choiseul, 23-31.</docImprint>
+            <docImprint>L. - Imprimeries réunies. B. rue Mignon, 2.MAY er MOTTEROZ, direct</docImprint><!--</docImprint>-->
+		<performance>
+			<ab type="premiere">Représentée pour la première fois sur le Théâtre de l'Odéon, LE 14 JANVIER 1869.</ab>
+		</performance>
+	<div type="dedicace">
+                <opener>
+                    <salute>À MADEMOISELLE AGAR</salute>
+                </opener>
+		<head>Mademoiselle,</head>
+		<p>Après avoir remercié la direction de l'Odéon de l'excellent concours qu'elle m'a prêté et avoir joint mes applaudissements à ceux du public pour Mademoisellle Sarah Bernhardt, qui a bien voulu donner au rôle de Zanetto le prestige de son exquise beauté blonde et de son talent plein d'élégance et de grâce, je veux dire encore ici tout ce que vous doit cette fugitive fantaisie d'un poète. Je veux que tous ceux qui s'intéresseront à cette oeuvre légère sachent avec quelle bonté vous l'avez accueillie, avec quel dévouement vous avez aplani la route qui la séparait de la scène, avec quelle ardeur de grande et généreuse artiste enfin vous avez étudié, réalisé, créé cette figure de Silvia qui, grâce à vous, apparaît au spectateur si magnifiquement belle et si noblement pathétique.</p>
+		<p>Permettez-moi donc, Mademoiselle, de vous dédier cette comédie, comme un faible témoignage de l'admiration et de la reconnaissance </p>
+		<p>de votre très respectueux et très dévoué serviteur et ami,</p> 
+		<signed>FRANÇOIS COPPÉE.</signed>
+	</div>
+	<castList>
+                <head>PERSONNAGES</head>
+		<castItem>
+                    <role corresp="#zanetto">ZANETTO</role> Mademoiselle SARAH BERNHARDT.</castItem>
+		<castItem>
+                    <role corresp="#silvia">SILVIA</role> Mademoiselle AGAR.</castItem>
+	</castList>
+	<!--TODO: usage of set in correct place but with unknown attributes <set location="" country="France" periode="XVème" gps="47.21725, -1.55336">Renaissance italienne.</set>-->
+<note>Texte extrait de "Oeuvres complètes de François Coppée de l'Académie Française - Théâtre" - Tome I, Paris : Librairie L. Hébert, 1892. pp 2-32.</note>
+</front>
+<body>
+<div type="acte" n="1">
+                <head>LE PASSANT</head>
+<stage type="decor">Un paysage lunaire. À droite, une maison de plaisance avec une rampe en pente douce qui descend sur le devant du théâtre. Un vieux banc. Au fond, Florence vaguement aperçue. Le ciel est plein d'étoiles.</stage>
+<div type="scene" n="1">
+                    <head>SCÈNE PREMIÈRE.</head>
+<sp who="#silvia">
+                        <speaker>SILVIA, seule.</speaker>
+                        <stage type="costume/dream">Silvia, en déshabillé blanc, est accoudée sur la rampe de la terrasse et contemple, rêveuse, le paysage.</stage>
+                        <l n="1">Que l'amour soit maudit ! Je ne puis plus pleurer.</l>
+                        <stage type="location">Elle descend lentement la pente douce.</stage>
+                        <l n="2">J'ai passé ma jeunesse à me faire adorer.</l>
+                        <l n="3">Je suis la froide et la méchante souveraine.</l>
+                        <l n="4">Tous, ils baisent ma main comme une main de reine,</l>
+                        <l n="5">Humbles, sans que jamais, par un frisson vainqueur,</l>
+                        <l n="6">La chaleur du baiser m'ait monté jusqu'au coeur.</l>
+                        <l n="7">Qui le croirait pourtant ? La Silvia s'ennuie.</l>
+                        <l n="8">Et toujours cet azur banal ! Deux mois sans pluie !</l>
+                        <l n="9">Toujours les belles nuits et le tranquille été !</l>
+                        <l n="10">Vraiment, le ciel m'en veut et s'est mis du côté</l>
+                        <l n="11">Des poètes et des donneurs_de_sérénades.</l>
+                        <l n="12">Il leur offre à loisir les comparaisons fades ;</l>
+                        <l n="13">Et mon nom va rimer, à la fin des sonnets,</l>
+                        <l n="14">Avec toutes les fleurs où je me reconnais.</l>
+                        <l n="15">Et cependant je suis l'idole, et l'on envie</l>
+                        <l n="16">Tous ces flatteurs courbés que traîne la Silvie</l>
+                        <l n="17">Dans le sillon que laisse en passant son dédain.</l>
+                        <l n="18">L'aventurier toscan, alourdi de butin,</l>
+                        <l n="19">Vient jeter à mes pieds les anneaux et les chaînes ;</l>
+                        <note type="L">Podestat : Magistrat vénitien qui administrait la justice dans les lieux de son département. [L]</note>
+                        <l n="20">L'orgueilleux podestat et l'argentier de Gênes</l>
+                        <l n="21">Luttent à qui pourra troubler mes yeux sereins</l>
+                        <l n="22">En ouvrant devant eux la splendeur des écrins.</l>
+                        <l n="23">Mais nul ne m'a causé même de la surprise.</l>
+                        <l n="24">Ah ! c'est que je les hais comme je les méprise,</l>
+                        <l n="25">Tous ces hommes au coeur aisément contenté,</l>
+                        <l n="26">Dont le désir me veut moins que la vanité.</l>
+                        <l n="27">Je souffre ! Vivre ainsi, sans amour, est-ce vivre ?</l>
+                        <l n="28">Je n'ai rien, ni la fleur qui sèche dans un livre,</l>
+                        <l n="29">Ni les cheveux gardés, ni le mot si touchant</l>
+                        <l n="30">Auquel, tous les minuits, on pense en se couchant.</l>
+                        <l n="31">Ma vie est sans plaisirs comme elle est sans alarmes,</l>
+                        <l n="32">Hélas ! Et j'ai perdu jusqu'au secret des larmes.</l>
+                        <l n="33" part="I">Oh ! comme je suis triste !</l>
+                        <stage type="show/location">Montrant la ville au loin.</stage>
+                        <l n="33" part="F">Et dire que voici</l>
+                        <l n="34">Florence et que la nuit est si pure, et qu'ainsi</l>
+                        <l n="35">Que moi, sous quelque toit de la ville, peut-être,</l>
+                        <l n="36">Le regard dans le ciel, le coude à sa fenêtre,</l>
+                        <l n="37">Soupire et rêve un pauvre et timide écolier</l>
+                        <l n="38">Qui m'a vue une fois et n'a pu m'oublier,</l>
+                        <l n="39">Et me garde un amour dont je ne suis plus digne</l>
+                        <l n="40">Oh ! qu'il n'espère pas que mon coeur se résigne</l>
+                        <l n="41">À le laisser partir, celui-là, si jamais</l>
+                        <l n="42">Il vient dans mon chemin fatal. Je lui promets</l>
+                        <l n="43">Que je ne serai plus la seule malheureuse</l>
+                        <l n="44">Et que je n'entends pas faire la généreuse !</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO, chantant dans le lointain.</speaker>
+                        <l n="45">Mignonne, voici l'avril !</l>
+                        <l n="46">Le soleil revient d'exil ;</l>
+                        <l n="47">Tous les nids sont en querelles.</l>
+                        <l n="48">L'air est pur, le ciel léger,</l>
+                        <l n="49">Et partout on voit neiger</l>
+                        <l n="50">Des plumes de tourterelles.</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="51">Tout, jusqu'à cette voix si fraîche dans la nuit,</l>
+                        <l n="52">M'irrite. La gaîté des autres me poursuit.</l>
+                        <l n="53">Je suis triste et maudis le printemps ; il le chante.</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO, dont la voix se rapproche.</speaker>
+                        <l n="54">Prends, pour que nous nous trouvions,</l>
+                        <l n="55">Le chemin des papillons</l>
+                        <l n="56">Et des frêles demoiselles.</l>
+                        <l n="57">Viens, car tu sais qu'on t'attend</l>
+                        <l n="58">Sous le bois, près de l'étang</l>
+                        <l n="59">Où vont boire les gazelles.</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="60">La mélodie est douce et la voix est touchante ;</l>
+                        <l n="61">Mais je ne comprends plus tous ces riens amoureux,</l>
+                        <l n="62">Rentrons. Il faut laisser la place aux gens heureux.</l>
+                        <stage type="location">Elle remonte lentement sur la terrasse, en regardant, distraite, du côté d'où venait la voix. Zanetto, sa guitare sur l'épaule et portant sous le bras son manteau qui traîne dans l'herbe, entre gaîment, sans voir Silvia.</stage>
+                    </sp>
+</div>
+<div type="scene" n="2">
+                    <head>SCÈNE II. Silvia, sur la terrasse, Zanetto.</head> 
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="63">Vivent les nuits d'été pour faire un bon voyage !</l>
+                        <l n="64">Le soir, on a soupé dans quelque humble village,</l>
+                        <l n="65">Sous la treille, devant les splendeurs du couchant ;</l>
+                        <l n="66">Et l'on part au lever de la lune. En marchant,</l>
+                        <l n="67">On chante, et l'on oublie, en chantant, la fatigue.</l>
+                        <l n="68">Vivent les nuits d'été, quand le ciel est prodigue</l>
+                        <l n="69">De clartés et que l'astre au regard presque humain</l>
+                        <l n="70">Vous sourit à travers les arbres du chemin !</l>
+                        <l n="71">Vivent les nuits de juin et vive l'espérance !</l>
+                        <l n="72">M'y voici. Dès demain je saurai si Florence</l>
+                        <l n="73">Aime toujours le luth et les chansons d'amour.</l>
+                        <l n="74">Mais nous sommes encor bien loin du petit jour ;</l>
+                        <l n="75">Et quand on est ainsi vêtu de vieille serge</l>
+                        <stage type="show">Montrant sa guitare.</stage>
+                        <l n="76">Et qu'on porte ceci sur l'épaule, l'auberge</l>
+                        <l n="77">Est sourde au poing qui frappe et s'ouvre avec ennui.</l>
+                        <l n="78">Où pourrais -je donc bien me coucher aujourd'hui ?</l>
+                        <stage type="watch/furniture">Il aperçoit le banc.</stage>
+                        <l n="79">Ce vieux banc ? Oui. C'est dur. Mais la nuit est si douce !</l>
+                        <l n="80">Et puis je les connais, les oreillers de mousse :</l>
+                        <l n="81">On y dort ; et, si l'on a froid dans son sommeil,</l>
+                        <l n="82">Le matin on se chauffe en dansant au soleil.</l>
+                        <stage type="lie">Il se dispose à dormir sur le banc.</stage>
+                        <l n="83">C'est égal, on est mieux entre deux draps de toile.</l>
+                        <l n="84">Cette nuit, je te prends pour gîte, ô belle étoile,</l>
+                        <l n="85">Auberge du bon Dieu qui fait toujours crédit.</l>
+                        <stage type="lie/hide">Il s'étend sur le banc, à demi caché dans son manteau, et ferme les yeux.</stage>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA, regardant du haut de la terrasse.</speaker>
+                        <l n="86">Pauvre enfant ! C'est qu'il va faire comme il le dit.</l>
+                        <l n="87">Et moi qui me plaignais que la nuit fût si belle !</l>
+                        <l n="88">Comme je suis méchante !</l>
+                        <stage type="down">Elle descend rapidement la pente.</stage>
+                        <l n="89">Il faut que je l'appelle,</l>
+                        <l n="90">Car je manque au devoir de l'hospitalité.</l>
+                        <l n="91">On est ainsi pourtant : on se plaint de l'été</l>
+                        <l n="92">Parce qu'on est en proie à la mélancolie ;</l>
+                        <l n="93">On voudrait que la nuit fut sombre, et l'on oublie</l>
+                        <l n="94">Tous ces pauvres errants que le sort négligea</l>
+                        <l n="95">Et qui n'ont pas d'abri.</l>
+                        <stage type="watch/sleep">Regardant Zanetto endormi.</stage>
+                        <l n="96">Mais c'est qu'il dort déjà,</l>
+                        <l n="97">Pauvre petit ! il a sans doute l'habitude.</l>
+                        <l n="98">Mais quoi donc ? Ce silence et cette solitude,</l>
+                        <l n="99">Cette nuit parfumée et cet enfant qui dort</l>
+                        <l n="100">Me troublent. On dirait que mon coeur bat plus fort</l>
+                        <l n="101">Et qu'une émotion nouvelle le soulève.</l>
+                        <l n="102" part="I">Ah ! Je suis folle !</l>
+                        <stage type="watch/closer">Regardant Zanetto de plus près.</stage>
+                        <l n="102" part="F">Hélas ! il ressemble à mon rêve.</l>
+                        <stage type="touch">Lui prenant doucement la main.</stage>
+                        <l n="103">Allons ! Réveillez-vous. L'air du soir est mauvais.</l>
+                        <l n="104" part="I">Une fée !</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO, s'éveillant et regardant Silvia avec une admiration étonnée.</speaker>
+                        <l n="104" part="F">Ah ! C'était de vous que je rêvais ;</l>
+                        <l n="105">Car mon sommeil était plein de visions blanches.</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="106">Bah ! C'était un rayon d'étoile entre les branches.</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="107">Non ! et c'est bien en vous mon rêve que je vois,</l>
+                        <l n="108">Car il me semble aussi connaître votre voix.</l>
+                        <l n="109">Quand on dort, on ne peut savoir, mais on devine ;</l>
+                        <l n="110">Et j'entendais un bruit de musique divine.</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="111">Ce que vous avez pris sans doute pour des mots</l>
+                        <l n="112">Mélodieux, c'était, dans les sombres rameaux,</l>
+                        <l n="113">Le murmure que fait en s'envolant la brise.</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="114" part="I">Mais qui donc êtes-vous alors ?</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="114" part="F">Une surprise</l>
+                        <l n="115">Qui vient vous proposer repas et gîte enfin,</l>
+                        <l n="116">Si vous avez sommeil et si vous avez faim.</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO, la regardant toujours.</speaker>
+                        <l n="117">Merci. J'ai soupé tard et je n'ai plus envie</l>
+                        <l n="118" part="I">De dormir.</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA, à part.</speaker>
+                        <l n="118" part="F">Sois clémente, ô cruelle Silvie !</l>
+                        <l n="119">Aujourd'hui souviens -toi que tout te le défend,</l>
+                        <l n="120">Que ton amour fait mal et que c'est un enfant.</l>
+                        <stage type="loud">Haut.</stage>
+                        <l n="121">Et n'ai-je pas le droit de chercher à connaître</l>
+                        <l n="122">Celui qui prétendait dormir sous ma fenêtre ?</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="123">Si fait. Je ne veux pas garder l'incognito.</l>
+                        <l n="124">Je suis musicien et j'ai nom Zanetto.</l>
+                        <l n="125">Depuis l'enfance, étant d'un naturel nomade,</l>
+                        <l n="126">Je voyage. Ma vie est une promenade.</l>
+                        <l n="127">Je crois n'avoir jamais dormi trois jours entiers</l>
+                        <l n="128">Sous un toit ; et je vis de vingt petits métiers</l>
+                        <l n="129">Dont on n'a pas besoin. Mais, pour être sincère,</l>
+                        <l n="130">L'inutile, ici-bas, c'est le plus nécessaire.</l>
+                        <l n="131">Je sais faire glisser un bateau sur le lac,</l>
+                        <l n="132">Et, pour placer la courbe exquise d'un hamac,</l>
+                        <l n="133">Choisir dans le jardin les branches les plus souples.</l>
+                        <l n="134">Je sais conduire aussi les lévriers par couples</l>
+                        <l n="135">Et dompter un cheval rétif. Je sais encor</l>
+                        <l n="136">Jongler dans un sonnet avec les rimes d'or,</l>
+                        <l n="137">Et suis de plus, mérite assurément très rare,</l>
+                        <l n="138">Éleveur de faucons et maître de guitare.</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA, souriant.</speaker>
+                        <l n="139">Toutes professions à dîner rarement,</l>
+                        <l n="140" part="I">N'est-ce pas ?</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="140" part="F">Oh ! bien moins qu'on ne croirait vraiment.</l>
+                        <l n="141">Pourtant, c'est vrai, je suis un être peu pratique.</l>
+                        <l n="142">L'heure de mes repas est très problématique,</l>
+                        <l n="143">Et je suis quelquefois forcé de l'oublier</l>
+                        <l n="144">Alors que le pays m'est inhospitalier.</l>
+                        <l n="145">Souvent, loin des maisons banales où vous êtes,</l>
+                        <l n="146">Assis au fond des bois, j'ai dîné de noisettes ;</l>
+                        <l n="147">Mais cela m'a donné l'âme d'un écureuil.</l>
+                        <l n="148">Et puis presque partout on me fait bon accueil ;</l>
+                        <l n="149">Je tiens si peu de place et	veux si peu de chose !</l>
+                        <l n="150">J'entre dans les châteaux, le soir, et je propose</l>
+                        <l n="151">De dire une chanson pendant qu'on va souper.</l>
+                        <l n="152">Tout en chantant, je vois le maître découper</l>
+                        <l n="153">Le quartier de chevreuil et la volaille grasse ;</l>
+                        <l n="154">Et ma voix en a plus de moelleux et de grâce.</l>
+                        <l n="155">Je lance aux plats fumants de longs regards amis ;</l>
+                        <l n="156">On comprend, et voilà que mon couvert est mis.</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="157">J'entends ; et vous allez à Florence sans doute ?</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="158">Sans doute ? Non. Je vais par là ; mais, si la route</l>
+                        <l n="159">Se croise de chemins qui me semblent meilleurs,</l>
+                        <l n="160">Eh bien, je prends le plus charmant et vais ailleurs.</l>
+                        <l n="161">J'ai mon caprice pour seul guide, et je voyage</l>
+                        <l n="162">Comme la feuille morte et comme le nuage.</l>
+                        <l n="163">Je suis vraiment celui qui vient on ne sait d'où</l>
+                        <l n="164">Et qui n'a pas de but, le poète, le fou,</l>
+                        <l n="165">Avide seulement d'horizon et d'espace,</l>
+                        <l n="166">Celui qui suit au ciel les oiseaux, et qui passe :</l>
+                        <l n="167">On n'entend qu'une fois mes refrains familiers.</l>
+                        <l n="168">Je m'arrête un instant, pour cueillir aux halliers</l>
+                        <l n="169">Des lianes en fleur dont j'orne ma guitare,</l>
+                        <l n="170">Puis je repars. Je suis le voyageur bizarre</l>
+                        <l n="171">Que tous ont rencontré, léger de ses seize ans,</l>
+                        <l n="172">Dans le sentier nocturne où sont les vers luisants.</l>
+                        <l n="173">Quand il pleut, je me mets sous l'épaisse feuillée,</l>
+                        <l n="174">Et je sors, ruisselant, de la forêt mouillée,</l>
+                        <l n="175">Pour courir du côté riant de l'arc_en_ciel.</l>
+                        <l n="176">Ne la cherchant jamais, je trouve naturel</l>
+                        <l n="177">De n'avoir pas encor rencontré la fortune.</l>
+                        <l n="178">Je suis le pèlerin qui marche sous la lune,</l>
+                        <l n="179">Boit au ruisseau jaseur, passe le fleuve à gué,</l>
+                        <l n="180">Va toujours et n'est pas encore fatigué.</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="181">Et n'avez -vous songé jamais à faire halte ?</l>
+                        <l n="182">Dans cette folle course, où votre esprit s'exalte</l>
+                        <l n="183">A rêver le douteux espoir du lendemain,</l>
+                        <l n="184">N'avez-vous donc jamais, au tournant du chemin,</l>
+                        <l n="185">Aperçu la maison calme, toute petite</l>
+                        <l n="186">Et blanche sous le pampre et sous la clématite,</l>
+                        <l n="187">Avec son bon vieux chien qui dort près du portail</l>
+                        <l n="188">Et sa fenêtre dont s'entr'ouvre le vitrail</l>
+                        <l n="189">Pour montrer le profil pur et le fin corsage</l>
+                        <l n="190">D'une enfant qui vous donne un bonjour au passage ?</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="191">Quelquefois. Mais j'ai cru toujours que mes chansons</l>
+                        <l n="192">Feraient, comme en jetant des pierres aux buissons</l>
+                        <l n="193">On en fait s'échapper tout un nid de vipères,</l>
+                        <l n="194">Sortir de ces logis les tuteurs et les pères.</l>
+                        <l n="195">Or, avec cet aspect de franc bohémien,</l>
+                        <l n="196">Je suis peu de leur goût,comme ils sont peu du mien,</l>
+                        <l n="197">Et j'aime autant laisser tranquilles les familles.</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="198">Quoi ! vous ne rêviez pas lorsque les jeunes filles</l>
+                        <l n="199">Vous lançaient en riant les fleurs de leurs corsets ?</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="200">À quoi bon ? J'envoyais un baiser et passais.</l>
+                        <l n="201">Et puis, je vous dirai, ma liberté m'est chère.</l>
+                        <l n="202">Si j'aimais, je perdrais cette marche légère ;</l>
+                        <l n="203">Et, tant que je pourrai, je n'aurai pour fardeaux</l>
+                        <l n="204">Que ma plume au bonnet et ma guitare au dos.</l>
+                        <l n="205">Un amour dans le coeur, c'est un si lourd bagage !</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="206">Vous êtes un oiseau qu'on ne peut mettre en cage ?</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="207" part="I">Jamais.</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="207" part="F">Et qui pourtant fera son nid un jour,</l>
+                        <l n="208" part="I">N'est-il pas vrai ?</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="208" part="F">Non, non ! J'ai trop peur de l'amour.</l>
+                        <l n="209">Ah ! Vous ne savez pas. C'est une douce chose</l>
+                        <l n="210">De s'arrêter ainsi qu'un papillon se pose,</l>
+                        <l n="211">D'aller, de revenir, si l'on veut, sur ses pas,</l>
+                        <l n="212" part="I">Et puis de repartir ensuite.</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="212" part="F">Ce n'est pas</l>
+                        <l n="213">Le bonheur. Ainsi donc, vous venez à Florence,</l>
+                        <l n="214">Mais vous n'êtes guidé par aucune espérance ;</l>
+                        <l n="215">Vous venez, le hasard vous tenant par la main,</l>
+                        <l n="216">Parce que vous avez trouvé doux le chemin,</l>
+                        <l n="217">Ou que dans l'air du soir, à votre loi fidèle,</l>
+                        <l n="218">Vous suivîtes de loin le vol d'une hirondelle,</l>
+                        <l n="219">Ou que la brise hier de ce côté souffla ?</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="220" part="I">À peu près.</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="220" part="F">Ce n'est donc pas tout à fait cela.</l>
+                        <l n="221" part="I">Auriez-vous un projet ?</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="221" part="M">Si vague !</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="221" part="F">Mais encore ?</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="222">Ce que demain pour moi doit être, je l'ignore.</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="223" part="I">Si je puis vous aider ?</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="223" part="F">Il n'en est pas besoin.</l>
+                        <l n="224">Et peut-être, après tout, n'irai-je pas plus loin.</l>
+                        <l n="225">Écoutez. Il me vient en tête une chimère.</l>
+                        <l n="226">Les êtres comme moi n'ont ni père ni mère.</l>
+                        <l n="227">Suis-je le fils d'un rustre ou le fils d'un marquis ?</l>
+                        <l n="228">Je ne sais. Mais, bien sûr, le jour où je naquis</l>
+                        <l n="229">Dut être un beau matin de la saison nouvelle ;</l>
+                        <l n="230">Car le joyeux rayon qui loge en ma cervelle</l>
+                        <l n="231">M'empêche de songer que je suis orphelin.</l>
+                        <l n="232">Jusqu'ici j'ai couru comme un jeune poulain,</l>
+                        <l n="233">Libre, sans désirer d'existence meilleure.</l>
+                        <l n="234">Mais, je dois l'avouer, madame, tout à l'heure,</l>
+                        <l n="235">Tandis que vous parliez avec tant de douceur,</l>
+                        <l n="236">Tout à coup j'ai rêvé vaguement d'une soeur ;</l>
+                        <l n="237">Et lorsque vous m'avez fait comprendre l'asile</l>
+                        <l n="238">Où l'intime bonheur loin des regards s'exile,</l>
+                        <l n="239">La petite maison que voilent les lilas,</l>
+                        <l n="240">Pour la première fois je me suis senti las.</l>
+                        <l n="241">Eh bien ! à votre doux conseil je m'abandonne.</l>
+                        <l n="242">Alors qu'on est si belle on doit être si bonne !</l>
+                        <l n="243">Voulez-vous essayer, madame, s'il vous plaît,</l>
+                        <l n="244">De garder près de vous le petit roitelet</l>
+                        <l n="245">Et de le transformer en oiseau de volière ?</l>
+                        <l n="246">Tenez : je quitterais ma vie irrégulière</l>
+                        <l n="247">Et je vivrais ici, n'ayant d'autre dessein</l>
+                        <l n="248">Que de passer le jour assis sur un coussin,</l>
+                        <l n="249">À vos pieds, vous faisant trouver les heures brèves</l>
+                        <l n="250">Et berçant de chansons fugitives vos rêves.</l>
+                        <l n="251" part="I">Vous êtes un enfant !</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <stage type="aparte">À part.</stage>
+                        <l n="251" part="F">Oh ! pourquoi cet émoi</l>
+                        <l n="252">Et pourquoi cette peur ? L'avoir là, près de moi,</l>
+                        <l n="253">Toujours ! L'environner de soins et de tendresse !</l>
+                        <l n="254">L'entendre me donner le nom de sa maîtresse !</l>
+                        <l n="255">Voir se réaliser le plus cher de mes voeux !...</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="256" part="I">Vous m'avez entendu. Voulez-vous ?</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA, à part.</speaker>
+                        <l n="256" part="F">Si je veux ?</l>
+                        <l n="257">Oh ! Jamais ! Et pourtant c'est lui qui le demande.</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="258">Madame, je sais bien que la faveur est grande.</l>
+                        <l n="259" part="I">Mais... voulez-vous ?</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA, à part.</speaker>
+                        <l n="259" part="F">Demain, il saurait qui je suis.</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="260" part="I">Une dernière fois, voulez-vous ?</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="260" part="F">Je ne puis.</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="261" part="I">Vous ne pouvez ! Pourquoi ?</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="261" part="F">Je ne suis pas la femme</l>
+                        <l n="262">Que vous croyez. Il faut être une grande dame</l>
+                        <l n="263">Pour traiter dignement chez soi, comme les siens,</l>
+                        <l n="264">Les poètes errants et les musiciens.</l>
+                        <l n="265">Je suis pauvre et n'ai point un si grand équipage.</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="266" part="I">Quoi ! Pas un écuyer ?</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="266" part="M">Non.</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="266" part="F">Pas même de page ?</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="267" part="I">Non.</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="267" part="F">Je dîne d'un fruit et dors en un fauteuil.</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="268" part="I">Je ne puis.</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="268" part="M">Mais...</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="268" part="F">Je suis veuve, je suis en deuil,</l>
+                        <l n="269" part="I">Et vis très seule.</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="269" part="F">Hélas ! Madame, je n'exige</l>
+                        <l n="270" part="I">Qu'une place à vos pieds.</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA.</speaker>
+                        <l n="270" part="F">Impossible, vous dis-je.</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="271">Adieu donc, ô doux sort que mon coeur envia !</l>
+                        <l n="272">Je serai plus heureux demain chez Silvia,</l>
+                        <l n="273" part="I">Peut-être.</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA, à part.</speaker>
+                        <l n="273" part="M">Que dit-il ?</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="273" part="F">Puisqu'il n'est pas possible</l>
+                        <l n="274">De vivre près de vous l'existence paisible</l>
+                        <l n="275">Que tout à l'heure, en vous écoutant, j'entrevis,</l>
+                        <l n="276">Voulez-vous me donner du moins un bon avis ?</l>
+                        <l n="277">L'autre jour, on m'a dit qu'à Florence il existe</l>
+                        <l n="278">Une femme à laquelle aucun coeur ne résiste</l>
+                        <l n="279">Et dont le seul regard fait tomber à genoux.</l>
+                        <l n="280">On la dépeint royale et pâle comme vous.</l>
+                        <l n="281">Vous connaissez son nom, sans doute : la Silvie ?</l>
+                        <l n="282">On ajoute de plus qu'elle mène une vie</l>
+                        <l n="283">Somptueuse et que tous viennent des environs,</l>
+                        <l n="284">Heureux de se mêler à ses décamérons.</l>
+                        <l n="285">Comme elle doit goûter la musique câline</l>
+                        <l n="286">Qui, sous un doigt savant, sort d'une mandoline,</l>
+                        <l n="287">A vrai dire, c'était chez elle que j'allais.</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA, à part.</speaker>
+                        <l n="288" part="I">Mon Dieu !</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="288" part="F">Je puis trouver place dans son palais</l>
+                        <l n="289">Entre son négrillon et son valet de meute ;</l>
+                        <l n="290">Mais j'entends murmurer en moi la sourde émeute</l>
+                        <l n="291">De tous mes sentiments d'orgueil et de fierté.</l>
+                        <l n="292">Et puis on dit qu'elle est d'une étrange beauté,</l>
+                        <l n="293">Qu'on respire, en vivant près d'elle, une atmosphère</l>
+                        <l n="294">Funeste. Enfin, j'ai peur. Dites, que dois-je faire ?</l>
+                        <l n="295">Madame, je me fie à vous en ce moment.</l>
+                        <l n="296">Vous m'avez repoussé, c'est vrai, mais doucement ;</l>
+                        <l n="297">Vous ne vous êtes pas sans peine décidée ;</l>
+                        <l n="298">Et, je ne sais pourquoi, je garde cette idée</l>
+                        <l n="299">Que pour moi votre coeur est maternel et doux,</l>
+                        <l n="300">Que je vous intéresse et qu'un conseil de vous</l>
+                        <l n="301">Me portera bonheur et pour toute la vie.</l>
+                        <l n="302">J'attends votre ordre. - Dois-je aller chez la Silvie ?</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA, à part.</speaker>
+                        <l n="303">J'ai bien compris. Demain il serait revenu.</l>
+                        <l n="304">Ce passant qui s'appelle Amour, cet inconnu</l>
+                        <l n="305">Dont la vue a rempli mon âme de tendresse,</l>
+                        <l n="306">C'est à moi, bien à moi, que le destin l'adresse.</l>
+                        <l n="307">C'est le bonheur qui passe, et je le chasserais !</l>
+                        <l n="308">Non. C'est trop étouffer mes sentiments secrets,</l>
+                        <l n="309" part="I">Et je veux...</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="309" part="F">Êtes-vous donc si peu mon amie</l>
+                        <l n="310" part="I">Que vous vous taisez ?</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA, à part.</speaker>
+                        <l n="310" part="F">Ah ! Si c'est une infamie,</l>
+                        <l n="311">Je pourrai dire au moins que le sort s'en mêla.</l>
+                        <stage type="loud">Haut.</stage>
+                        <l n="312" part="I">Vous le voulez ? Eh bien !...</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="312" part="M">Eh bien ?</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA, après un silence et avec un violent effort.</speaker>
+                        <l n="312" part="F">N'allez pas là !</l>
+                        <l n="313">Croyez-moi. N'allez pas, ami, chez cette infâme.</l>
+                        <l n="314">Ah ! Vous ne savez pas ces choses-là. Votre âme</l>
+                        <l n="315">Est innocente au point d'ignorer le danger,</l>
+                        <l n="316">Mais moi qui ne peux rien, rien pour vous protéger,</l>
+                        <l n="317">Hélas ! Et qui vous dus refuser la première</l>
+                        <l n="318">Ce qu'on vous a toujours donné dans la chaumière,</l>
+                        <l n="319">Un asile, je puis vous sauver à présent.</l>
+                        <l n="320">Quoi ! Vous, l'enfant des bois, qui passez, amusant</l>
+                        <l n="321">Les échos et luttant dans votre libre course</l>
+                        <l n="322">Avec le passereau, le nuage et la source,</l>
+                        <l n="323">Vous qui n'avez au coeur rien d'artificiel,</l>
+                        <l n="324">Vous qui chantez ainsi que les oiseaux du ciel,</l>
+                        <l n="325">Vous franchiriez, la joue humide de rosée,</l>
+                        <l n="326">Le seuil de la maison funeste et méprisée ;</l>
+                        <l n="327">Vous entreriez avec le soleil du matin</l>
+                        <l n="328">Dans la salle où finit à peine le festin ;</l>
+                        <l n="329">Et votre lèvre pure, enfant, serait rougie</l>
+                        <l n="330">A la coupe banale où s'abreuve l'orgie ;</l>
+                        <l n="331">On vous en offrirait les infâmes débris ;</l>
+                        <l n="332">Et vous prostitueriez à ces regards flétris</l>
+                        <l n="333">Par la veille, et que la débauche décolore,</l>
+                        <l n="334">Vos grands yeux pleins d'azur et vos cheveux d'aurore !</l>
+                        <l n="335">Aller chez Silvia ? vous ne le pouvez pas.</l>
+                        <l n="336">Payer d'une chanson son gîte et son repas,</l>
+                        <l n="337">Rien de mieux ; mais il faut connaître davantage,</l>
+                        <l n="338">Voyez-vous, le logis et le pain qu'on partage.</l>
+                        <l n="339">Pardon. Je parle presque avec sévérité,</l>
+                        <l n="340">A vous, tout d'innocence et tout de pureté,</l>
+                        <l n="341">Quand seule j'ai besoin d'indulgence moi-même.</l>
+                        <l n="342">Mais, si je suis émue, ah ! c'est que je vous aime...</l>
+                        <l n="343">Comme un enfant qu'on veut arracher du péril.</l>
+                        <l n="344">Non, Zanetto, restez le doux coureur d'avril !</l>
+                        <l n="345">Que toujours, à travers les campagnes vermeilles,</l>
+                        <l n="346">Bourdonne votre luth comme un essaim d'abeilles,</l>
+                        <l n="347">Et, quand le ciel sera trop noir, allez-vous en</l>
+                        <l n="348">Chez le vieux châtelain ou le bon paysan,</l>
+                        <l n="349">Et reprenez après votre éternel voyage.</l>
+                        <l n="350">Enfin, si, traversant la place d'un village</l>
+                        <l n="351">Par un riant matin de la jeune saison,</l>
+                        <l n="352">Vous voyez, travaillant au seuil de sa maison,</l>
+                        <l n="353">Une humble et pure enfant aux yeux de fiancée,</l>
+                        <l n="354">C'est là qu'il faut borner la route commencée :</l>
+                        <l n="355">Vivez-y les longs jours calmes d'un moissonneur</l>
+                        <l n="356">Et vous verrez, ami, que c'est là le bonheur.</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="357">Je vous obéirai. Mais pourtant cette femme,</l>
+                        <l n="358">La Silvie, il se peut aussi qu'on la diffame.</l>
+                        <l n="359">Ceux qui m'avaient parlé d'elle m'avaient fait voir</l>
+                        <l n="360">Son palais comme un lieu moins terrible et moins noir ;</l>
+                        <l n="361">Et je n'y serais pas allé, je vous assure,</l>
+                        <l n="362" part="I">Si j'avais su...</l>
+                        <stage type="wave/pain">Remarquant un geste douloureux de Silvia.</stage>
+                        <l n="362" part="F">Pardon ! Je touche une blessure ;</l>
+                        <l n="363">Je devine. Tantôt, en m'arrêtant au seuil,</l>
+                        <l n="364">Ne m'avez-vous pas dit que vous étiez en deuil ?</l>
+                        <l n="365">En deuil ! On l'est surtout d'une amitié ravie.</l>
+                        <l n="366">Un frère, un fiancé, pris par cette Silvie,</l>
+                        <l n="367">N'est-ce pas ? Ah ! soyez bonne, et pardonnez-moi</l>
+                        <l n="368">De comprendre si tard, devant un tel émoi,</l>
+                        <l n="369">Que ce n'est pas mon seul intérêt qu'il épouse,</l>
+                        <l n="370">Que vous souffrez, enfin que vous êtes jalouse.</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA, très sombre.</speaker>
+                        <l n="371">Ami, votre soupçon vous trompe étrangement.</l>
+                        <l n="372">Je ne regrette pas de frère ni d'amant,</l>
+                        <l n="373">Et mon émotion est bien plus naturelle ;</l>
+                        <l n="374">Je connais la Silvie et j'éprouve pour elle</l>
+                        <l n="375">De la pitié, sachant qu'elle est, en vérité,</l>
+                        <l n="376">Capable d'un moment de générosité</l>
+                        <l n="377">Envers celui que son innocence protège ;</l>
+                        <l n="378">Mais au cruel désir de marcher sur la neige</l>
+                        <l n="379">Pourrait-elle longtemps résister ? C'est moins sûr,</l>
+                        <l n="380">Car au fond elle hait le naïf et le pur.</l>
+                        <l n="381">Partez donc, et croyez que seul ici mon zèle</l>
+                        <l n="382">Me fait vous conseiller de n'aller pas chez elle.</l>
+                        <l n="383">En vous le prescrivant j'accomplis un devoir.</l>
+                        <l n="384" part="I">Éloignez-vous. Partez.</l>
+                        <stage type="pain">Avec une douleur contenue.</stage>
+                        <l n="384" part="F">Vous ne pouvez savoir</l>
+                        <l n="385">Combien il m'est pénible et combien il me coûte,</l>
+                        <l n="386">Enfant, de détourner vos pas de cette route.</l>
+                        <l n="387">Vous ne pouvez comprendre, et je le veux ainsi ;</l>
+                        <l n="388">Mais je mérite bien qu'on me dise merci.</l>
+                        <stage type="aparte">À part.</stage>
+                        <l n="389">C'est fini. Mais, hélas ! s'il m'avait devinée !</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="390">Je n'irai pas. C'est vous qui l'avez condamnée.</l>
+                        <l n="391">Je partirai, trouvant peut-être moins heureux</l>
+                        <l n="392">Aujourd'hui qu'autrefois mon sort aventureux ;</l>
+                        <l n="393">Car ici j'ai compris tout le charme indicible</l>
+                        <l n="394">D'un repos qui pour moi, sans doute, est impossible.</l>
+                        <l n="395">Mais j'emporte pourtant comme un bonheur confus ;</l>
+                        <l n="396">Quelque chose de tendre était dans vos refus.</l>
+                        <l n="397">N'emporterai-je rien de plus qui me rappelle</l>
+                        <l n="398">Que, si vous dûtes être à mon souhait rebelle,</l>
+                        <l n="399">Vous en aviez au coeur quelque chagrin secret</l>
+                        <l n="400">Et que vous avez dit le doux mot de regret ?</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA, vivement et lui offrant une de ses bagues.</speaker>
+                        <l n="401">Oh ! Certes, et gardez, pour qu'il vous en souvienne,</l>
+                        <l n="402" part="I">Cet anneau...</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO, avec un geste de refus.</speaker>
+                        <l n="402" part="F">Non, Madame. Il est de forme ancienne</l>
+                        <l n="403">Et rare, en or massif, orné d'un diamant</l>
+                        <l n="404">Énorme. Je ne puis accepter. Non vraiment.</l>
+                        <l n="405">Merci. N'êtes-vous pas, Madame, pauvre et veuve ?</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA, à part.</speaker>
+                        <l n="406">M'aurait-il reconnue et serait-ce une épreuve ?</l>
+                        <l n="407">Saurait-il d'où je tiens ces bijoux odieux ?</l>
+                        <l n="408">Il se tait. Son regard me fait baisser les yeux.</l>
+                        <stage type="loud">Haut.</stage>
+                        <l n="409">Et que voulez-vous donc enfin que je vous donne ?</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO.</speaker>
+                        <l n="410">Je veux un souvenir et non pas une aumône,</l>
+                        <l n="411">Un rien, mais qui soit bien à vous. - Tenez. Je veux</l>
+                        <l n="412">La triste fleur qui meurt dans vos sombres cheveux.</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA, lui donnant la fleur.</speaker>
+                        <l n="413">Hélas ! Prenez. Avant que vienne la journée,</l>
+                        <l n="414">Cette rose sera, dans votre main fanée ;</l>
+                        <l n="415">Mais je veux que sa mort vous rappelle ma loi,</l>
+                        <l n="416">Et, quand elle sera flétrie, oubliez-moi.</l>
+                        <l n="417" part="I">Adieu.</l>
+                    </sp>
+<sp who="#zanetto">
+                        <speaker>ZANETTO, s'élançant vers Silvia qui s'éloigne.</speaker>
+                        <l n="417" part="F">Madame, un mot encore. Car je tremble</l>
+                        <l n="418">De reprendre ma route éternelle. Il me semble</l>
+                        <l n="419">Qu'il n'est plus par ici de sentier conduisant</l>
+                        <l n="420">Au bonheur, et j'ai peur de choisir à présent.</l>
+                        <l n="421">Choisissez donc pour moi. Soyez d'intelligence</l>
+                        <l n="422">Dans cette occasion avec ma bonne chance.</l>
+                        <l n="423">Je pars, mais je prendrai, pour me mettre en chemin,</l>
+                        <l n="424">Le côté vers lequel vous étendrez la main.</l>
+                        <l n="425" part="I">Choisissez.</l>
+                    </sp>
+<sp who="#silvia">
+                        <speaker>SILVIA, qui a déjà remonté à demi la rampe de la terrasse, indique à Zanetto le côté opposé à la ville.</speaker>
+                        <l n="425" part="F">Allez donc du côté de l'aurore !</l>
+                        <stage type="closer/desparate/exit">Zanetto fait encore quelques pas vers Silvia ; mais celle-ci l'arrête d'un geste, et, après avoir fait un mouvement plein de désespoir, il sort brusquement.</stage>
+                    </sp>
+</div>
+<div type="scene" n="3">
+                    <head>SCÈNE III.</head>
+<stage type="location/hide/away/cry">Elle reste un moment sur la terrasse, accoudée et regardant s'éloigner Zanetto. Puis, tout à coup, elle se cache la tête dans les mains et fond en larmes.</stage>
+<sp who="#silvia">
+                        <speaker>SILVIA, seule.</speaker>
+                        <l n="426">Que l'amour soit béni ! Je puis pleurer encore.</l>
+                    </sp>
+</div>
+</div>
+</body>
+</text>
+</TEI>
