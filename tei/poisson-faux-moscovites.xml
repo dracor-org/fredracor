@@ -1,0 +1,1302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre002147" type="dracor">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Les Faux Moscovites, Comédie</title>
+                <author>
+      <persName>
+        <forename>Raymond</forename>
+        <surname>Poisson</surname>
+      </persName>
+      <!--Wikidata label: Belleroche-->
+      <idno type="wikidata">Q2894871</idno>
+      <idno type="isni">0000000139288652</idno>
+    </author><!--Raymond POISSON (1630?-1690)-->
+                <editor>Paul FIEVRE mai 2025.</editor>
+            </titleStmt>
+            <publicationStmt>
+                <publisher xml:id="dracor">DraCor</publisher>
+                <idno type="URL">https://dracor.org</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="digitalSource">
+                    <ref target="http://theatre-classique.fr/pages/documents/POISSON_FAUXMOSCOVITES.xml">Théâtre Classique</ref>
+                    <availability>
+                        <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+                    </availability>
+                </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k1090002g">https://gallica.bnf.fr/ark:/12148/bpt6k1090002g</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1669">
+                        <desc/>
+                    </event>
+                </listEvent>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <particDesc>
+                <listPerson>
+                    <person xml:id="lubin" sex="MALE">
+                        <persName>Lubin</persName>
+                    </person>
+                    <person xml:id="lubine" sex="FEMALE">
+                        <persName>Lubine</persName>
+                    </person>
+                    <person xml:id="gorgibus" sex="MALE">
+                        <persName>Gorgibus</persName>
+                    </person>
+                    <person xml:id="la-ramee" sex="MALE">
+                        <persName>La Ramée</persName>
+                    </person>
+                    <person xml:id="sans-souci" sex="MALE">
+                        <persName>Sans-Souci</persName>
+                    </person>
+                    <person xml:id="jolicoeur" sex="MALE">
+                        <persName>Jolicoeur</persName>
+                    </person>
+                    <person xml:id="la-montagne" sex="UNKNOWN"><!--WARNING: no castItem found for reference in @who-->
+                        <persName>La Montagne</persName>
+                    </person>
+                    <person xml:id="suzon" sex="FEMALE">
+                        <persName>Suzon</persName>
+                    </person>
+                    <person xml:id="monsieur-aminthe" sex="UNKNOWN"><!--WARNING: no castItem found for reference in @who-->
+                        <persName>Monsieur Aminthe</persName>
+                    </person>
+                    <person xml:id="le-baron-de-jonquille" sex="UNKNOWN"><!--WARNING: no castItem found for reference in @who-->
+                        <persName>Le Baron de Jonquille</persName>
+                    </person>
+                </listPerson>
+            </particDesc>
+            <textClass>
+                <keywords scheme="http://theatre-classique.fr"> <!--extracted from "genre" and "type" elements-->
+                    <term>Comédie</term>
+                    <term>vers</term>
+                </keywords>
+                <classCode scheme="http://www.wikidata.org/entity/">Q40831</classCode>
+            </textClass>
+        </profileDesc>
+        <revisionDesc>
+            <listChange>
+                <change when="2020-12-04">(mg) file conversion from source</change>
+            </listChange>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:lang="fr">
+<front>
+	<docTitle>
+	    <titlePart type="main">LES FAUX MOSCOVITES</titlePart>
+   	 <titlePart type="sub">COMÉDIE EN UN ACTE</titlePart> 
+	</docTitle>
+   <docDate when="1669">M. DC. LXIX. AVEC PRIVILÈGE DU ROI.
+</docDate>
+   <docAuthor>DE MONSIEUR POISSON</docAuthor>
+	<!--<docImprint>-->
+            <docImprint>À PARIS, Chez GABRIEL QUINET, au Palais, en la Galerie des Prisonniers, à l'Ange Gabriel.</docImprint>
+            <div type="privilege">
+                <head>EXTRAIT DU PRIVILÈGE DU ROI.</head>
+			<p>Par grâce et privilège du Roi, donné à Paris le 24. jour de Mars 1669. signé d'ALANCÉ ; Il est permis à GABRIEL QUINET, Marchand Libraire à Paris, d'imprimer , ou faire imprimer une Comédie intitulée Les Moscovites, pendant le temps et espace de sept années : Et défenses sont faites à tous autres de l'imprimer ou faire imprimer pendant ledit temps, à peine de confiscation des exemplaires , et de tous dépens, dommages et intérêts, comme il est plus au long contenu dans lesdites Lettres de Privilège.</p>
+			<p>Registré sur le Livre de la Communauté, le 26. Mars 1669 suivant l'Arrêt de la Cour de Parlement du 8 Avril 1653.</p>
+			<p>signé A. SOUBRON, syndic.</p>
+		</div><!--</docImprint>-->
+	<performance>
+		<ab type="premiere">Représentée pour la première fois en 19 octobre 1668 à L'Hôtel de Bourgogne. </ab>
+	</performance>
+	<div type="preface">
+                <head>AU LECTEUR.</head>
+		<p>Les Moscovites étant à Paris, promirent de venir en notre hôtel : nos annonces, et nos affiches donnèrent avis du jour qu'ils avaient pris pour s'y rendre ; Mais ayant été mandés ce même jour à saint Germain pour leur audience de Congé, ils manquèrent à leur promesse, et nous par conséquent à la nôtre ; Néanmoins la foule se trouva si grande chez nous pour les voir, qu'il n'y aurait point eu de place pour eux s'il s'y fussent venus. Cela m'obligea, avec la sollicitation de quelques-uns de mes Camarades, ne pouvant avoir les véritables Moscovites, d'en fagoter de faux ; et comme cinq ou six jours suffirent à cette façon, chacun vit aisément que c'était des Moscovites faits à la hâte, et ce sont ceux-là que tu verras dans cette Comédie , et dans notre hôtel, si tu veux puisqu'ils n'y paraîtront point qu'on ne t'en avertisse.</p>
+	</div>
+	<castList>
+                <head>ACTEURS</head>
+		<castItem>
+                    <role corresp="#gorgibus">GORGIBUS</role>, hôtelier.</castItem>
+		<castItem>
+                    <role corresp="#suzon">SUZON</role>, fille de Gorgibus.</castItem>
+		<castItem>
+                    <role corresp="#montagne">LA MONTAGNE</role>, fourbe et interprète des Moscovites.</castItem>
+		<castItem>
+                    <role corresp="#jolicoeur">JOLICOEUR</role>, fourbe et interprète des Moscovites.</castItem>
+		<castItem>
+                    <role corresp="#lubin">LUBIN</role>, crieur de noir à noircir.</castItem>
+		<castItem>
+                    <role corresp="#lubine">LUBINE</role>, femme de Lubin.</castItem>
+		<castItem>
+                    <role corresp="#la-ramee">LA RAMÉE</role>, voleur.</castItem>
+		<castItem>
+                    <role corresp="#sans-souci">SANS-SOUCI</role>, voleur.</castItem>
+  </castList>
+	<!--TODO: usage of set in correct place but with unknown attributes <set location="Paris" country="France" periode="XVIIème" gps="48.856614, 2.352222">La scène est à Paris.</set>-->
+</front>
+<body>
+<div type="acte" n="1">
+                <head>LES FAUX MOSCOVITES</head>
+<div type="scene" n="1">
+                    <head>SCÈNE PREMIÈRE. Lubin, Lubine.</head>
+<sp who="#lubin">
+                        <speaker>LUBIN, ivre.</speaker>
+                        <l n="1">Ce n'était pas du vin, c'était de l'ambroisie.</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="2" part="I">L'ivrogne.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="2" part="F">Laisse-moi vivre à ma fantaisie.</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="3">Et crève, que jamais je ne te puisse voir.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="4">Nargue, je veux toujours... noir à noircir du noir.</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="5">Il croit avoir sa boîte ; ah ! Le maudit ivrogne.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="6">Quand je fais mon métier, va faire ta besogne,</l>
+                        <l n="7">Que je me porte bien quand je suis en repos</l>
+                        <l n="8" part="I">Noircir....</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="8" part="F">Il croit toujours la boîte sur son dos,</l>
+                        <l n="9" part="I">Apprends de moi, Lubin.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="9" part="F">Apprends de moi, Lubine.</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="10" part="I">Écoute-moi,coquin.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="10" part="F">Je t'écoute, coquine.</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="11">Puisque tu mange tout avecque cent vauriens</l>
+                        <l n="12">Je vais me séparer et de corps et de biens,</l>
+                        <l n="13">Tu ne retrouveras que les quatre murailles</l>
+                        <l n="14" part="I">J'entre en condition tout_à_l_heure.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="14" part="F">Tu railles.</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="15">Tu verras,tu verras si je railles ce soir, </l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="16">Hé ! Je sais les moyens.... noir à noircir du noir.</l>
+                        <l n="17">Ma femme, tu crois donc à cause qu'on enrage</l>
+                        <l n="18">Quand on est marié qu'on se des-mariage.</l>
+                        <l n="19">Oui-da ! Je le sais bien, je veux dîner ce soir</l>
+                        <l n="20">Mais va-t-en car jamais... noir à noircir du noir.</l>
+                    </sp>
+</div>
+<div type="scene" n="2">
+                    <head>SCENE II. Gorgibus, Lubine.</head>
+<sp who="#lubine">
+                        <speaker>LUBINE, heurte à la porte de Gorgibus.</speaker>
+                        <l n="21" part="I">Je viens pour vous servir, Monsieur.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="21" part="F">Tant mieux, Lubine.</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="22">Mais, Monsieur, qu'avez-vous, qu'est-ce qui vous chagrine,</l>
+                        <l n="23">Vous êtes tout changé , le chagrin ne vaut rien,</l>
+                        <l n="24">Il faut se réjouir, vous avez tant de bien.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="25">J'attends des étrangers, des gens de conséquence,</l>
+                        <l n="26">Et j'avance pour eux des sommes d'importance,</l>
+                        <l n="27">Leurs interprètes sont chez moi depuis huit jours,</l>
+                        <l n="28">Qui lèvent des brocards, des satins, des velours ;</l>
+                        <l n="29">J'ai donné mille_écus à Monsieur_l_Interprete,</l>
+                        <l n="30">C'est bien de l'argent sûr. Mais j'avance, je prête,</l>
+                        <l n="31">Puis ces Interpréteux font de fort grands repas </l>
+                        <l n="32">Leurs maîtres cependant viennent à petit pas,</l>
+                        <l n="33">Je crains bien de passer ici pour une bête,</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="34" part="I">Vraiment j'en ai bien peur..</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="34" part="F">J'en ai martel_en_tête,</l>
+                        <l n="35">Ils devaient arriver quatre_jours après eux,</l>
+                        <l n="36">Dés demain je les veux faire coffrer tous deux ; </l>
+                        <l n="37">S'ils n'arrivent ce soir, le coup est inmanquable</l>
+                        <l n="38" part="I">Surtout, garde ma fille.</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="38" part="F">Elle est bien mariable,</l>
+                        <l n="39">Votre fille, Monsieur, vous la faites languir,</l>
+                        <l n="40">Ne voir bête ni gens, hé ! C'est pour en mourir.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="41">Tais-toi, voici je crois des étrangers, Lubine.</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="42">Ceux-là des étrangers ? Ils n'en ont pas la mine,</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="43" part="I">Êtes-vous étrangers, Messieurs ?</l>
+                    </sp>
+</div>
+<div type="scene" n="3">
+                    <head>SCÈNE III. Gorgibus, Lubine, La Ramée, Sans-souci.</head>
+<sp who="#la-ramee">
+                        <speaker>LA RAMÉE.</speaker>
+                        <l n="43" part="F">Pourquoi ? Monsieur.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="44">N'avez-vous point ouï parler d'un grand seigneur,</l>
+                        <l n="45">Qui vient de Moscovie avec grand équipage, grand train.</l>
+                    </sp>
+<sp who="#sans-souci">
+                        <speaker>SANS-SOUCI.</speaker>
+                        <l n="46" part="I">Non pas, Monsieur.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="46" part="F">Lubine, entrons, j'enrage,</l>
+                        <l n="47">Adieu, Messieurs, je suis votre humble serviteur.</l>
+                    </sp>
+<sp who="#la-ramee">
+                        <speaker>LA RAMÉE.</speaker>
+                        <l n="48">Nous sommes tout à vous, Monsieur, et de grand coeur.</l>
+                    </sp>
+<sp who="#sans-souci">
+                        <speaker>SANS-SOUCI.</speaker>
+                        <l n="49">Puisque nous revenons malheureux de l'armée,</l>
+                        <l n="50">Que veux- tu faire ici, mon pauvre la_Ramée,</l>
+                        <l n="51">Si tu ne veux voler, tu vas mourir de faim ,</l>
+                        <l n="52">Veux-tu de porte en porte aller tendre la main.</l>
+                        <note type="L">Roue : Anciennement, genre de supplice dans lequel, après avoir rompu un condamné, on l'attachait sur une roue. [L]</note>
+                        <l n="53">Pour moi j'aimerais mieux qu'on me vit sur la Roue.</l>
+                        <l n="54">Que faire le métier de ces âmes de boue.</l>
+                    </sp>
+<sp who="#la-ramee">
+                        <speaker>LA RAMÉE.</speaker>
+                        <l n="55">Mais si nous sommes pris, quel fera notre sort,</l>
+                        <l n="56">Il n'en faut espérer qu'une honteuse mort.</l>
+                    </sp>
+<sp who="#sans-souci">
+                        <speaker>SANS-SOUCI.</speaker>
+                        <l n="57">Hé bien soit. La mort est la fin de toutes choses,</l>
+                        <l n="58">Et la vie a bien plus d'épines que de roses,</l>
+                        <l n="59">Tu tirais au billet au camp pour trois tétons,</l>
+                        <l n="60">Que servent à présent tant de réflexions.</l>
+                    </sp>
+<sp who="#la-ramee">
+                        <speaker>LA RAMÉE.</speaker>
+                        <l n="61">À t'éprouver, mon cher, ne crois pas que je tremble,</l>
+                        <l n="62">Ou nous ferons fortune, ou périrons ensemble ;</l>
+                        <l n="63">Voilà mon sentiment, et pour savoir le tien</l>
+                        <l n="64">Je trouvais à propos, de te cacher le mien</l>
+                        <l n="65">Je fais le premier vol, ôtons-nous du passage,</l>
+                        <l n="66">Tu verras si j'en suis à mon apprentissage.</l>
+                    </sp>
+</div>
+<div type="scene" n="4">
+                    <head>SCÈNE IV. La Ramée, Sans-Souci, La Montagne, Jolicoeur.</head>
+<sp who="#la-ramee">
+                        <speaker>LA RAMÉE.</speaker>
+                        <l n="67">Est-ce une illusion, regarde Sans-souci,</l>
+                        <l n="68">Vois-je pas Jolicoeur, et la_Montagne aussi.</l>
+                    </sp>
+<sp who="#sans-souci">
+                        <speaker>SANS-SOUCI.</speaker>
+                        <l n="69" part="I">Ils sont en financiers</l>
+                    </sp>
+<sp who="#la-ramee">
+                        <speaker>LA RAMÉE.</speaker>
+                        <l n="69" part="M">Ce font eux.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="69" part="F">C'est nous-mêmes.</l>
+                    </sp>
+<sp who="#la-ramee">
+                        <speaker>LA RAMÉE.</speaker>
+                        <l n="70">Ha ! Le maudit hâbleur qui nous dit ce carême</l>
+                        <l n="71">Que vous aviez dans _Tours été roués tout deux.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="72">Un semblable destin serait assez fâcheux,</l>
+                        <l n="73" part="I">Et qui nous a donc fait cet honneur.</l>
+                    </sp>
+<sp who="#sans-souci">
+                        <speaker>SANS-SOUCI.</speaker>
+                        <l n="73" part="F">Saint-Étienne.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="74" part="I">Lui-même est près de Blois au soleil.</l>
+                    </sp>
+<sp who="#sans-souci">
+                        <speaker>SANS-SOUCI.</speaker>
+                        <l n="74" part="F">Qu'il s'y tienne</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="75" part="I">Il est par ma foi sec.</l>
+                    </sp>
+<sp who="#sans-souci">
+                        <speaker>SANS-SOUCI.</speaker>
+                        <l n="75" part="F">Vous étiez son appui.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="76">Nous ? Nous n'avons point eu de commerce avec lui,</l>
+                        <l n="77">Il eut la question, et lui plutôt qu'un autre</l>
+                        <l n="78">Eut dit au second pas, et sa vie, et la nôtre.</l>
+                        <l n="79">Ce n'était qu'un coquin, un fripon achevé.</l>
+                    </sp>
+<sp who="#sans-souci">
+                        <speaker>SANS-SOUCI.</speaker>
+                        <l n="80">Si bien qu'en bons bourgeois vous battez le pavé,</l>
+                        <l n="81">Le commerce va-t-il, le guet fait il la ronde.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="82">À Paris, vous venez je crois de l'autre monde,</l>
+                        <l n="83">Vole-t-on dans Paris, depuis un an ou deux.</l>
+                    </sp>
+<sp who="#la-ramee">
+                        <speaker>LA RAMÉE.</speaker>
+                        <l n="84" part="I">Et qu'y faites-vous donc ?</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="84" part="F">Nous y sommes heureux</l>
+                        <l n="85">Sous ces déguisements, et si sans repartie</l>
+                        <l n="86">Vous voulez bien tous deux être de la partie</l>
+                        <l n="87">Pour un enlèvement : ce que l'on donnera</l>
+                        <l n="88">Comme frère après l'on le partagera,</l>
+                        <l n="89">J'ai déjà cent louis qui feront à nous quatre.</l>
+                    </sp>
+<sp who="#sans-souci">
+                        <speaker>SANS-SOUCI.</speaker>
+                        <l n="90">Nous en sommes ma foi ; s'il faut même se battre</l>
+                        <l n="91">Vous savez si le fer et le feu nous font peur.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="92">Je sais votre bravoure, et connais votre coeur,</l>
+                        <l n="93">Mais nous n'avons besoin ici que de finesse,</l>
+                        <l n="94">Que de nombre de gens et que d'un peu d'adresse,</l>
+                        <l n="95">Ceux qui jadis vivaient de vol, d'assassinats,</l>
+                        <l n="96">Dans Paris, à présent, sont gueux comme des rats.</l>
+                    </sp>
+<sp who="#sans-souci">
+                        <speaker>SANS-SOUCI.</speaker>
+                        <l n="97" part="I">Quoi ? L'on n'y vole plus.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="97" part="F">Non, la peste me crève,</l>
+                        <note type="L">Grève : Place de Paris sur le bord de la Seine, à côté de l'hôtel de ville, où se faisaient les exécutions juridiques. [L]</note>
+                        <l n="98">Volez ce soir, demain on vous mène à la grève,</l>
+                        <l n="99">Paris ne vaut plus rien, le guet est en tous lieux</l>
+                        <l n="100">Dedans les grands chemins on s'y sauve bien mieux.</l>
+                    </sp>
+<sp who="#sans-souci">
+                        <speaker>SANS-SOUCI.</speaker>
+                        <l n="101">Il faut que vous n'ayez d'un an sorti les portes,</l>
+                        <l n="102">Tout autour de Paris on a mis cent cohortes,</l>
+                        <l n="103">Les archers à la ronde en mille endroits postés,</l>
+                        <l n="104">Vous y battent l'estrade encor de tous côtés,</l>
+                        <l n="105" part="I">C'est bien pis qu'à Paris. </l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="105" part="F">Paris est tout de même,</l>
+                        <l n="106">Il n'y faut plus user que d'une adresse extrême,</l>
+                        <l n="107">Cela seul nous nourrit depuis plus de deux_ans ;</l>
+                        <l n="108">Sachez... mais c'est ici le chemin des passants ;</l>
+                        <l n="109">Sortons, car en ce lieu l'on pourrait nous entendre,</l>
+                        <l n="110">Allez aux trois_Maillets, nous allons nous y rendre</l>
+                        <l n="111" part="I">C'est où chacun s'habille..</l>
+                    </sp>
+</div>
+<div type="scene" n="5">
+                    <head>SCÈNE V. La Montagne, Jolicoeur, Lubine.</head>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="111" part="M">Ah ! Lubine.</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="111" part="F">Ah ! Messieurs,</l>
+                        <l n="112">Mon mari m'a réduite au dernier des malheurs.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="113">Quel[le] bête est-ce donc que ton mari ; hé,le traître,</l>
+                        <l n="114">Plût à Dieu que je fusse encor à le connaître</l>
+                        <l n="115" part="I">Le méchant.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="115" part="F">Quel est-il, nous saurons l'adoucir.</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="116" part="I">Il est crieur .</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="116" part="M">De vins.</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="116" part="F">Non, de noir à noircir,</l>
+                        <l n="117">Le malheureux qu'il est, je sais ce qu'il me coûte</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="118">C'est quelque ivrogne enfin, je n'en fais point de doute,</l>
+                        <l n="119" part="I">Mais ! que veux- tu de nous.</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="120">Vous supplier, Monsieur,</l>
+                        <l n="121">Que je me prostitue aux pieds du grand seigneur</l>
+                        <l n="122">Quand il sera venu ; s'il avait agréable</l>
+                        <l n="123">De me démarier d'avec ce misérable.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="124" part="I">Mais il faut des raisons.</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="125">Eh ! Messieurs, j'en ai cent,</l>
+                        <l n="126">Pour un mari déjà, ce n'est qu'un innocent,</l>
+                        <l n="127">Jamais au grand jamais... Enfin c'est un infâme ...</l>
+                        <l n="128">Auprès de qui je n'ai que le seul nom de femme.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="129" part="I">C'est ton premier mari, dis.</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="129" part="F">Oui pour mon malheur.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="130" part="I">Des enfants, en as-tu ?</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="130" part="F">Non pas de lui, Monsieur,</l>
+                        <l n="131" part="I">Le moyen.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="131" part="F">Cette affaire est assez d'importance,</l>
+                        <l n="132" part="I">Casser un mariage.</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="132" part="F">En prouvant l'impuissance</l>
+                        <l n="133">On le casse, Monsieur, il n'est rien plus commun,</l>
+                        <l n="134">Je dis net comme un verre on n'en manque pas un.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="135">Hé bien, le grand seigneur vous rendra cet office.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="136" part="I">Nous vous y servirons</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="136" part="F">Le bon Dieu vous bénisse.</l>
+                        <l n="137">Je viendrai donc tantôt aux pieds du grand seigneur.</l>
+                    </sp>
+</div>
+<div type="scene" n="6">
+                    <head>SCÈNE VI. Gorgibus, La Montagne, Jolicoevr, Lubine.</head>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="138" part="I">À Quoi t'amuses-tu, Lubine.</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="138" part="F">À rien, Monsieur,</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="139">Parlons de Gorgibus son âme est mal contente</l>
+                        <l n="140">Jolicoeur,je crains bien que le diable le tente,</l>
+                        <l n="141">Et que pour s'éclaircir de notre fausseté</l>
+                        <l n="142">Il ne nous fasse mettre en lieu de sûreté.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="143">Cette affaire pour nous aurait d'étranges suites ,</l>
+                        <l n="144">Ayons dés aujourd'hui tous nos faux Moscovites,</l>
+                        <l n="145">Les habits sont tous prêts.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="145" part="F">Oui, mais où les trouver,</l>
+                        <l n="146" part="I">Depuis huit jours j'y rêve.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="146" part="F">À quoi bon tant rêver,</l>
+                        <l n="147">Cherchons-les. Notre but est d'enlever la fille,</l>
+                        <l n="148">Nous avons cent_louis du Baron_de_Jonquille,</l>
+                        <l n="149">Pour cet enlèvement il la veut épouser,</l>
+                        <l n="150">Mais qu'il l'épouse ou non, gardons-nous de jaser</l>
+                        <l n="151">Disons que nous voulons faire une Comédie,</l>
+                        <l n="152">Ou quelque mascarade, enfin quelque folie,</l>
+                        <l n="153">Car nous avons besoin de huit ou dix faquins,</l>
+                        <l n="154">Et dire son secret à de pareils coquins,</l>
+                        <l n="155">Nous ferions dedans peu d'étranges caprioles</l>
+                        <l n="156">Gorgibus nous a bien donné trois_cents_pistoles</l>
+                        <l n="157" part="I">Dessus ces blancs signez ..</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="157" part="F">Puis il a répondu</l>
+                        <note type="C">La Rue aux Fers fut une ancienne rue de Paris située dans le 4ème arrondissement et qui a été absorbée en partie par la rue Berger </note>
+                        <l n="158">Dedans la rue_aux_Fers tout le brocard est dû,</l>
+                        <l n="159" part="I">Tout est-il chez Dame_Anne au moins ?</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="159" part="F">Ah ! La bonne figure.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="160" part="I">Voilà notre vrai fait</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="160" part="F">Je t'en assure.</l>
+                    </sp>
+</div>
+<div type="scene" n="7">
+                    <head>SCÈNE VII. Jolicoeur, La Montagne, Lubin.</head>
+<sp who="#lubin">
+                        <speaker>LUBIN, sort en chantant.</speaker>
+                        <l n="161">En revenant de Canadas,</l>
+                        <l n="162">En revenant de Canadas,</l>
+                        <l n="163">Notre ôte qui avait nom Colas,</l>
+                        <l n="164">Et st' épaule branle branle ,</l>
+                        <l n="165">Et stella ne branle pas.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="166">Bonjour donc, camarade.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="167">Ils sont tous au moulin...</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="168" part="I">Nous nous connaissons tant.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="168" part="F">Oui, je te vis demain.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="169">C'est lui qui dans Turin se signala de sorte.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="170">Si je connais Turin,que le diable m'emporte ,</l>
+                        <l n="171" part="I">Comment est-il vêtu ?</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="171" part="F">Bon ! Je dis à Turin,</l>
+                        <l n="172">Il fut aux ennemis une pique à la main,</l>
+                        <l n="173">Il en tua, je crois, de sa main plus de trente</l>
+                        <l n="174" part="I">Dans la tranchée.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="174" part="F">Oh oui, j'ai la main massacrante,</l>
+                        <l n="175">Mais j'avais des tranchées comme vous dites là</l>
+                        <l n="176">Qui me tranchais le ventre ; ah ! Vraiment sans cela</l>
+                        <l n="177">Vous m'eussiez bien vu tous faire un autre carnage.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="178" part="I">C'est donc son élément que la guerre.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="178" part="F">Il y nage.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="179" part="I">Oui, je nage fort bien.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="179" part="F">Mais ce fut à Cazal</l>
+                        <l n="180">Où ce brave fit voir qu'il n'avait point d'égal.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="181" part="I">Oui pour dans Cazal.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="181" part="F">Il fut tête baissée</l>
+                        <l n="182">Et perça l'escadron d'une garde avancée,</l>
+                        <l n="183">À coups de pistolet et l'épée à la main.</l>
+                        <l n="184">Bref il fit à Cazal l'action d'un Romain.</l>
+                        <l n="185">Il va tête baissé, enfin il ne s'enquête.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="186">Oui toujours en marchant, moi je baisse la tête</l>
+                        <l n="187" part="I">Dans Cazal et partout.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="187" part="F">Mais après tant d'honneur</l>
+                        <l n="188">Le fort le fit tomber dans un petit malheur,</l>
+                        <l n="189">Il vola dans Cazal un vivandier je pense,</l>
+                        <l n="190">Cela lui fit donner le fouet sous la potence</l>
+                        <l n="191">Avec une brûlure ici qui lui fit mal.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="192">Vous vous trompez, jamais je ne fus à Cazal.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="193">Non non, c'est pour railler qu'on dit ces fariboles ;</l>
+                        <l n="194">Écoute, es-tu d'humeur à gagner vingt pistoles,</l>
+                        <l n="195" part="I">Bien vêtu, bien nourri.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="195" part="F">Cela n'irait pas mal ;</l>
+                        <l n="196">Je le veux, mais jamais je ne fus à Cazal,</l>
+                        <l n="197" part="I">Au moins.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="197" part="F">Je le sais bien.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="197" part="F">Morbleu c'est que j'enrage.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="198">Écoute, c'est pour faire un fort grand personnage</l>
+                        <l n="199">Dans une comédie, et qui ne dira mot.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="200">Je suis votre homme, allez, je ne suis pas un sot</l>
+                        <l n="201">J'ai dessus le Pont-neuf joué deux ou trois scènes</l>
+                        <l n="202">Dans une comédie au Raviment des Laines,</l>
+                        <l n="203">Nous tirions des manteaux, quatre au cinq furent pris</l>
+                        <l n="204" part="I">Et furent tous pendus.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="204" part="M">Et toi ?</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="204" part="F">J'eus des amis,</l>
+                        <l n="205">Mais de fort bons amis, sans user de prière</l>
+                        <l n="206">Il me servirent là de la belle manière.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="207">Voilà de grands amis, et qui sont-ils, dis-moi.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="208">Un Président nommé Monsieur_de_Sauve-toi,</l>
+                        <l n="209">Et Monsieur_Gagne_au_pied, un conseiller encore</l>
+                        <l n="210">Monsieur_Tire_de_long, un greffier que j'adore</l>
+                        <l n="211">L'on me donna va-t-en, un avocat d'honneur,</l>
+                        <l n="212">Je pris Jacques_de_loge après pour procureur.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="213">Tu fis fort bien, ceux-là peuvent sauver la vie.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="214" part="I">Voyons donc, que ferai-je.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="214" part="F">un Grand de Moscovie,</l>
+                        <l n="215">Et tu diras hio lors que tu parleras</l>
+                        <l n="216">Hio veut dire oui, tu baragouineras</l>
+                        <l n="217">Quelque étrange jargon, mais trouve nous encore</l>
+                        <l n="218">Des gens pour t'escorter la grande suite honore,</l>
+                        <l n="219">Tous seront bien vêtus et bien payez de nous.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="220">Allons, s'il en faut vingt je vous les livre tous,</l>
+                        <l n="221">Serons-nous bien nourris, j'aime à voir des marmites</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="222">Comment, n'as- tu pas vu dîner les Moscovites,</l>
+                        <l n="223" part="I">Tu seras tout comme eux,</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="223" part="F">Je les ai vus dix fois,</l>
+                        <l n="224">Peste, nous ferons donc traitez comme des Rois,</l>
+                        <l n="225">Les cailles, les perdrix, là dedans digérées,</l>
+                        <l n="226">Faudra-il faire aussi toutes leurs simagrées .</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="227" part="I">Il les contrefera, c'est un vrai singe.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="227" part="F">Oui moi,</l>
+                        <l n="228">Je les contreferai comme eux-mêmes, ma foi,</l>
+                        <l n="229">J'y servais d'officier, je demeurais tout proche.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="230" part="I">Quoi, de Maître_d_hôtel ?</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="230" part="F">Non,j'y tournais la broche.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="231" part="I">Le temps nous presse, allons.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="231" part="F">Les habits sont-ils prêts,</l>
+                        <l n="232" part="I">Il me faut le plus beau.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="232" part="F">Va, tous sont faits exprès.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="233">Je veux que tout Paris nous rende des visites ,</l>
+                        <l n="234">Car nous allons passer pour de vrais Moscovites,</l>
+                        <l n="235">Étant vêtus comme eux nous serons tous égaux,</l>
+                        <l n="236">Hors qu'ils seront les vrais et nous serons les faux,</l>
+                        <l n="237">Que l'on mette un balustre autour de notre table</l>
+                        <l n="238">Lorsque nous mangerons, car je me donne au diable</l>
+                        <l n="239">Nous serions accablés dès le premier repas.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="240" part="I">On en fera mettre un.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="240" part="F">Peste, ni manquez pas.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="241">Allons donc, car il faut pour les bien contrefaire,</l>
+                        <l n="242">Instruite tous nos gens des choses qu'il faut faire.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="243" part="I">Je leur montrerai tout.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="243" part="F">Cela n'ira pas mal.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="244">Au moins, Messieurs, jamais je ne fus à Cazal.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="245">Non, va quérir tes gens, le rendez-vous se donne</l>
+                        <l n="246" part="I">Aux_Maillets, les sais-tu ?</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="246" part="F">Moi bon ; mieux que personne.</l>
+                    </sp>
+</div>
+<div type="scene" n="8">
+                    <head>SCÈNE VIII. Gorgibus, Suzon.</head>
+<sp who="#suzon">
+                        <speaker>SUZON.</speaker>
+                        <l n="247">Vous devriez mon père attendre encore un peu.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="248">Non, je n'attendrai plus ; pour mieux couvrir mon jeu</l>
+                        <l n="249">Je me suis adouci devant eux, c'est un leurre</l>
+                        <l n="250">Lubine amènera les sergents tout à l'heure.</l>
+                    </sp>
+<sp who="#suzon">
+                        <speaker>SUZON.</speaker>
+                        <l n="251">Quoi donc, vous les allez faire mettre en prison.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="252" part="I">Oui.</l>
+                    </sp>
+<sp who="#suzon">
+                        <speaker>SUZON.</speaker>
+                        <l n="252" part="F">Si les étrangers arrivaient, que sait-on,</l>
+                        <l n="253">Vous vous feriez fourré dans une étrange affaire,</l>
+                        <l n="254" part="I">Peut-être sont ils prêt d'ici.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="254" part="F">Mais comment faire,</l>
+                        <l n="255" part="I">Si ce sont des coquins.</l>
+                    </sp>
+<sp who="#suzon">
+                        <speaker>SUZON.</speaker>
+                        <l n="255" part="F">Renvoyez vos sergents,</l>
+                        <l n="256">Mon père, je les crois de fort honnêtes gens.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="257">Les as-tu vus, dis-moi, pour parler de la sorte.</l>
+                    </sp>
+<sp who="#suzon">
+                        <speaker>SUZON.</speaker>
+                        <l n="258">Je les ai regardés par le trou de la porte.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="259">Vous les avez donc vus, malgré tout mon pouvoir.</l>
+                    </sp>
+<sp who="#suzon">
+                        <speaker>SUZON.</speaker>
+                        <l n="260">Par un si petit trou, qu'est-ce que l'on peut voir.</l>
+                    </sp>
+</div>
+<div type="scene" n="9">
+                    <head>SCÈNE IX. Lubine, Gorgibus, Suzon.</head>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="261">Et vite le couvert, du foin et de l'avoine,</l>
+                        <l n="262">Les Moscovites sont au quartier_Saint-Antoine,</l>
+                        <note type="L">Bidet : Cheval ordinairement de petite taille, spécialement destiné à porter un cavalier dans les voyages. [L]</note>
+                        <l n="263">On dit qu'ils font montez sur de petits bidets,</l>
+                        <l n="264">Pour les voir on s'étouffe à la porte_Bauders,</l>
+                        <l n="265">Tout le monde déjà s'assomme en notre rue,</l>
+                        <l n="266">Et dedans leur chemin par ma foi l'on s'y tue,</l>
+                        <l n="267">Vous voilà dans le gain et dedans le bonheur ;</l>
+                        <l n="268">Ah ! Tout le monde dit que c'est un grand seigneur.</l>
+                    </sp>
+</div>
+<div type="scene" n="10">
+                    <head>SCÈNE X. La Montagne, Gorgibus, Suzon, Lubine, Jolicoeur.</head>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="269">Les voici, savez-vous les choses qu'il faut faire,</l>
+                        <l n="270">Pour les saluer tous et les bien recevoir.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="271" part="I">Non, je ne les sais pas.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="271" part="F">Mais il les faut savoir ?</l>
+                        <l n="272">D'abord le grand seigneur me saluera moi-même ;</l>
+                        <l n="273">Voyez comme je fais, vous ferez tout de même,</l>
+                        <l n="274">Votre fille sera surtout avecque vous,</l>
+                        <l n="275">Car après mon salut il vous saluera tous ;</l>
+                        <l n="276">D'abord qu'ils ont dîné, qu'ils ont fait bonne_chère,</l>
+                        <l n="277">Tout ce qu'ils veulent faire il leur faut laisser faire.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="278">Mais si ces choses là vont à mon déshonneur.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="279">Ah ! Non,ce n'est pas là le but du grand seigneur,</l>
+                        <l n="280">C'est après le repas l'exercice ordinaire,</l>
+                        <l n="281">Tout sera dans l'honneur, ce que vous devez faire</l>
+                        <l n="282">Et de vous voir d'abord sur un siège un peu haut</l>
+                        <l n="283">Pour les voir ou combattre, ou monter à l'assaut,</l>
+                        <l n="284">Ou comme ils sont d'humeur martiale et civile</l>
+                        <l n="285">Ils représenteront le sac de quelque Ville,</l>
+                        <l n="286">Puis chacun va dormir dans son appartement.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="287" part="I">Voilà bien des façons .</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="287" part="F">Cela dure un moment.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="288">Toutes ces façons là ne se font point en France.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="289">Mais préparez-vous tous, je l'entends qui s'avance,</l>
+                        <l n="290">Là les tambours battent.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="291">Ça, ça, préparons-nous, il nous faut tous ranger.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="292">Que l'on fasse servir, car il voudra manger.</l>
+                    </sp>
+</div>
+<div type="scene" n="11">
+                    <head>SCÈNE XI. Lubin, Gorgibus, La Montagne, Jolicoeur, Suzon, Fanchon, Aminte.</head>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="293">Vous êtes dispensé de lui faire harangue,</l>
+                        <stage type="galimatia">Lubin, ici il baragouine.</stage>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="294">Mais que demande-t-il je n'entends pas sa langue.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="295" part="I">Il demande les lieux.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="295" part="F">Est-ce là ce qu'il dit,</l>
+                        <note type="L">Bourlet :  Coussinet rempli de bourre, qui est fait en rond, avec un vide au milieu. Bourrelet pour porter un fardeau. Bourrelet à bassin. [L]</note>
+                        <l n="296">Le bassin, le bourlet, tout est auprès son lit.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="297">Il demande les lieux où l'on le prétend mettre.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="298">Ah ! Je vais l'y mener s'il me le veut permettre.</l>
+                        <stage type="galimatia">Lubin, ici il baragouine.</stage>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="299" part="I">Mais s'il voulait dîner auparavant.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="299" part="F">Hyo, hye.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="300" part="I">Est-ce qu'il veut manger.</l>
+                        <l n="300" part="F">Hyo, hyo, hyo.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="301">Voilà ce qu'il demande.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="302">J'ai de fort bons perdreaux ; aime-t-il cette viande ?</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN. il jargonne.</speaker>
+                        <l n="303">Yo, yo, yo.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="304">Dit-il pas qu'il les hait, et qu'ils ne valent rien ?</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="305">La peste, non, je dis que je les aime bien. Yo, yo.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="306" part="I">Hé traître ! Que fais-tu ?</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="306" part="F">J'entends bien ce langage.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="307">Faites-lui donc savoir que j'aime tout, j'enrage.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="308">Ne parle plus Français, ne dis qu'yo, yo.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="309">D'un grand cochon de lait, et d'un gros aloyau.</l>
+                        <l n="310" part="I">En mangerait-il bien ?</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="310" part="F">Yo, yo, yo.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="311">Il ne boit que de l'eau, rien n'est plus pitoyable.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="312">Je parlerai Français, ou je me donne au diable.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="313">L'eau pour le grand seigneur est pire qu'un poison.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="314" part="I">Je bois mon vin tout pur, au moins, yo,yo .</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="314" part="F">Il a raison :</l>
+                        <l n="315">Le vin pur en effet est un jus bien aimable,</l>
+                        <l n="316" part="I">Il en boira de bon, le mien est admirable.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN, en jargonnant.</speaker>
+                        <l n="316" part="F">Yo, yo, yo.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <stage type="carry">Là l'on apporte la table toute servie.</stage>
+                        <l n="317">Quand il veut Francizer, on l'entend assez bien,</l>
+                        <l n="318">Mais quand il Moscovize on n'y comprend plus rien.</l>
+                        <l n="319">Voila le dîner prêt, il peut se mettre à table ;</l>
+                        <l n="320" part="I">Des sièges.</l>
+                        <stage type="galimatia">Lubin fait un long jargon en coupant les viandes et les présentant aux autres.</stage>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="320" part="M">Cracq.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="320" part="M">Gricq</l>
+                        <stage type="galimatia">Lubin en avalant il baragouine.</stage>
+                        <l n="320" part="M">Crocq.</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="320" part="F">Le Cochon est, dit-il, admirable,</l>
+                        <stage type="galimatia/carry">Lubin baragozine longtemps le verre à la main.</stage>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE aux Dames.</speaker>
+                        <l n="321" part="I">Il boit à vos santés.</l>
+                    </sp>
+<sp who="#monsieur-aminthe">
+                        <speaker>MONSIEUR AMINTHE.</speaker>
+                        <l n="321" part="F">Que ce langage est sot !</l>
+                        <l n="322">Quoi ! parler si longtemps pour ne dire qu'un mot ?</l>
+                        <l n="323">Il vient de boire à vous , il faut faire de même,</l>
+                        <l n="324" part="I">N'hésitez pas, Madame.</l>
+                    </sp>
+<sp who="#monsieur-aminthe">
+                        <speaker>MONSIEUR AMINTHE.</speaker>
+                        <l n="324" part="F">Ah, la rigueur extrême !</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="325">C'est la marque et le sceau de son affection.</l>
+                    </sp>
+<sp who="#monsieur-aminthe">
+                        <speaker>MONSIEUR AMINTHE.</speaker>
+                        <l n="326">Parce qu'il m'aime il faut souffrir la question !</l>
+                        <l n="327">Vous croyez que je boive un verre d'eau_de_vie !</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="328" part="I">C'est l'ordre du pays.</l>
+                    </sp>
+<sp who="#monsieur-aminthe">
+                        <speaker>MONSIEUR AMINTHE.</speaker>
+                        <l n="328" part="F">Hé ! Suis-je en Moscovie ?</l>
+                    </sp>
+<sp who="#suzon">
+                        <speaker>SUZON.</speaker>
+                        <l n="329">Allez le supplier de vous en dispenser.</l>
+                        <stage type="galimatia">Lubin jargonne.</stage>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE.</speaker>
+                        <l n="330">Il vous fait signe au moins de ne pas avancer,</l>
+                        <l n="331">Madame. Il dit qu'il est à sa femme fidèle</l>
+                        <l n="332">Et qu'il ne veut avoir de l'amour que pour elle.</l>
+                    </sp>
+<sp who="#monsieur-aminthe">
+                        <speaker>MONSIEUR AMINTHE.</speaker>
+                        <l n="333" part="I">Comment ?...</l>
+                    </sp>
+<sp who="#jolicoeur">
+                        <speaker>JOLICOEUR.</speaker>
+                        <l n="333" part="F">Il ne faut point vous en mettre en courroux,</l>
+                        <l n="334">Il en a refusé d'aussi belles que vous.</l>
+                    </sp>
+</div>
+<div type="scene" n="13">
+                    <head>SCÈNE XIII. Lubine, Lubin, 
+Gorgibus, Jolicoeur, La Montagne, Gorgibus, La Ramée, Sans-souci, Suzon, Monsieur Aminte.</head>
+<note type="c">Il n'y a pas de scène numérotée XII.</note>
+<sp who="#lubine">
+                        <speaker>LUBINE, à l'Interprete aux pieds de Lubin.</speaker>
+                        <l n="335">Monsieur... Expliquez ce qu'il faut que je die.</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN.</speaker>
+                        <l n="336">Ma carogne de femme est de la Comédie ?</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="337">Mon bon seigneur, je viens ici pour vous prier</l>
+                        <l n="338">D'obtenir le pouvoir de me démarier</l>
+                        <l n="339">D'avec un sac_à_vin, un gueux, un lâche, un traître,</l>
+                        <l n="340">Bref d'avec un mari qui ne le saurait être,</l>
+                        <l n="341">C'est le plus impuissant de tous les impuissants,</l>
+                        <l n="342">Passerais-je sans fruit le plus beau de mes ans ?</l>
+                    </sp>
+<sp who="#lubin">
+                        <speaker>LUBIN, bas.</speaker>
+                        <l n="343">Ah, la carogne là qui s'adresse sa harangue</l>
+                        <l n="344">Dés ce soir je lui veux faire couper la langue.</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="345">C'est un sot, Monseigneur, que chacun montre au doigt,</l>
+                        <l n="346">Il le sait, mais il l'est encor plus qu'il ne croit.</l>
+                        <l n="347">Ce Monseigneur a l'air de mon coquin d'ivrogne.</l>
+                        <stage who="LUBIN" type="exit/run">Lubin, sortant de table et courant après.</stage>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE qui s'enfuit.</speaker>
+                        <note type="L">Carogne : Femme hargneuse, méchante femme. [F]</note>
+                        <l n="348">dis que trop vrai, c'est moi-même, Carogne.</l>
+                    </sp>
+<sp who="#la-montagne">
+                        <speaker>LA MONTAGNE, à Gorgibus.</speaker>
+                        <l n="349">C'est pour faire exercice , il ne faut craindre rien,</l>
+                        <l n="350">Sonnez bien tantarare, allez, tout ira bien.</l>
+                        <stage type="up/carry/entrance">Gorgibus monte sur un siège un cor à la main, et tandis qu'il corne, les filous sortent de chez lui, et enlèvent Suzon, et force paquets.</stage>
+                        <l n="351">Tantarare, tantarare, tantarare, tantarare.</l>
+                        <l n="352">Sait-il bien le chemin ? Je crains qu'il ne s'égare,</l>
+                        <l n="353">Tantatare, tarare, tarare, Tantarare...</l>
+                    </sp>
+</div>
+<div type="scene" n="14">
+                    <head>SCÈNE XIV. Lubine, Gorgibus.</head>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="354">Tantare, ha vraiment ! Le Marquis_de_Jonquille </l>
+                        <note type="L">Tararer : Se moquer, avoir du dédain.</note>
+                        <l n="355">s'en va bien autrement tararer votre fille,</l>
+                        <l n="356">Il l'a fait enlever, car je le viens de voir,</l>
+                        <l n="357">Tous ces faux étrangers l'ont mise en son pouvoir !</l>
+                    </sp>
+</div>
+<div type="scene" n="15">
+                    <head>SCÈNE DERNIÈRE. Gorgibus, sa fille, Lubine, Le Baron de Jonquille.</head>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="358">Ha ! Monsieur le Baron, que venez-vous de faire.</l>
+                    </sp>
+<sp who="#suzon">
+                        <speaker>SUZON.</speaker>
+                        <l n="359">Ne vous emportez pas, il n'a rien fait mon père,</l>
+                        <l n="360" part="I">Hélas ! C'est un mouton.</l>
+                    </sp>
+<sp who="#le-baron-de-jonquille">
+                        <speaker>LE BARON DE JONQUILLE.</speaker>
+                        <l n="360" part="F">Modérez ce courroux,</l>
+                        <l n="361">Et consentez enfin que je sois son époux ;</l>
+                        <l n="362">Car de force ou de gré, Monsieur, je le veux être,</l>
+                        <l n="363">J'adore votre fille et vous l'ai fait connaître,</l>
+                        <l n="364">Elle n'aimait assez, puisque dans ce moment</l>
+                        <l n="365">Je l'ai fait consentir à son enlèvement ;</l>
+                        <l n="366">Je vous l'ai demandée, et votre résistance</l>
+                        <l n="367">M'a fait user ici de cette violence.</l>
+                    </sp>
+<sp who="#gorgibus">
+                        <speaker>GORGIBUS.</speaker>
+                        <l n="368">J'y consens, mais mon bien, faut-il qu'il soit perdu.</l>
+                    </sp>
+<sp who="#le-baron-de-jonquille">
+                        <speaker>LE BARON.</speaker>
+                        <l n="369">Tout vous sera rendu.</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="370">Ha! si le grand seigneur pouvait être pendu.</l>
+                        <l n="371">Madame la Baronne, hélas ! faites en sorte</l>
+                        <l n="372">Qu'il soit banni du moins, s'il revient je suis morte,</l>
+                        <l n="373">Si vous ne l'apaisez, hélas ! Il me tuera .</l>
+                    </sp>
+<sp who="#suzon">
+                        <speaker>SUZON.</speaker>
+                        <l n="374">Viens, viens avec nous, il te pardonnera.</l>
+                    </sp>
+<sp who="#lubine">
+                        <speaker>LUBINE.</speaker>
+                        <l n="375">C'est tout au moins, Messieurs, qu'aucun de vous n'en doute,</l>
+                        <l n="376">Quant une fin languit personne ne l'écoute.</l>
+                    </sp>
+</div>
+</div>
+</body>
+</text>
+</TEI>

@@ -62,14 +62,14 @@
         <profileDesc>
             <particDesc>
                 <listPerson>
-                    <person xml:id="premiere-voix" sex="UNKNOWN"><!--WARNING: no castItem found for reference in @who-->
-                        <persName>Premiere Voix</persName>
+                    <person xml:id="premiere-voix" sex="FEMALE">
+                        <persName>Première Voix</persName>
                     </person>
-                    <person xml:id="deuxieme-voix" sex="UNKNOWN"><!--WARNING: no castItem found for reference in @who-->
-                        <persName>Deuxieme Voix</persName>
+                    <person xml:id="deuxieme-voix" sex="MALE">
+                        <persName>Deuxième Voix</persName>
                     </person>
-                    <person xml:id="troisieme-voix" sex="UNKNOWN"><!--WARNING: no castItem found for reference in @who-->
-                        <persName>Troisieme Voix</persName>
+                    <person xml:id="troisieme-voix" sex="MALE">
+                        <persName>Troisième Voix</persName>
                     </person>
                     <person xml:id="les-trois-voix-ensemble" sex="UNKNOWN"><!--WARNING: no castItem found for reference in @who-->
                         <persName>Les Trois Voix Ensemble</persName>
@@ -83,19 +83,19 @@
                     <person xml:id="l-avocat-bredouilleur" sex="UNKNOWN"><!--WARNING: no castItem found for reference in @who-->
                         <persName>L Avocat Bredouilleur</persName>
                     </person>
-                    <person xml:id="l-egyptienne" sex="UNKNOWN"><!--WARNING: no castItem found for reference in @who-->
-                        <persName>L Egyptienne</persName>
+                    <person xml:id="l-egyptienne" sex="FEMALE">
+                        <persName>L'Egyptienne</persName>
                     </person>
-                    <person xml:id="choeur-des-musiciens" sex="UNKNOWN"><!--WARNING: no castItem found for reference in @who-->
+                    <person xml:id="choeur-des-musiciens" sex="UNKNOWN">
                         <persName>Choeur des Musiciens</persName>
                     </person>
-                    <person xml:id="l-egyptien" sex="UNKNOWN"><!--WARNING: no castItem found for reference in @who-->
-                        <persName>L Egyptien</persName>
+                    <person xml:id="l-egyptien" sex="MALE">
+                        <persName>L'Egyptien</persName>
                     </person>
-                    <person xml:id="le-petit-choeur" sex="UNKNOWN"><!--WARNING: no castItem found for reference in @who-->
+                    <person xml:id="le-petit-choeur" sex="UNKNOWN">
                         <persName>Le Petit Choeur</persName>
                     </person>
-                    <person xml:id="monsieur-blondel" sex="UNKNOWN"><!--WARNING: no castItem found for reference in @who-->
+                    <person xml:id="monsieur-blondel" sex="MALE">
                         <persName>Monsieur Blondel</persName>
                     </person>
                     <person xml:id="tous-ensemble" sex="UNKNOWN"><!--WARNING: no castItem found for reference in @who-->
@@ -125,10 +125,33 @@
 		<docDate when="1669"/>
 		 
 		<!--<docImprint>-->
-            <docImprint>À BLOIS, Par JULES HOTOT, Imprimeur et Librairedu Roi, devrant la grande Fontaine. 1669</docImprint><!--</docImprint>-->
+            <docImprint>À BLOIS, Par JULES HOTOT, Imprimeur et Libraire du Roi, devrant la grande Fontaine. 1669</docImprint><!--</docImprint>-->
 		<performance>
 			<ab type="premiere">Représenté pour la première fois au Château de Chambord le 6 ocotbre 1669.</ab>
 		</performance>
+	<castList>
+                <head>PERSONNAGES</head>
+		<castItem>
+                    <role corresp="#premiere-voix">PREMIÈRE VOIX</role>.</castItem>
+		<castItem>
+                    <role corresp="#deuxieme-voix">DEUXIÈME VOIX</role>.</castItem>
+		<castItem>
+                    <role corresp="#troisieme-voix">TROISIÈME VOIX</role>.</castItem>
+		<castItem>
+                    <role corresp="#choeur-des-musiciens">CHOEUR DES MUSICIENS</role>.</castItem>
+		<castItem>
+                    <role corresp="#l-egyptienne">L'ÉGYPTIENNE</role>.</castItem>
+		<castItem>
+                    <role corresp="#l-egyptien">L'ÉGYPTIEN</role>.</castItem>
+		<castItem>
+                    <role corresp="#monsieur-gaye">MONSIEUR GAYE</role>.</castItem>
+		<castItem>
+                    <role corresp="#mademoiselle-de-saint-christophe">MADEMOISELLE DE SAINT-CHRISTOPHE</role>.</castItem>
+		<castItem>
+                    <role corresp="#le-petit-choeur">LE PETIT CHOEUR</role>.</castItem>
+		<castItem>
+                    <role corresp="#monsieur-blondel">MONSIEUR BLONDEL</role>.</castItem>
+	</castList>
 	<!--TODO: usage of set in correct place but with unknown attributes <set location="Chambord" country="France" periode="(non indiqué)" gps="47.616, 1.517"/>-->
 </front>
 <body>

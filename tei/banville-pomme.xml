@@ -1,0 +1,1558 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="fre001956" type="dracor">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>La Pomme</title>
+                <title type="sub">Comédie en un Acte et en vers</title>
+                <author>
+      <idno type="isni">0000000083396506</idno>
+      <idno type="wikidata">Q312630</idno>
+      <persName>
+        <forename>Théodore</forename>
+        <nameLink>de</nameLink>
+        <surname>Banville</surname>
+      </persName>
+    </author><!--Théodore de BANVILLE (1823-1891)-->
+                <editor>Paul FIEVRE</editor>
+            </titleStmt>
+            <publicationStmt>
+                <publisher xml:id="dracor">DraCor</publisher>
+                <idno type="URL">https://dracor.org</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl type="digitalSource">
+                    <ref target="http://theatre-classique.fr/pages/documents/BANVILLE_POMME.xml">Théâtre Classique</ref>
+                    <availability>
+                        <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</licence>
+                    </availability>
+                </bibl>
+                <bibl type="originalSource">
+                    <ref target="https://gallica.bnf.fr/ark:/12148/bpt6k1642269">https://gallica.bnf.fr/ark:/12148/bpt6k1642269</ref>
+                </bibl>
+                <listEvent>
+                    <event type="print" when="1865">
+                        <desc/>
+                    </event>
+                </listEvent>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <particDesc>
+                <listPerson>
+                    <person xml:id="mercure" sex="MALE">
+                        <persName>Mercure</persName>
+                    </person>
+                    <person xml:id="venus" sex="FEMALE">
+                        <persName>Cléopatre</persName>
+                    </person>
+                </listPerson>
+            </particDesc>
+            <textClass>
+                <keywords scheme="http://theatre-classique.fr"> <!--extracted from "genre" and "type" elements-->
+                    <term>Comédie</term>
+                    <term>vers</term>
+                </keywords>
+                <classCode scheme="http://www.wikidata.org/entity/">Q40831</classCode>
+            </textClass>
+        </profileDesc>
+        <revisionDesc>
+            <listChange>
+                <change when="2020-12-04">(mg) file conversion from source</change>
+            </listChange>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:lang="fr">
+	<front>
+		<docTitle>
+			<titlePart type="main">LA POMME</titlePart>
+			<titlePart type="sub">COMÉDIE EN UN ACTE ET EN VERS</titlePart>
+		</docTitle> 
+		<docDate when="1865">MDCCCXV. Tous droits réservés</docDate>
+		<docAuthor>PAR M. THÉODORE DE BANVILLE</docAuthor>
+		<!--<docImprint>-->
+            <docImprint>PARIS. MICHEL LEVY FRÈRES, LIDRAIRES EDITEURS, RUE VIVIENNE, 2 bis, et BOULEVARD DES ITALIENS, 15 à la LIBRAIRIE NOUVELLE.</docImprint>
+            <docImprint>Paris.- Typ. G. Charmerot, 19 rue des Saint-Pères.- 7710.</docImprint><!--</docImprint>-->
+		<performance>
+			<ab type="premiere">REprésenté pour la première vfois à Paris, sur le Théâtre-Français, le 10 juin 30 juin 1865.</ab>
+		</performance>
+	<castList>
+                <head>LES ACTEURS</head>
+		<castItem>
+                    <role corresp="#mercure">MERCURE</role>, Monsieur Coquelin.</castItem>
+		<castItem>
+                    <role corresp="#venus">CLÉOPATRE</role>, Mademoiselle Ponsin.</castItem>
+	</castList>
+	<!--TODO: usage of set in correct place but with unknown attributes <set location="Île de Cythère" country="Grèce" periode="Temps mythologiques" gps="36.25139,23.01806">Le scène est dans l'île de Cythère.</set>-->
+</front>
+<body>
+	<div type="preface">
+		<p>À propos de cette esquisse fugitive,  combine de remerciements n'ai-je pas à adresse ! À le comédie Française dont le comité m'a accueilli avec une sympathie si honorable pour moi ; à son administrateur, lettré exquis et délicat entre tous, qui dans ces circonstances, a voulu être indulgent pour les caprices même les plus frivoles d'un rimeur ; à mon cher ami Régnier, qui m'a offert ses conseils et l'appui de son expérience avec un dévouement fraternel; enfin aux deux comédiens excellents dont le talent a réalisé pour moi l'impossible. Coquelin a la science, la furie, le génie comique, l'inspiration, et comme Théophile Gautier l'a dit, possède à fond les secrets les plus compliqués et les plus insaisissables du vers de comédie, tour à tour lyrique et bouffon; tel que l'a légué Racine. Mademoiselle Poussin, jeune, charmante, gracieuse, artiste accomplie sait mettre dans sa voix merveilleusement belle les accents d'une Célimène idéale. Par reconnaissance pour ces deux admirables interprètes, la Critique, cette fois; a voulu me faire crédit en attendant une oeuvre plus important et m'a traité avec une bienveillance que je ne saurais oublier ; le public a daigné m'encourager par des applaudissements et par des rires plus flatteurs encore ; il ne me reste plus qu'à essayer de justifier des faveurs si peu méritées.</p>
+		<signed>T. B.</signed>
+	</div>
+
+<div type="acte" n="1">
+                <head>LA POMME</head>
+<stage type="decor">Chez la Déesse Vénus, aux portes de la ville de Cythère. Un palais d'été dont les colonne cannelées, les salles bâties à ciel ouvert et les construction prolongées au loin se mêlent à des jardins et des feuillages. Sur les murailles, des flûtes et des lyres. Une statue de l'Amour enfant, nu et appuyé sur son arc ; une fontaine jaillissante, dont l'eau retombe dans un bassin d'or. Jardinières de marbre sculpté d'où s'élancent de grandes fleurs éclatantes ; lits couverts de riches étoffes d'Asie ; meubles d'ivoire. Sur une table de mosaïque sont posés un coffret d'où les riches joyaux débordent, et un miroir à main en or poli. On est au milieu d'une jour d'été brûlant, où tout languit et frissonne dans la lumière blanche.</stage>
+<div type="scene" n="1">
+                    <head>SCÈNE PREMIÈRE.</head>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="1">J'y suis enfin ! - Voilà Cythère, et la maison.</l>
+                        <l n="2">Où demeure Cypris dans la belle saison.</l>
+                        <l n="3">Oh ! Je suis las ! Mes pieds devancent les gazelles,</l>
+                        <l n="4">Et quand je ne cours pas, il faut voler. Mes ailes</l>
+                        <l n="5">N'en peuvent plus. Mon sort me devient odieux.</l>
+                        <l n="6">Quel état que celui de messager des dieux ! </l>
+                        <l n="7">Paresseux et gourmand, ce serait mon affaire</l>
+                        <l n="8">De bien manger, de bien dormir, de ne rien faire</l>
+                        <l n="9">Et d'économiser mon travail et mes pas.</l>
+                        <l n="10">Chansons ! Je ne dors pas et je ne mange pas !</l>
+                        <l n="11">Si je veux sommeiller sous la nuée obscure,</l>
+                        <l n="12" part="I">Mille voix aussitôt m'appellent :</l>
+                        <stage type="imitate">Imitant diverses voix de femmes auxquelles il répond à mesure qu'elles lui parlent.</stage>
+                        <l n="12" part="F">- Ho Mercure !</l>
+                        <l n="13">Hein ? Mercure par ci ! Quoi ? Mercure par-là !</l>
+                        <l n="14">En haut ! En bas ! Partout ! Las ou non, me voilà.</l>
+                        <stage type="toward">Au public.</stage>
+                        <l n="15">Oui, quoi que dieu pasteur, prince et conducteur d'âmes,</l>
+                        <l n="16">C'est moi qui fais encor les courses de ces dames.</l>
+                        <l n="17">Celle-ci veut sa flûte et l'autre son tambour !</l>
+                        <l n="18">Et ce n'est rien auprès des messages d'amour !</l>
+                        <l n="19">À travers les grands cieux je vais de porte en porte,</l>
+                        <l n="20" part="I">Et je les porte.</l>
+                        <stage type="stop">Après une pause.</stage>
+                        <l n="20" part="F">J'en rougis. Mais je les porte</l>
+                        <stage type="imitate">Imitant le ton qu'il prend pour s'acquitter d'un message.</stage>
+                        <l n="21">« Cher seigneur, ce jasmin vient de qui tu sais bien.</l>
+                        <l n="22">Bon espoir. Et surtout pas un mot. N'en dis rien.</l>
+                        <stage type="sweet">D'une voix plus douce, et comme s'acquittant d'un autre message.</stage>
+                        <l n="23">Ma Nymphe, Jupiter de là-haut te fait signe.</l>
+                        <l n="24">Sois heureuse. Il viendra dans son habit de cygne.»</l>
+                        <stage type="get">Tirant la pomme du filet où elle est contenue.</stage>
+                        <l n="25">En ce moment encor je vais porter ceci :</l>
+                        <l n="26">Une pomme. Tout près. Rien qu'à Sparte ! Merci,</l>
+                        <l n="27">À Sparte ! Oui, Jupiter l'envoie. « À la plus belle ! »</l>
+                        <l n="28">C'est-à-dire à la Reine, hier encor rebelle,</l>
+                        <l n="29">Qui, ce matin. Léda trouva ce damoiseau</l>
+                        <l n="30">Plus tendre, j'imagine, en figure d'oiseau !</l>
+                        <l n="31">Donc, j'arrivais à peine, il faut que je reparte.</l>
+                        <l n="32">Il faut porter la pomme à la Reine de Sparte!</l>
+                        <stage type="offended">Avec indignation.</stage>
+                        <l n="33">Ô misère ! Je vis dans un monde enchanté</l>
+                        <l n="34">Où toute forêt cache une divinité,</l>
+                        <l n="35">Où la naïade rit dans chaque source pure,</l>
+                        <l n="36">Où la dryade jette au vent sa chevelure,</l>
+                        <l n="37">Où les Nymphes en choeur sur le mont escarpé</l>
+                        <l n="38">Mènent leur danse agile, et toujours occupé</l>
+                        <l n="39">À conter de la part des Dieux le même conte,</l>
+                        <l n="40">Je n'ai pas le temps d'être amoureux pour mon compte !</l>
+                        <stage type="serious">Avec résolution.</stage>
+                        <l n="41">Eh bien ! Si ! Le coureur se révolte. Je suis</l>
+                        <l n="42">Amoureux fou. D'Hébé. Mais plus je la poursuis,</l>
+                        <l n="43">Plus elle fuit, ou bien elle m'envoie à droite,</l>
+                        <l n="44">À gauche, sans repos. Oui, cette Nymphe adroite</l>
+                        <l n="45">Me fait trotter, courir, Dieux ! – Pourquoi suis-je ici,</l>
+                        <l n="46">À Cythère ? Le fait doit vous être éclairci.</l>
+                        <l n="47">Mais, quand je l'aurai dit, comme l'on va se rire</l>
+                        <l n="48">De ma crédulité ! Je viens, c'est du délire !</l>
+                        <l n="49">Dans le frivole espoir... d'un rien, d'un rendez-vous</l>
+                        <l n="50">Avec Hébé, je viens. mais quoi ! Nous sommes tous</l>
+                        <l n="51">Plus ou moins fous, je viens... dérober la ceinture</l>
+                        <l n="52">De Vénus ! Ô l'étrange et l'absurde aventure !</l>
+                        <l n="53">On peut voler un astre au ciel, on peut vouloir</l>
+                        <l n="54">Faire taire une femme ou rendre un cygne noir ;</l>
+                        <l n="55">Emprisonner la mer d'azur dans la corbeille</l>
+                        <l n="56">D'une nymphe, ou bien suivre en courant une abeille,</l>
+                        <l n="57">On le peut ; mais voler cette ceinture, non !</l>
+                        <l n="58">Or, voici l'incident qui se produit : Junon</l>
+                        <l n="59">Cherche à reconquérir son époux infidèle,</l>
+                        <l n="60">Qui depuis trop longtemps fait le cygne loin d'elle !</l>
+                        <l n="61">Mais pour mener à bien cet honnête roman,</l>
+                        <l n="62">Il lui faut, (dit Hébé,) le divin talisman</l>
+                        <l n="63">Auquel rien ne résiste, en un mot, la ceinture</l>
+                        <l n="64">Dont Cypris elle-même enchante la nature !</l>
+                        <l n="65">Sans doute, on lui dirait en vain : « Prête-nous la ! »</l>
+                        <l n="66">Cypris ne prête plus cette ceinture-là.</l>
+                        <l n="67">Mais si je puis l'avoir par force ou par adresse,</l>
+                        <l n="68">Hébé, si dévouée à sa bonne maîtresse,</l>
+                        <l n="69">Me promet que mes voeux, jusqu'à présent déçus,</l>
+                        <l n="70" part="I">Se pourront voir.</l>
+                        <stage type="proud">Avec fatuité.</stage>
+                        <l n="70" part="F">Je dois me taire là-dessus !</l>
+                        <l n="71">Même, tout est prévu ! Si Junon d'aventure</l>
+                        <l n="72">Réussit sans avoir besoin de la ceinture,</l>
+                        <l n="73">La promesse d'Hébé tient encore, et je suis</l>
+                        <l n="74">Averti, car Junon, dont on sait les ennuis,</l>
+                        <l n="75">A pour premier souci, lorsque Jupiter l'aime,</l>
+                        <l n="76">De l'annoncer au monde, en faisant elle-même</l>
+                        <l n="77">Parler la foudre avec un accent souverain.</l>
+                        <l n="78">La foudre gronde alors au front du ciel serein,</l>
+                        <l n="79">Rajeunissant la terre et la vague profonde,</l>
+                        <l n="80">Et le bonheur d'un Dieu fait le bonheur du monde.</l>
+                        <l n="81">Traduire ainsi : « Junon fait bon ménage au ciel, »</l>
+                        <l n="82">C'est un bizarre emploi du style officiel !</l>
+                        <l n="83">Enfin, quoi qu'il en soit, je courtise et j'adore</l>
+                        <l n="84">Hébé, si gracieuse à porter son amphore.</l>
+                        <l n="85">Ce qu'elle veut de moi, je l'aurai ! Fort bien. Mais</l>
+                        <l n="86">Par quel moyen ? Par quel artifice ? Jamais,</l>
+                        <l n="87">Fût-ce pour un instant, Cypris aux bras de neige</l>
+                        <l n="88">Ne quitte la ceinture. À moins... À moins... Que sais-je ?</l>
+                        <l n="89">Je séduirai Cypris ! Pourquoi pas ? J'ai la dent</l>
+                        <l n="90">Blanche, la chevelure épaisse et l'oeil ardent ;</l>
+                        <l n="91">Et Cypris, une fois conquise, me procure</l>
+                        <l n="92">Le bonheur d'attendrir ma belle. Heureux Mercure !</l>
+                        <l n="93">Vénus! J'entends son pas rapide et triomphant.</l>
+                        <l n="94" part="I">Serrons ma pomme. Chut !</l>
+                        <stage>il va cacher le tUet qui contient la pomme derrière un grand vase placé sur un piédestal, qui pour quelques instants Je dérobera lui-même aux yeux de Vénus. Elle entre, atanguie par l'ennui imptatablé  d'un jour d'été et de l'heure de midi;</stage>
+                    </sp>
+</div>
+<div type="scene" n="2">
+                    <head>SCÈNE II. Vénus, Mercure.</head>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="94" part="F">Que l'air est étouffant !</l>
+                        <l n="95">Toujours le même ciel et ses saphirs moroses !</l>
+                        <l n="96">Toujours le même azur ! Toujours les mêmes roses!</l>
+                        <l n="97">Oh ! que ne suis-je, ainsi que Diane, parmi</l>
+                        <l n="98">Les chasseresses, dans le grand bois endormi</l>
+                        <l n="99">Qu'éveillent tout à coup, par les rouges aurores,</l>
+                        <l n="100">Les aboiements des chiens et les grands cris sonores !</l>
+                        <l n="101">Je sens devant mes yeux flotter une vapeur</l>
+                        <l n="102" part="I">De feu.</l>
+                        <stage type="get/face">Prenant son miroir. Avec une moue enfantine.</stage>
+                        <l n="102" part="M">Viens, toi, miroir.</l>
+                        <stage type="watch">Après s'être regardée.</stage>
+                        <l n="102" part="F">Je suis à faire peur.</l>
+                        <stage type="toward">Au miroir.</stage>
+                        <l n="103" part="I">Va-t-en.</l>
+                        <stage type="throw/stop/watch">Elle va pour jeter son miroir mais elle n'achève pas le geste et se regarde de nouveau.</stage>
+                        <l n="103" part="M">Cette coiffure est laide.</l>
+                        <stage type="sad">Avec accablement.</stage>
+                        <l n="103" part="F">Oh ! Je m'ennuie.</l>
+                        <l n="104">Ne tombera-t-il pas quelques gouttes de pluie !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, à part.</speaker>
+                        <l n="105">Elle s'ennuie. Elle est maussade. Elle veut voir</l>
+                        <l n="106">La nuée en courroux sur la terre pleuvoir.</l>
+                        <l n="107">Elle a ses nerfs ! J'arrive à l'instant favorable.</l>
+                        <l n="108" part="I">Produisons-nous. Allons.</l>
+                        <stage type="watch">Regardant Vénus avec convoitise.</stage>
+                        <l n="108" part="F">C'est qu'elle est adorable !</l>
+                        <stage type="loud">Haut.</stage>
+                        <l n="109" part="I">Salut, belle Cypris.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, très nonchalamment.</speaker>
+                        <l n="109" part="F">Bonjour. De quelle part</l>
+                        <l n="110" part="I">Viens-tu?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, piqué.</speaker>
+                        <l n="110" part="M">De quelle part ! De la mienne.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, d'un ton glacé.</speaker>
+                        <l n="110" part="F">Il est tard.</l>
+                        <l n="111">Adieu, Seigneur Mercure. Il faut que je me pare</l>
+                        <l n="112" part="I">Pour le festin des Dieux.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="112" part="F">Ne sois pas si barbare.</l>
+                        <l n="113" part="I">Demeure.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="113" part="M">Que veux-tu me dire ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, regardant Vénus avec amour.</speaker>
+                        <l n="113" part="F">Les beaux yeux</l>
+                        <l n="114">Tel est l'éblouissant rayonnement des cieux,</l>
+                        <l n="115">Lorsque le dieu Soleil y guide son quadrige</l>
+                        <l n="116">À travers des chemins de perles ! Mais, que dis-je !</l>
+                        <l n="117">L'azur délicieux, dont l'astre d'or s'éprend,</l>
+                        <l n="118" part="I">Ne vaut pas tes regards !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, très surprise.</speaker>
+                        <l n="118" part="F">Tiens ! Qu'est-ce qui te prend ?</l>
+                        <l n="119" part="I">Je ne t'ai jamais vu comme cela.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="119" part="F">Tes vagues</l>
+                        <l n="120">Prunelles ont gardé la profondeur des vagues</l>
+                        <l n="121">Que sur l'immensité des mers tu contemplais,</l>
+                        <l n="122" part="I">Le jour où tu naquis !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="122" part="F">Parle encor. Tu me plais.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, à part, avec fatuité.</speaker>
+                        <l n="123" part="I">J'en étais sûr!</l>
+                        <stage type="loud">Haut.</stage>
+                        <l n="123" part="F">Tu viens, et la terre est en fête !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="124">Comment donc ! On dirait que te voilà poète !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="125">Oui, je le suis. Pour toi ! Le rhythme, oiseau charmant,</l>
+                        <l n="126">Entre dans mon esprit avec l'enchantement</l>
+                        <l n="127">Que ta présence donne à l'univers physique,</l>
+                        <l n="128">Et tout en moi devient harmonie et musique !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="129">Oui vraiment, c'est parler comme un faiseur de vers !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="130" part="I">C'est que j'aime !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="130" part="F">Crois-moi, les lauriers sont trop verts.</l>
+                        <l n="131">Abandonne l'emploi de poète lyrique ;</l>
+                        <l n="132">L'honneur en est douteux et le gain chimérique.</l>
+                        <l n="133">Le génie est un gueux pensif qui meurt de faim.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="134" part="I">Quoi ! Tant d'amour...</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="134" part="F">Soyons sérieux, à la fin.</l>
+                        <l n="135">La plus courte folie est, dit-on, la meilleure.</l>
+                        <l n="136">Je m'ennuyais, tu m'as distraite. À la bonne heure.</l>
+                        <l n="137">Tu te diras le reste à toi-même, en marchant.</l>
+                        <l n="138">Quel est ton état ? Dieu des marchands ? Sois marchand.</l>
+                        <l n="139">À quoi sert un courrier, s'il ne court ? Prends tes ailes</l>
+                        <l n="140">À ton cou. Fais ménage avec les hirondelles.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, piteusement.</speaker>
+                        <l n="141" part="I">Mais ,je brûle!</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="141" part="F">Traverse un nuage, et ce feu</l>
+                        <l n="142" part="I">Va s'éteindre.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="142" part="M">Inhumaine !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, excédée.</speaker>
+                        <l n="142" part="F">Oh ! Je t'en prie. Adieu.</l>
+                        <stage type="sad">Avec ennui.</stage>
+                        <l n="143">Quand chacun en fadeurs près de moi s'évertue,</l>
+                        <l n="144">Hélas ! J'aimerais mieux, je crois, être battue.</l>
+                        <l n="145">M'assassiner ainsi, c'est une trahison,</l>
+                        <l n="146">Un meurtre, et ce n'est pas vraiment une raison,</l>
+                        <l n="147">Si ces faibles attraits m'ont valu quelque gloire,</l>
+                        <l n="148">Pour m'en punir toujours d'une façon si noire !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="149" part="I">Je pars donc.</l>
+                        <stage type="silence/insist">Silence de Vénus. Insistant.</stage>
+                        <l n="149" part="M">Je m'en vais.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="149" part="M">Bon !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, à part.</speaker>
+                        <l n="149" part="F">Je suis mal tombé.</l>
+                        <l n="150">Je n'irai pas ce soir au rendez-vous d'Hébé.</l>
+                        <l n="151">Battu partout ! Deux coeurs du même coup rebelles !</l>
+                        <l n="152">Je reste sans amour et seul entre deux belles !</l>
+                        <l n="153">Partons. Allons porter la pomme aux blanches dents</l>
+                        <l n="154" part="I">De Léda.</l>
+                        <stage type="away">Mercure, se disposant à partir, va prendre à la place où il l'a caché le filet qui contient la pomme, et s'assure qu'il est solidement fermé.</stage>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, apercevant le filet.</speaker>
+                        <l n="154" part="M">Qu'est ceci ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, de mauvaise humeur.</speaker>
+                        <l n="154" part="M">Rien.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="154" part="F">Qu'as-tu là dedans,</l>
+                        <l n="155" part="I">Mercure ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="155" part="M">Là-dedans ?</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="155" part="M">Dis-le-moi.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="155" part="F">Rien, te dis-je.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="156" part="I">Si.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="156" part="M">Que t'importe ?</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="156" part="F">Enfin, dis-le-moi, je l'exige.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="157" part="I">Tout de bon ?</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="157" part="M">Je le veux.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="157" part="F">Et moi non. À mon tour</l>
+                        <l n="158" part="I">D'être méchant.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="158" part="M">C'est pour la jeune Iris ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="158" part="M">Non.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="158" part="F">Pour</l>
+                        <l n="159" part="I">Phébus_le_Blond ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="159" part="M">Non.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="159" part="M">Pour Mars ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="159" part="M">Non.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <note type="L">Terpsichore : Nom d'une des neuf Muses, celle qui préside à la danse. [L]</note>
+                        <l n="159" part="F">Pour Terpsichore ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="160" part="I">Non.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="160" part="M">Dis-moi ce que c'est !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="160" part="M">Rien du tout.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="160" part="F">Mais encore ?</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="161">Je ne t'écoute plus. Autant je t'admirai,</l>
+                        <l n="162" part="I">Autant mon juste orgueil se doit...</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="162" part="F">Je t'aimerai !</l>
+                        <l n="163" part="I">Dis-le.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="163" part="M">Belle promesse, et vraie, et sérieuse !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, frappant du pied.</speaker>
+                        <l n="164" part="I">Tu le diras, ou bien.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, à part.</speaker>
+                        <l n="164" part="F">Tiens! tiens! tiens! Curieuse!</l>
+                        <l n="165" part="I"> Elle est prise.</l>
+                        <stage type="loud">Haut.</stage>
+                        <l n="165" part="F">L'objet qu'enferme ce réseau</l>
+                        <l n="166">Ne vaut pas, à bien dire, une plume d'oiseau</l>
+                        <l n="167">Qui s'en va dans la brume avec le vent d'orage ;</l>
+                        <l n="168">Pourtant,'je ne puis pas te l'offrir, dont j'enrage !</l>
+                        <l n="169">Et j'aime mieux m'enfuir au ciel aérien</l>
+                        <l n="170">Que d'oser, par malheur, te refuser - ce rien !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="171" part="I">Montre-le moi, - ce rien !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="171" part="M">À	quoi bon ?</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="171" part="F">Je t'en prie.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="172" part="I">Je ne puis.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="172" part="F">J'ai regret de ma coquetterie.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="173" part="I">Cruelle !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, tendrement.</speaker>
+                        <l n="173" part="F">On pense oui souvent, lorsqu'on dit non.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <note type="L">Junon : Une des principales divinités du ciel païen, épouse de Jupiter et reine des dieux. [L]</note>
+                        <l n="174">C'est un fruit inconnu que j'apporte à Junon.</l>
+                        <stage type="aparte">À part.</stage>
+                        <l n="175" part="I">Bien menti !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, regardant et flairant la pomme, qu'elle a d'abord voulu prendre, mais que Mercure n'a pas lâchée.</speaker>
+                        <l n="175" part="F">Le beau fruit ! Quel parfum ! On le nomme ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="176" part="I">Il n'importe.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="176" part="M">Dis-moi son nom !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="176" part="F">C'est une pomme.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, avec une grâce enfantine.</speaker>
+                        <l n="177">Le joli fruit ! Le nom charmant ! Donne-la-moi,</l>
+                        <l n="178" part="I">Ami !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, retenant la pomme.</speaker>
+                        <l n="178" part="F">Si je veux pour jamais fâcher le roi</l>
+                        <l n="179">De l'Olympe, ce Dieu qui jamais ne diffère</l>
+                        <l n="180">À nous punir, je n'ai pas autre chose à faire.</l>
+                        <l n="181">Il saurait se venger par quelque affreux tourment !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="182" part="I">Eh bien, prête-la-moi.</l>
+                        <stage type="wave">Mercure fait un geste de dénégation.</stage>
+                        <l n="182" part="F">Pour un petit moment !</l>
+                        <l n="183">Permets du moins que seule, à mon aise, j'admire</l>
+                        <l n="184">Sa couleur de rubis et son parfum de myrrhe.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="185">Oh ! Comme devant toi mon amour ébloui</l>
+                        <l n="186" part="I">Est faible !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="186" part="F">N'est-ce pas que tu veux bien ? Dis : oui !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="187" part="I">Je vais y réfléchir.</l>
+                        <stage type="aparte/watch">À part, tandis que Vénus suit ses mouvements d'un regard inquiet.</stage>
+                        <l n="188">En ses mains ? Pourquoi pas ? Toute femme se nomme</l>
+                        <l n="189">Fragilité ! Vénus peut faiblir, et partant... - </l>
+                        <l n="190">C'est dit ! Je la lui laisse ! Et Léda qui m'attend</l>
+                        <l n="191">Près de l'Eurotas ! – Bah ! Dans les grands cieux limpides</l>
+                        <l n="192">On va vite. Il fait beau, mes ailes sont rapides,</l>
+                        <l n="193">J'ai le temps de parer a tout événement !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="194" part="I">Eh bien !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="194" part="F">Pour un moment, n'est-ce pas ? Justement</l>
+                        <l n="195">J'aurais certain message à porter, j'imagine,</l>
+                        <l n="196" part="I">Près d'ici.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="196" part="M">Quel bonheur !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, tenant haut la pomme.</speaker>
+                        <l n="196" part="F">Oui, dans l'île_d_Égine.</l>
+                        <l n="197">Mais, si je te prêtais ce fruit, a mon retour</l>
+                        <l n="198" part="I">Me le rendrais-tu ?</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, se levant sur la pointe des pieds pour atteindre la pomme.</speaker>
+                        <l n="198" part="F">Bon Mercure ! Tant d'amour !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="199" part="I">Tu me tromperais !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="199" part="M">Non.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="199" part="F">Je le vois.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="200" part="I">Oh ! Mercure !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="200" part="M">Tu m'as si mal reçu !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="200" part="M">C'est vrai. Mais je te jure...</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="200" part="F">Par quoi ?</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="201" part="I">Par !... Quel serment te faut-il ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE. </speaker>
+                        <l n="201" part="F">Le phénix.</l>
+                        <l n="202" part="I">Des serments.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, effrayée.</speaker>
+                        <l n="202" part="M">Le Styx ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="202" part="M">Oui. - Jure.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="202" part="F">Soit. - Par le Styx !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="203" part="I">Jure qu'à mon retour...</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, impatientée.</speaker>
+                        <l n="203" part="M">Oui !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="203" part="F">Tu rendras la pomme.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="204" part="I">Et bien, par l'eau du Styx... je le jure.</l>
+                        <stage type="aparte">À part.</stage>
+                        <l n="204" part="F">Il m'assomme.</l>
+                        <stage type="loud/get">Haut et voulant prendre la pomme.</stage>
+                        <l n="205" part="I">Donne.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, retirant la pomme.</speaker>
+                        <l n="205" part="F">Songe que seul je puis te relever</l>
+                        <l n="206" part="I">De ton serment !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="206" part="F">Sans doute. Ai-je l'air de rêver ?</l>
+                        <l n="207">Je sais ce que je dois à ma noble origine !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, abandonnant la pomme à Vénus, qui s'en saisit avec un air de joie et de triomphe.</speaker>
+                        <l n="208" part="I">Alors, c'est dit.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, toute à la pomme.</speaker>
+                        <l n="208" part="F">Va-t'en vite à l'île_d_Égine.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="209" part="I">J'y vais.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, admirant la pomme.</speaker>
+                        <l n="209" part="F">Qu'elle est jolie ! Elle a le teint vermeil.</l>
+                        <l n="210">On voit que le baiser amoureux du soleil</l>
+                        <l n="211" part="I">L'a caressée.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="211" part="M">Adieu, belle Vénus.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="211" part="F">Mercure,</l>
+                        <l n="212" part="I">Adieu.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="212" part="F">Vénus, Hébé, la pomme, la ceinture,</l>
+                        <l n="213">Tout marche bien. Je puis gaîment prendre mon vol.</l>
+                        <l n="214">Vive Mercure, dieu de l'adresse. et du vol !</l>
+                    </sp>
+</div>
+<div type="scene" n="3">
+                    <head>SCÈNE III.</head>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="215">Il nous laisse à la fin ! - Viens que je te regarde,</l>
+                        <l n="216">Pomme rose ! Qu'elle est gracieuse et mignarde !</l>
+                        <l n="217">Les corolles en feu dont le nom m'est si cher</l>
+                        <l n="218">Éblouissent moins qu'elle. On dirait que sa chair</l>
+                        <l n="219">Est vivante, et sa peau rougissante et dorée</l>
+                        <l n="220">Frémit à mon contact, comme une fleur pourprée.</l>
+                        <stage type="beath/smell">Respirant et flairant la pomme.</stage>
+                        <l n="221">Suave et délicat parfum ! Si pénétrant</l>
+                        <l n="222">Qu'il me trouble, et je crois sentir, en respirant</l>
+                        <l n="223">Cette mystérieuse haleine avec délice,</l>
+                        <l n="224">Que sa verte fraîcheur dans mes veines se glisse.</l>
+                        <stage type="dream">Rêvant.</stage>
+                        <l n="225" part="I">Une pomme. Quel goût peut-elle avoir ?</l>
+                        <stage type="closer">Approchant la pomme de ses lèvres.</stage>
+                        <l n="225" part="F">Je puis</l>
+                        <l n="226" part="I">Le savoir tout a fait. Je n'ai qu'à mordre.</l>
+                        <stage type="get/quick">Retirant vivement la pomme.</stage>
+                        <l n="226" part="F">Et puis</l>
+                        <l n="227" part="I">Après ? Ce serait mal, car j'ai juré.</l>
+                        <stage type="sigh">Avec un long soupir.</stage>
+                        <l n="227" part="F">Mais comme</l>
+                        <l n="228">Cela doit être bon de manger une pomme !</l>
+                        <stage type="closer">Approchant encore la pomme de ses lèvres.</stage>
+                        <l n="229" part="I">Si je veux...</l>
+                        <stage type="get/hide">La retirant.</stage>
+                        <l n="229" part="F">Non, c'est mal. Éteins-toi, mon désir,</l>
+                        <l n="230">Meurs ! Si vous m'épiez, brise, tremblant zéphyr,</l>
+                        <l n="231">Vous voyez que je suis sage et que je retire</l>
+                        <l n="232">Mes lèvres de ce fruit caressant qui m'attire !</l>
+                        <stage type="despite">Avec dépit.</stage>
+                        <l n="233">Vraiment, cette Junon est heureuse. Elle n'a</l>
+                        <l n="234">Qu'à parler ! On irait jusqu'au fond de l'Etna</l>
+                        <l n="235">Pour chercher ce que veut son caprice farouche.</l>
+                        <l n="236">Douce pomme ! On dirait qu'elle baise ma bouche !</l>
+                        <stage type="toward">Parlant a ta pomme.</stage>
+                        <l n="237">Tu me tentes ! Tu viens mêler ton souffle au mien,</l>
+                        <l n="238" part="I">Charmeresse ! Va-t-en. Je ne veux pas.</l>
+                        <stage type="eat">Comme involontairement, elle donne un coup de dent et mord la pomme. Lui parlant.</stage>
+                        <l n="238" part="F">Eh bien,</l>
+                        <l n="239" part="I">Folle !</l>
+                        <stage type="sad">Avec une philosophie résignée.</stage>
+                        <l n="239" part="F">Tant pis. Le mal est fait. Il ne m'en coûte</l>
+                        <l n="240">Pas plus d'en finir. Non. Je veux la manger toute.</l>
+                        <l n="241">Ma foi ! Junon verra son espoir envolé !</l>
+                        <l n="242" part="I">Je m'en moque.</l>
+                        <stage type="eat">Mordant la pomme à belles dents.</stage>
+                        <l n="242" part="F">Oh ! C'est bon ! Bon comme un fruit volé !</l>
+                        <l n="243" part="I">C'est bon comme un tour fait à Junon !</l>
+                        <stage type="eat/think">Elle mange la pomme. Comme frappée d'une idée subite.</stage>
+                        <l n="243" part="F">Que dirai-je</l>
+                        <l n="244" part="I">À Mercure ?</l>
+                        <stage type="quiet/quick">Se rassurant tout de suite.</stage>
+                        <l n="244" part="F">Après tout, il me tendait un piège !</l>
+                        <l n="245">Chacun te loue avec raison d'être éloquent</l>
+                        <l n="246">Et beau diseur ; mais il est Dieu, par conséquent</l>
+                        <l n="247">Homme, par conséquent... Imbécile ! Bonne âme</l>
+                        <l n="248">Si l'on veut, mais sot. Moi, je suis doublement femme,</l>
+                        <l n="249">À tout le moins ! Les gens du sexe fort sont nés</l>
+                        <l n="250">Pour être des pantins qu'on mené par le nez.</l>
+                        <stage type="sit">S'asseyant sur le lit de repos.</stage>
+                        <l n="251">Et je m'efforcerais à chercher que lui dire ?</l>
+                        <l n="252">Des raisons ? J'ai mes yeux. Des mots ? J'ai mon sourire !</l>
+                    </sp>
+</div>
+<div type="scene" n="4">
+                    <head>SCÈNE IV. Vénus, Mercure.</head>
+<sp who="#mercure">
+                        <speaker>MERCURE, entrant, à part.</speaker>
+                        <l n="253" part="I">Vénus est là !</l>
+                        <stage type="watch/dreal">Regardant Vénus, toujours absorbée dans ses réflexions.</stage>
+                        <l n="253" part="F">Ses yeux semblent irrésolus.</l>
+                        <l n="254">A-t-elle encore la pomme, ou ne l'a-t-elle plus ?</l>
+                        <l n="255" part="I">Voilà la question !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, à part.</speaker>
+                        <l n="255" part="F">Je me fais une fête</l>
+                        <l n="256">De tromper ce trompeur. C'est une affaire faite.</l>
+                        <stage type="watch">Apercevant Mercure.</stage>
+                        <l n="257" part="I">Ah ! Le voici !</l>
+                        <stage type="loud/toward">Haut à Mercure d'un ton gracieux.</stage>
+                        <l n="257" part="M">Déjà de retour ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="257" part="M">Oui.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="257" part="F">Sais-tu</l>
+                        <l n="258">À quoi je pensais, là, dans ce réduit vêtu</l>
+                        <l n="259">D'ombre, où j'entends parler mon coeur que nul n'écoute?</l>
+                        <l n="260">À ce que tu m'as dit tantôt. C'était sans doute</l>
+                        <l n="261" part="I">Par passe-temps !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, affriandé.</speaker>
+                        <l n="261" part="M">Non pas !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, avec coquetterie.</speaker>
+                        <l n="261" part="F">Ce langage discret</l>
+                        <l n="262">Et tendre de l'amour est si doux qu'on voudrait</l>
+                        <l n="263" part="I">Y croire !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="263" part="M">Ô bonheur !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="263" part="F">Mais le moyen ? Je suppose</l>
+                        <l n="264">Que lorsqu'Iris te parle avec sa bouche rose,</l>
+                        <l n="265">Tu lui fais comme à moi tous ces contes en l'air !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="266">Que puissent à la fois le tonnerre et l'éclair</l>
+                        <l n="267">Descendre sur mon front si j'ai cette pensée !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, rêveuse et avec coquetterie.</speaker>
+                        <l n="268">Sans doute, bien souvent, du tumulte lassée,</l>
+                        <l n="269">On aimerait, fuyant le rire de nos soeurs,</l>
+                        <l n="270">A s'endormir parmi les sereines douceurs</l>
+                        <l n="271">D'une amitié fidèle, ainsi que dans un songe !</l>
+                        <l n="272" part="I">Mais, à qui se fier ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="272" part="M">À moi !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="272" part="F">Tout est mensonge.</l>
+                        <l n="273" part="I">On ne voit pas les coeurs !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="273" part="F">Le mien est plein de toi.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="274">Eh bien, un jour, plus tard, ce n'est pas sans effroi</l>
+                        <l n="275">Que chez nous la fierté mourante s'humilie,</l>
+                        <l n="276">Tu me reparleras, quoique ce soit folie....</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="277" part="I">De mon amour ?</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="277" part="M">Je n'y crois pas.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, avec reproche.</speaker>
+                        <l n="277" part="M">Oh !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="277" part="F">Mais il est</l>
+                        <l n="278">Tel mensonge parfois dont la grâce nous plaît</l>
+                        <l n="279" part="I">Plus que la vérité !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="279" part="M">Laisse que je te jure...</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="279" part="F">Rien.</l>
+                        <stage type="show/furniture">Montrant la fontaine jaillissante.</stage>
+                        <l n="280">Au bruit de cette onde heureuse qui murmure,</l>
+                        <l n="281">J'y veux rêver tout bas, seule sous le ciel bleu,</l>
+                        <l n="282" part="I">Sans que rien ne se mêle à ma pensée.</l>
+                        <stage type="tender">Tendrement.</stage>
+                        <l n="282" part="F">Adieu.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, à part.</speaker>
+                        <l n="283">Adieu, tout bonnement, sans plus d'affaire ! En somme</l>
+                        <l n="284">Tout ce phébus tondait à m'esquiver la pomme !</l>
+                        <l n="285" part="I">Nous verrons.</l>
+                        <stage type="loud">Haut.</stage>
+                        <l n="285" part="F">Laisse-moi baiser ces petits doigts</l>
+                        <l n="286" part="I">De lys !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="286" part="F">Mercure, non! Je ne sais si je dois.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="287" part="I">Tu le dois.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, se levant et s'éloignant tout à fait de Mercure.</speaker>
+                        <l n="287" part="F">Non. Plus tard. Ma beauté qu'on renomme</l>
+                        <l n="288" part="I">Redoute son vainqueur !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, très froidement.</speaker>
+                        <l n="288" part="M">C'est juste. Alors,</l>
+                        <stage type="wave">Tendant sa main.</stage>
+                        <l n="288" part="F">Ma pomme.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="289" part="I">Hein ? Quoi !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="289" part="F">On ne m'aima</l>
+                        <l n="290" part="I">Jamais plus tendrement, pourtant je tremble.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="290" part="F">Ma</l>
+                        <l n="291" part="I">Pomme !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="291" part="F">Tu sais, ami, le jour qu'on nous délaisse,</l>
+                        <l n="292">C'est nous, nous qui pleurons un moment de faiblesse !</l>
+                        <l n="293">Quitte-moi. J'ai besoin du calme bienfaisant.</l>
+                        <l n="294">Un jour, quand je serai plus forte qu'à présent,</l>
+                        <l n="295" part="I">Nous nous retrouverons tous deux assis là !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, s'asseyant sur le lit de repos et attirant Vénus près de lui.</speaker>
+                        <l n="295" part="F">Comme</l>
+                        <l n="296" part="I">Nous y voici.</l>
+                        <stage type="wave">Tendant la main.</stage>
+                        <l n="296" part="M">Rends-moi ma pomme.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, feignant l'étonnement.</speaker>
+                        <l n="296" part="F">Quelle pomme ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="297">La pomme qu'admiraient tes regards curieux,</l>
+                        <l n="298" part="I">Ce matin !</l>
+                        <stage type="wave">Tendant la main.</stage>
+                        <l n="298" part="M">Rends-la moi.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, feignant une extrême surprise.</speaker>
+                        <l n="298" part="F">Quoi ! C'est donc sérieux !</l>
+                        <l n="299">Ce joujou, cette - pomme, oui, je l'ai souhaitée,</l>
+                        <l n="300">Ayant cru que, par jeu, tu l'avais apportée</l>
+                        <l n="301">Comme un amusement, pour divertir mon fils</l>
+                        <l n="302">Aux cheveux d'or, qui rit là-bas parmi les lys !</l>
+                        <l n="303" part="I">Puisque c'est sérieux.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="303" part="M">Très sérieux.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, à part.</speaker>
+                        <l n="303" part="F">Que dire ?</l>
+                        <stage type="loud/sweet">Haut, d'une voix très caressante.</stage>
+                        <l n="304">Puisque tes beaux serments, ton amour, ton délire,</l>
+                        <l n="305">Tout ce que tu voulais, tout ce que je rêvais</l>
+                        <l n="306" part="I">Te laisse du loisir pour la pomme...</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, un peu honteux.</speaker>
+                        <l n="306" part="M">Oh !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, voulant gagner du temps.</speaker>
+                        <l n="306" part="F">Je vais</l>
+                        <l n="307" part="I">La chercher.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, à part.</speaker>
+                        <l n="307" part="F">Tout de bon ! Elle va me la rendre ? </l>
+                        <l n="308" part="I">Mais ce n'est pas mon compte !</l>
+                        <stage type="loud">Haut.</stage>
+                        <l n="308" part="M">Attends...</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="308" part="F">Que sert d'attendre ?</l>
+                        <l n="309">Tu reprendras ce qui t'est dû, mais, en retour,</l>
+                        <l n="310">Ne me viens plus après parler de ton amour.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, confus.</speaker>
+                        <l n="311" part="I">Si je...</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="311" part="F">Tout est fini. Tu quitteras Cythère.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, à part.</speaker>
+                        <l n="312" part="I">Vaincu !</l>
+                        <stage type="watch">Par hasard, il baisse les yeux vers la terre, et aperçoit tout à coup les pépins de la pomme que Vénus y a jetés. Avec la joie du triomphe.</stage>
+                        <l n="312" part="F">Dieu ! Ces pépins qu'elle a jetés à terre !</l>
+                        <l n="313" part="I">Elle a croqué la pomme !</l>
+                        <stage type="loud">Haut, d'un ton patelin.</stage>
+                        <l n="313" part="F">Oh ! Cypris, n'y va pas.</l>
+                        <l n="314" part="I">C'est inutile.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="314" part="M">Mais...</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="314" part="F">Épargne-toi des pas</l>
+                        <l n="315" part="I">Superflus.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="315" part="F">Je veux voir où l'on aura pu mettre</l>
+                        <l n="316" part="I">Cette pomme !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, ramassant par terre les pépins de la pomme et les montrant à Vénus.</speaker>
+                        <l n="316" part="F">Voilà qui pourra te permettre</l>
+                        <l n="317">De ne pas la chercher dans l'herbe, - ou sous les pins !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, confondue.</speaker>
+                        <l n="318" part="I">Ah !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="318" part="M">Vois-tu ?</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, faisant semblant de ne pas savoir ce dont il s'agit.</speaker>
+                        <l n="318" part="M">Qu'est cela ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="318" part="F">Les pépins.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="318" part="F">Les pépins ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="319">Eux-mêmes. Si la pomme à Junon adjugée</l>
+                        <l n="320" part="I">Ne se trouve pas, c'est...</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="320" part="M">C'est ?...</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="320" part="F">Que tu t'as mangée !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="321" part="I">Eh bien ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="321" part="F">Comment ? Eh bien ! - Sais-tu que pour avoir</l>
+                        <l n="322">Devant tes yeux de flamme oublié mon devoir,</l>
+                        <l n="323">Je puis être exilé dès demain, dans des sites</l>
+                        <l n="324">Fort tristes, par_delà l'univers, chez les Scythes !</l>
+                        <l n="325">Il se peut que, malgré mes soupirs éloquents,</l>
+                        <l n="326">Je sois, comme Vulcain, jeté sous des volcans,</l>
+                        <l n="327">Ou que, m'assimilant à Phébus, on m'admette</l>
+                        <l n="328">À garder les moutons comme lui, chez Admète !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="329" part="I">Pauvre Mercure !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="329" part="F">Oui, pauvre Mercure ! - Mais</l>
+                        <l n="330">Aussi, pauvre Vénus Écoute, je t'aimais,</l>
+                        <l n="331">C'est vrai; mais ne crois pas que, seul, sous des cieux mornes</l>
+                        <l n="332">Je m'exile. Après tout, la clémence a des bornes.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="333" part="I">Comment ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="333" part="F">C'est assez clair. Tu m'as fait un serment</l>
+                        <l n="334">Terrible, par le Styx, et nécessairement</l>
+                        <l n="335">Tu prendras la moitié du châtiment. Embrasse</l>
+                        <l n="336" part="I">Ton fils, il en est temps.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="336" part="M">Non, grâce!</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="336" part="F">Pas de grâce.</l>
+                        <l n="337">Ah ! Tu manges ainsi nos pommes ! Tu me fais</l>
+                        <l n="338">Exiler pour payer le prix de tes forfaits,</l>
+                        <l n="339">Et tu crois que je vais partir avec ma flûte,</l>
+                        <l n="340">Calme et gai, sans vouloir t'entraîner dans ma chute : </l>
+                        <l n="341">La Scythie, où les froids sont fort invétérés,</l>
+                        <l n="342">Est un pays aimable, et vous en tâterez.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="343" part="I">Grâce !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="343" part="F">Non pas, Vénus. Ta gloire aussi s'efface !</l>
+                        <l n="344">Je veux être berger! Soit. Mais que l'on te fasse</l>
+                        <l n="345">Bergère ! Ces joyaux, dont le ciel est jaloux,</l>
+                        <l n="346">Tu ne les auras plus ! Ni ces parfums si doux</l>
+                        <l n="347">Que les Grâces versaient sur tes robes hautaines !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="348" part="I">Ô Dieux !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="348" part="F">Tu laveras tes bras dans les fontaines !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="349" part="I">Dans les fontaines ! De l'eau pure !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="349" part="F">Et si tu veux</l>
+                        <l n="350">Qu'on célèbre ton front de reine ou tes cheveux,</l>
+                        <l n="351">Des bouviers mal lèches, que le désert façonne,</l>
+                        <l n="352" part="I">Te diront ces douceurs !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="352" part="F">Des bouviers ! Je frissonne.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, à part.</speaker>
+                        <l n="353">Je te tiens dans ma main, Déesse au front charmant !</l>
+                        <l n="354">Et, pour te racheter de ton fatal serment,</l>
+                        <l n="355">Cypris, tu ne peux me refuser la ceinture.</l>
+                        <l n="356">Mais quoi ! Fi de si plats moyens ! Quelle imposture</l>
+                        <l n="357">Piteuse ! - Qui sera de sa gloire jaloux</l>
+                        <l n="358">Si ce n'est moi, le roi superbe des filous,</l>
+                        <l n="359">Qui sus dérober, fier de ma divine essence,</l>
+                        <l n="360">Les troupeaux d'Apollon, le jour de ma naissance !</l>
+                        <l n="361">Sois noble, ô mon génie, et laissons en ce lieu</l>
+                        <l n="362">Le souvenir d'un vol qui soit digne d'un Dieu !</l>
+                        <stage type="watch">Regardant Vénus à la dérobée.</stage>
+                        <l n="363">Elle est charmante avec cette petite moue ! - </l>
+                        <l n="364">À présent, c'est ton coeur, Cypris, que je te joue !</l>
+                        <stage type="loud">Haut, à Vénus.</stage>
+                        <l n="365">Tu garderas ta place au choeur olympien.</l>
+                        <l n="366">Je te rends ton serment. Je ne veux rien.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, étonnée.</speaker>
+                        <l n="367" part="I">Rien !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="367" part="M">Rien.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="367" part="F">Tu m'étonnes !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="367" part="F">Je vais t'étonner plus encore !</l>
+                        <l n="368">Tu m'as trompé, tu m'as exilé ; je t'adore</l>
+                        <l n="369">Et te bénis ! Cypris, croiras-tu désormais</l>
+                        <l n="370" part="I">À la sincérité de mes paroles ?</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="370" part="F">Mais</l>
+                        <l n="371" part="I">L'inflexible courroux de Jupiter ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="371" part="F">Qu'importe</l>
+                        <l n="372">Si le palais sacré ferme sur moi sa porte</l>
+                        <l n="373">Et si je ne vois plus les demeures des Dieux !</l>
+                        <l n="374">Je le subirai seul, ce courroux odieux,</l>
+                        <l n="375">Et pour moi, pauvre fou qui t'adore et qui t'aime,</l>
+                        <l n="376">Si tu ne me hais plus, l'exil c'est le ciel même !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, touchée.</speaker>
+                        <l n="377" part="I">On ne te connaît pas !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, en tartuffe.</speaker>
+                        <l n="377" part="F">Non. Mais toi, maintenant,</l>
+                        <l n="378" part="I">Tu me connais!</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="378" part="F">Les Dieux loin du ciel rayonnant</l>
+                        <l n="379">Vont t'exiler ! Tu pars chargé de leur disgrâce !</l>
+                        <l n="380">Mais moi, je ne suis pas de celles qu'on surpasse</l>
+                        <l n="381">En générosité. Que ton front abattu</l>
+                        <l n="382">Se relève ! Tu dois fuir l'Olympe ! Veux-tu</l>
+                        <l n="383">Ma Cypre bien-aimée, et ces villes d'où monte</l>
+                        <l n="384">Vers moi l'encens ? Paphos, Idalie, Amathonte ?</l>
+                        <l n="385">Dis, veux-tu Salamine, enchantement des deux ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="386">Je voudrais, je l'avoue, un bien plus précieux</l>
+                        <l n="387">Que Paphos, Amathonte, et même Salamine !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="388">Ces joyaux, que le feu des rubis illumine,</l>
+                        <l n="389">Plus brillants que jamais aux cieux n'étincela</l>
+                        <l n="390" part="I">Le matin, les veux-tu ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, avec intention.</speaker>
+                        <l n="390" part="F">Non. Ce n'est pas cela</l>
+                        <l n="391" part="I">Que je voudrais.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="391" part="F">Veux-tu ces agrafes ? Ces boucles</l>
+                        <note type="L">Escarboucle : Nom que les anciens donnaient aux rubis. [L] 
+</note>
+                        <l n="392">De saphirs ? Ces colliers où de mille escarboucles</l>
+                        <l n="393">Frémit l'éclair, qui met l'univers sous ma loi ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="394" part="I">Non. Je veux plus encor !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="394" part="F">Veux-tu... Que sais-je, moi !</l>
+                        <l n="395" part="I">Ma ceinture !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, laissant échapper un cri de joie et de triomphe.</speaker>
+                        <l n="395" part="M">Ah !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="395" part="M">C'est donc cela ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, composant immédiatement son visage et affectant une profonde indifférence.</speaker>
+                        <l n="395" part="F">Non. Ta ceinture ?</l>
+                        <l n="396" part="I">Quelle folie !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, à part.</speaker>
+                        <l n="396" part="M">Il n'en veut pas!</l>
+                        <stage type="loud">Haut.</stage>
+                        <l n="396" part="F">Prends-la, Mercure.</l>
+                        <l n="397">Tiens. Prends-la pour charmer l'ennui de ton exil.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, hypocritement.</speaker>
+                        <l n="398" part="I">À quoi bon ? Qu'en ferais-je ?</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, à part.</speaker>
+                        <l n="398" part="F">Au fait, qu'en ferait-il ?</l>
+                        <stage type="loud">Haut.</stage>
+                        <l n="399">Si. Prends-La. Je le veux.</l>
+                        <stage type="give">Lui mettant la ceinture dans la main.</stage>
+                        <l n="399" part="F">Accepte-la, te dis-je.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, prenant la ceinture des mains de Vénus.</speaker>
+                        <l n="400">Cette ceinture émue et vivante, ô prodige !</l>
+                        <l n="401">Tu me l'offres, à moi, Cypris ! En vérité</l>
+                        <l n="402">J'en rougis ! Dieu connu pour mon austérité,</l>
+                        <l n="403">D'un oeil indifférent et sec je la regarde,</l>
+                        <l n="404">Mais, puisque tu le veux, chère âme, je la garde !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, stupéfaite.</speaker>
+                        <l n="405" part="I">Ma ceinture !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, voulant cacher dans sa poitrine la ceinture de Vénus.</speaker>
+                        <l n="405" part="F">Les feux dont elle m'enflamma</l>
+                        <l n="406" part="I">Brûleront à jamais cette poitrine !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="406" part="F">Ma</l>
+                        <l n="407" part="I">Ceinture !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="407" part="F">Là, jusqu'à l'éternité future,</l>
+                        <l n="408" part="I">Fidèle ami, je la garderai.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="408" part="F">Ma ceinture !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="409">En elle je pourrai revoir ta lèvre en fleur</l>
+                        <l n="410" part="I">Et tes beaux cheveux d'or !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="410" part="F">Ma ceinture ! Au voleur !</l>
+                        <stage type="meteo/away/silence">Un coup de tonnerre retentit, Vénus et Mercure se séparent vivement et gardent un moment le silence.</stage>
+                        <l n="411">Tiens ! Jupiter m'entend. C'est un coup de tonnerre.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, souriant, à part.</speaker>
+                        <l n="412">Non. Hébé m'avertit. Le maître débonnaire</l>
+                        <l n="413">A fait sa paix. Le cygne a réparé ses torts.</l>
+                        <l n="414">Donc, je n'ai plus besoin de la ceinture. Alors</l>
+                        <l n="415" part="I">Soyons grand.</l>
+                        <stage type="loud">Haut.</stage>
+                        <l n="415" part="F">Ô Vénus, je t'éprouvais. Cette arme</l>
+                        <l n="416">Céleste, la ceinture où dort le divin charme,</l>
+                        <l n="417">Objet de tes regrets, dont les feux enivrants</l>
+                        <l n="418" part="I">Embrasent la nature...</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="418" part="M">Eh bien ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="418" part="F">Je te la rends !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="419" part="I">Encore !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="419" part="M">Encor, Cypris !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="419" part="F">À cause du tonnerre,</l>
+                        <l n="420">Traître Tu vois qu'avec sa justice ordinaire</l>
+                        <l n="421">Le maître t'y contraint. Ne fais pas l'étonné.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="422">Tu te trompes. Là-haut Jupiter a tonné</l>
+                        <l n="423">Pour réclamer sa pomme. En cette conjecture,</l>
+                        <l n="424">Je pouvais, en offrant à Junon ta ceinture,</l>
+                        <l n="425">Désarmer sa colère avec ce riche don,</l>
+                        <l n="426">Mais il ne me plaît pas d'obtenir mon pardon !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="427" part="I">Quoi !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="427" part="F">Règne. Sois heureuse en ce riant asile.</l>
+                        <l n="428">Moi, je cherche la brume et l'oubli. Je m'exile.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="429" part="I">Pourquoi donc ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="429" part="F">Mon malheur n'est rien, mais tu l'accrois</l>
+                        <l n="430">En ne voulant pas croire à mon amour !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, tendant ses mains Mercure.</speaker>
+                        <l n="431" part="I">J'y crois !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="431" part="M">Vrai ?</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="431" part="M">Vrai, Mercure.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="431" part="F">Hé ! Bien ! Non ! Ce trait me désarme.</l>
+                        <l n="432">Je veux te dire tout. Je vivais sous le charme</l>
+                        <l n="433">D'Hébé. Mes voeux, mes pleurs, mes récits, mes tourments,</l>
+                        <l n="434">Rien n'était vrai. Depuis ce matin, je te mens</l>
+                        <l n="435">Comme un soleil d'avril ! Je te volais, parjure,</l>
+                        <l n="436">Ta pitié douce, après t'avoir pris ta ceinture.</l>
+                        <l n="437">C'est assez de mensonge et de vol en un jour,</l>
+                        <l n="438" part="I">Cypris,</l>
+                        <stage type="sweet">Avec l'accent de l'amour vrai.</stage>
+                        <l n="438" part="F">Je ne veux pas te voler ton amour !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="439" part="I">Allons, tu mens encor!</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="439" part="M">Moi ?</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="439" part="F">Dans ce moment même.</l>
+                        <l n="440">Tu mentais ce matin en me disant « Je t'aime. » </l>
+                        <l n="441">Mais l'amour invisible est toujours sur tes pas,</l>
+                        <l n="442">Et tu mens en disant que tu ne m'aimes pas !</l>
+                        <stage type="slap/sweet">Elle donne à Mercure un soufflet amical.</stage>
+                        <l n="443">Innocent ! Mieux que toi j'ai vu sous tes paroles</l>
+                        <l n="444">Tout ce que tu pensais. Qui te dit que tu voles</l>
+                        <l n="445" part="I">Ce que je donne ? Vois !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE, tombant agenouillé aux pieds de Vénus.</speaker>
+                        <l n="445" part="F">Ta lèvre me sourit !</l>
+                        <l n="446" part="I">Tu pardonnes !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="446" part="F">Vénus aime les gens d'esprit.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="447" part="I">Ma reine ! Ma Déesse !</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="447" part="F">Oui, mon coeur te pardonne</l>
+                        <l n="448" part="I">Sans peine. Et puis...</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="448" part="M">Et puis ?...</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="448" part="F">La pomme était si bonne</l>
+                        <stage type="touch">Mettant un doigt sur les lèvres.</stage>
+                        <l n="449" part="I">Chut !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="449" part="M">Chut !</l>
+                        <stage type="get/show">Tirant de sa tunique et montrant à Vénus une pomme tout à faitsemblable à celle qu'on a déjà vue.</stage>
+                        <l n="449" part="F">Et celle-ci, Déesse aux beaux cheveux,</l>
+                        <l n="450" part="I">La veux-tu ?</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="450" part="F">Voyez-vous ! Le fourbe en avait deux !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="451" part="I">Non.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="451" part="M">Comment, non !</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="451" part="F">J'en suis allé cueillir une autre</l>
+                        <l n="452">Par prudence, tandis que tu croquais la nôtre.</l>
+                        <l n="453">Elle est plus belle et plus appétissante encor,</l>
+                        <l n="454">Elle a l'odeur de l'ambre et la couleur de l'or.</l>
+                        <l n="455" part="I">Tiens, prends.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS, prenant d'abord la pomme, puis la rendant dédaigneusement à Mercure.</speaker>
+                        <l n="455" part="F">Non. Cette-ci ne me fait plus envie.</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="456">Et l'autre plaisait tant a ta lèvre ravie.</l>
+                    </sp>
+<sp who="#venus">
+                        <speaker>VÉNUS.</speaker>
+                        <l n="457">C'est vrai. Je l'ai croquée avec tant de plaisir !</l>
+                        <l n="458" part="I">Qui lui donnait ce charme irritant ?</l>
+                    </sp>
+<sp who="#mercure">
+                        <speaker>MERCURE.</speaker>
+                        <l n="458" part="F">Le désir !</l>
+                        <stage type="toward">Au public.</stage>
+                        <l n="459">Vous, ne dédaignez pas une chanson frivole !</l>
+                        <l n="460">Ce conte, plus léger que la brise qui vole,</l>
+                        <l n="461">Est vrai comme la vie et comme nos amours.</l>
+                        <l n="462">Car, tant que mûriront les fruits vermeils, toujours</l>
+                        <l n="463">La femme y voudra mordre, et, tous tant que nous sommes,</l>
+                        <l n="464">Nous aimerons toujours les mangeuses de pommes !</l>
+                    </sp>
+</div>
+</div>
+</body>
+</text>
+</TEI>
