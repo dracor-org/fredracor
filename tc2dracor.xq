@@ -14,6 +14,9 @@ declare variable $id-map := doc('ids.xml');
 (: XML document mapping original author info to normalized author names :)
 declare variable $author-map := doc('authors.xml');
 
+(: XML document recording the original sources and their verification status :)
+declare variable $source-map := doc('sources.xml');
+
 declare variable $who-tokenize-pattern := '\s*(/|,|_)\s*';
 
 (: Elements that the DraCor schema warns about when empty. We drop empty ones
@@ -905,10 +908,34 @@ declare function local:construct-tei (
     }
   else ()
 
-  let $permalien :=
-    if (starts-with($doc//*:permalien, ('http://', 'https://'))) then
-      normalize-space($doc//*:permalien[1])
-    else ()
+  let $permalien := (
+    ($doc//*:permalien, $doc//*:refNum)!normalize-space()
+  )[starts-with(., ('http://', 'https://'))][1]
+
+  let $source-entry := $source-map//source[@file eq $orig-name]
+
+  (:
+    Unless sources.xml provides a verified source we use the permalien. If
+    there is none, or it has been found to be wrong or malformed, we leave the
+    original source empty. The imprint transcribed by Théâtre Classique is not
+    used since it is often edited from boilerplate, see sources.xml.
+  :)
+  let $original-source :=
+    if ($source-entry/@status = ('verified', 'catalogued')) then
+      functx:change-element-ns-deep(
+        $source-entry/bibl[@type = 'originalSource'],
+        'http://www.tei-c.org/ns/1.0', ''
+      )
+    else if (
+      $permalien and
+      not($source-entry/@status = 'rejected') and
+      not($source-entry/tc/@tier = 'malformed')
+    ) then
+      <bibl xmlns="http://www.tei-c.org/ns/1.0" type="originalSource">
+        <ref target="{$permalien}">{$permalien}</ref>
+      </bibl>
+    else
+      <bibl xmlns="http://www.tei-c.org/ns/1.0" type="originalSource"/>
 
   let $tei :=
   <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="{$id}" type="dracor">
@@ -935,11 +962,7 @@ declare function local:construct-tei (
             </availability>
           </bibl>
 
-          {if ($permalien) then
-            <bibl type="originalSource">
-              <ref target="{$permalien}">{$permalien}</ref>
-            </bibl>
-          else ()}
+          {$original-source}
 
           {if ($wikidata-id) then
             <bibl type="wikidata"><idno>{$wikidata-id}</idno></bibl>
