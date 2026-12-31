@@ -102,13 +102,23 @@ instances can be started in parallel using either [Podman](https://podman.io) or
 #### `SOURCE_FILE`
 
 The conversion script expects one or more source files as its arguments. These
-would typically be files from the `xml` directory of the checked out
+would typically be files from the `xml` directory of the
 [`dracor`](https://github.com/dracor-org/theatre-classique/tree/dracor) branch
 of the [theatre-classique](http://github.com/dracor-org/theatre-classique)
-repository:
+repository, which is included as a git submodule. It pins the version of the
+sources the FreDraCor documents have been generated from:
 
 ```bash
-./tc2dracor ../theatre-classique/xml/*.{xml,XML}
+git submodule update --init
+./tc2dracor theatre-classique/xml/*.{xml,XML}
+```
+
+To update the sources to the latest commit of the `dracor` branch, run the
+following and commit the changed submodule together with the regenerated
+documents:
+
+```bash
+git submodule update --remote theatre-classique
 ```
 
 **NOTE:** The `dracor` branch of the `theatre-classique` repo contains
@@ -223,8 +233,11 @@ script needs to be re-run when the source documents change. It only replaces
 the `tc` elements and preserves everything else:
 
 ```bash
-./make-sources.py ../theatre-classique/xml
+./make-sources.py
 ```
+
+By default it reads the source documents from the `theatre-classique`
+submodule, a different directory can be passed as argument.
 
 To record a verified source, change `@status` and add a `bibl` before the `tc`
 element, e.g.:

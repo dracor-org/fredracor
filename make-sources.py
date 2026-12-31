@@ -14,7 +14,7 @@ Everything else is maintained by hand: the @status of the entry (unless it is
 "unverified") and the <bibl type="originalSource"> of verified entries. This is
 preserved when the script is re-run, only the <tc> element is regenerated.
 
-Usage: ./make-sources.py PATH/TO/theatre-classique/xml
+Usage: ./make-sources.py [PATH/TO/theatre-classique/xml]
 """
 
 import os
@@ -27,6 +27,7 @@ from xml.sax.saxutils import escape, quoteattr
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 IDS_FILE = os.path.join(BASE_DIR, 'ids.xml')
 SOURCES_FILE = os.path.join(BASE_DIR, 'sources.xml')
+XML_DIR = os.path.join(BASE_DIR, 'theatre-classique', 'xml')
 
 HEADER = '''<?xml version="1.0" encoding="UTF-8"?>
 <!--
@@ -295,7 +296,7 @@ def main(xml_dir):
 
 
 if __name__ == '__main__':
-    if len(sys.argv) != 2:
+    if len(sys.argv) > 2:
         print(__doc__.strip().splitlines()[-1], file=sys.stderr)
         sys.exit(1)
-    main(sys.argv[1])
+    main(sys.argv[1] if len(sys.argv) == 2 else XML_DIR)
